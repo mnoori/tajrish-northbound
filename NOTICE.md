@@ -30,3 +30,5 @@ Tajrish · Northbound uses Unreal® Engine. Unreal® is a trademark or registere
 Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
 
 The engine and Epic's MetaHuman libraries are separate products. Obtain them through Epic under the [Unreal Engine license](https://www.unrealengine.com/eula/unrealengine) and [MetaHuman terms](https://www.metahuman.com/license). The repository provides game-specific code, data and tools. It contains no Unreal Engine installation, character DNA library, authentication data or build cache.
+
+The optional [public Unreal content](unreal/README.md) carries the same component-specific credits as the game. Its cast is reconstructed from the CC0 sources in the [source manifest](unreal/Art/Cast/credits.json) plus original modeling, portraits, clothing and hair. A fine-grain material input is provided by a copy of Rob Tuytel's [Leather White](https://polyhaven.com/a/leather_white) normal map. Any MetaHuman credits in the archived Windows documentation apply to that edition's rendered work.

@@ -1,5 +1,6 @@
 #pragma once
 #include "CoreMinimal.h"
+#include "Engine/World.h"
 #include "Camera/CameraTypes.h"
 #include "Components/StaticMeshComponent.h"
 #include "GameFramework/PlayerController.h"

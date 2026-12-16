@@ -1,5 +1,6 @@
 #include "Tehran.h"
 #include "Performance.h"
+#include "Misc/PackageName.h"
 #include "Materials/Material.h"
 #include "Materials/MaterialInstanceDynamic.h"
 #include "Components/StaticMeshComponent.h"
@@ -11,6 +12,8 @@ const FName PhraseName(TEXT("DialogueFrame"));
 }
 void FPerformance::ReadFaces(){
     if(Flag(TEXT("TJFaceLegacy"))||Flag(TEXT("NullRHI")))return;
+    // The public cast uses the audio-driven fallback.
+    if(!FPackageName::DoesPackageExist(TEXT("/Game/Tehran/Textures/T_Cadence")))return;
     int32 Count=0;
     for(const auto& Line:City->Rows(TEXT("Diction.tsv"))){
         TArray<FString> Fields;

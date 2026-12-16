@@ -33,6 +33,8 @@ py -3 -m http.server 1405 --bind 127.0.0.1 --directory web
 
 The game loads relative URLs, so use a local HTTP server. A direct double-click on the HTML file won't load the city. To update a clean checkout later, run `git pull --ff-only`.
 
+**For Unreal Engine 5.9 only**, run `python unreal/restore.py` from the repository root for 1,883 optional assets (1.02 GB download). The [editor guide](unreal/README.md) covers setup and the differences between the public cast and the original Windows captures. The browser game needs none of these packs.
+
 ### First drive
 
 | Local launch | What to try |

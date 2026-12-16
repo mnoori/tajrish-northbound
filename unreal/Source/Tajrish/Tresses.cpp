@@ -9,12 +9,12 @@
 #include "Engine/StaticMesh.h"
 #include "Misc/FileHelper.h"
 #include "Misc/Paths.h"
+#include "Misc/PackageName.h"
 #include "Materials/MaterialInterface.h"
 #if WITH_EDITOR
 #include "StreetBaker.h"
 #include "AssetRegistry/AssetRegistryModule.h"
 #include "UObject/SavePackage.h"
-#include "Misc/PackageName.h"
 #include "HairDescription.h"
 #include "HairAttributes.h"
 #include "AssetCompilingManager.h"
@@ -23,6 +23,11 @@
 
 namespace Tresses {
 static const FName Key=TEXT("Tehran Hair");
+// The public figures have hair geometry in the body mesh itself.
+static bool SeparateHair(){
+    static const bool Found=FPackageName::DoesPackageExist(TEXT("/Game/Tehran/Hair/G_Laleh"));
+    return Found;
+}
 static bool Strands(){
     if(!FApp::CanEverRender()||TJ::Flag(TEXT("TJNoStrands")))return false;
     static const auto* C=IConsoleManager::Get().FindConsoleVariable(TEXT("r.HairStrands.Strands"));
@@ -32,7 +37,7 @@ static bool Strands(){
 // Loading these synchronously the first time a walker came close could interrupt a
 // camera move. Hold each asset once, at startup. Only the nearest four get simulated.
 void Prepare(FTehran& City){
-    if(!Strands())return;
+    if(!SeparateHair()||!Strands())return;
     TSet<FString> Names;
     for(const auto& P:City.People)if(P.Name.StartsWith(TEXT("Local")))Names.Add(P.Name);
     for(auto& Tag:Names){
@@ -41,7 +46,7 @@ void Prepare(FTehran& City){
     }
 }
 void Fit(UStaticMeshComponent* Body,const FString& ModelName){
-    if(!Body||!FApp::CanEverRender())return;
+    if(!Body||!FApp::CanEverRender()||!SeparateHair())return;
     const FString Tag=ModelName.StartsWith(TEXT("Roham"))?TEXT("Roham"):
         ModelName.StartsWith(TEXT("Seated"))?FString(TEXT("Local"))+ModelName.Right(2):ModelName;
     const FString P=TEXT("/Game/Tehran/Hair/G_")+Tag;
