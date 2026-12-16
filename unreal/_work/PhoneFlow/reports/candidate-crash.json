@@ -1,0 +1,4161 @@
+[
+ {
+  "row": {
+   "x": 2184,
+   "d": 0,
+   "phase": 0,
+   "hit": {
+    "time": 6.708,
+    "s": 2273.384,
+    "d": 0.031,
+    "v": 16.056,
+    "impact": 1,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 2312.851,
+     "d": -2.918,
+     "yaw": 0.056,
+     "age": 4
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 2294.354,
+   "lane": -3.17,
+   "time": 48,
+   "travel": 110.85,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    5,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    3,
+    2
+   ],
+   "remaining": [
+    1,
+    2
+   ],
+   "maxWait": 37.667,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 6.717,
+     "a": {
+      "s": 2277.881,
+      "d": 0.05,
+      "v": 10.55,
+      "id": 503,
+      "model": "Cedar",
+      "parked": false,
+      "loose": true
+     },
+     "b": {
+      "s": 2273.384,
+      "d": 0.031,
+      "v": 16.056,
+      "parked": false,
+      "loose": false,
+      "yaw": -0.031
+     },
+     "depth": 0.003,
+     "phase": [
+      2,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": 1.34,
+   "phase": 0,
+   "hit": {
+    "time": 6.442,
+    "s": 2267.25,
+    "d": 1.412,
+    "v": 22.553,
+    "impact": 0.094
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 2306.789,
+     "d": -3.424,
+     "yaw": 0.034,
+     "age": 3.717
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 3
+  },
+  "bad": false,
+  "report": {
+   "at": 2291.604,
+   "lane": -3.007,
+   "time": 48,
+   "travel": 107.833,
+   "crashes": 3,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    5,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    3,
+    2
+   ],
+   "remaining": [
+    1,
+    2
+   ],
+   "maxWait": 38,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": 2.82,
+   "phase": 0,
+   "hit": {
+    "time": 4.258,
+    "s": 2222.41,
+    "d": 2.814,
+    "v": 8.772,
+    "impact": 1,
+    "id": 552
+   },
+   "settled": [
+    {
+     "id": 552,
+     "s": 2234.603,
+     "d": 3.827,
+     "yaw": 0.011,
+     "age": 4
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 2227.672,
+   "lane": 3.604,
+   "time": 48,
+   "travel": 44.151,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    9,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    6,
+    2
+   ],
+   "remaining": [
+    0,
+    2
+   ],
+   "maxWait": 23.467,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 4.267,
+     "a": {
+      "s": 2226.57,
+      "d": 3.4,
+      "v": 0,
+      "id": 552,
+      "model": "Pearl",
+      "parked": true,
+      "loose": true
+     },
+     "b": {
+      "s": 2222.41,
+      "d": 2.814,
+      "v": 8.772,
+      "parked": false,
+      "loose": false,
+      "yaw": -0.003
+     },
+     "depth": 0.003,
+     "phase": [
+      2,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": -1.38,
+   "phase": 0,
+   "hit": {
+    "time": 1.592,
+    "s": 2189.823,
+    "d": -1.145,
+    "v": 7.406,
+    "impact": 0.074,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 2201.306,
+     "d": -3.627,
+     "yaw": -0.005,
+     "age": 2.742
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2195.503,
+   "lane": -1.512,
+   "time": 48,
+   "travel": 11.646,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    4,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    2,
+    2
+   ],
+   "remaining": [
+    0,
+    2
+   ],
+   "maxWait": 23.467,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": -2.87,
+   "phase": 0,
+   "hit": {
+    "time": 1.333,
+    "s": 2187.914,
+    "d": -1.656,
+    "v": 6.406,
+    "impact": 0.136,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 2188.087,
+     "d": -3.254,
+     "yaw": -0.206,
+     "age": 3.475
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 2192.245,
+   "lane": -2.554,
+   "time": 48,
+   "travel": 8.68,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    4,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    2,
+    2
+   ],
+   "remaining": [
+    0,
+    2
+   ],
+   "maxWait": 23.467,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": 1.57,
+   "phase": 0,
+   "hit": {
+    "time": 6.3,
+    "s": 2263.949,
+    "d": 1.633,
+    "v": 22.183,
+    "impact": 0.136
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 2295.043,
+     "d": 0.146,
+     "yaw": 0.393,
+     "age": 3.525
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 3
+  },
+  "bad": false,
+  "report": {
+   "at": 2290.208,
+   "lane": -3.21,
+   "time": 48,
+   "travel": 106.583,
+   "crashes": 3,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    3,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    2,
+    2
+   ],
+   "remaining": [
+    1,
+    2
+   ],
+   "maxWait": 39.217,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": -0.97,
+   "phase": 0,
+   "hit": {
+    "time": 6.717,
+    "s": 2273.493,
+    "d": -0.937,
+    "v": 16.772,
+    "impact": 1,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 2305.056,
+     "d": 0.635,
+     "yaw": 0.011,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 3
+  },
+  "bad": false,
+  "report": {
+   "at": 2296.79,
+   "lane": -3.09,
+   "time": 48,
+   "travel": 114.036,
+   "crashes": 3,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    3,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    3,
+    2
+   ],
+   "remaining": [
+    2,
+    2
+   ],
+   "maxWait": 38.142,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": 3.27,
+   "phase": 0,
+   "hit": {
+    "time": 4.267,
+    "s": 2222.395,
+    "d": 3.265,
+    "v": 8.441,
+    "impact": 1,
+    "id": 552
+   },
+   "settled": [
+    {
+     "id": 552,
+     "s": 2237.765,
+     "d": 3.664,
+     "yaw": 0.016,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2228.736,
+   "lane": 3.453,
+   "time": 48,
+   "travel": 45.259,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    9,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    6,
+    2
+   ],
+   "remaining": [
+    0,
+    2
+   ],
+   "maxWait": 23.467,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2184,
+   "d": -1.81,
+   "phase": 0,
+   "hit": {
+    "time": 1.475,
+    "s": 2188.956,
+    "d": -1.334,
+    "v": 6.931,
+    "impact": 0.086,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 2196.259,
+     "d": -3.624,
+     "yaw": 0.003,
+     "age": 2.6
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 2194.233,
+   "lane": -1.279,
+   "time": 48,
+   "travel": 10.538,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 21,
+   "loose": 1,
+   "passed": [
+    4,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    2,
+    2
+   ],
+   "remaining": [
+    0,
+    2
+   ],
+   "maxWait": 23.467,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": 0,
+   "phase": 0,
+   "hit": {
+    "time": 7.842,
+    "s": 112.611,
+    "d": -0.008,
+    "v": 15.623,
+    "impact": 1,
+    "id": 500
+   },
+   "settled": [
+    {
+     "id": 500,
+     "s": 149.077,
+     "d": 0.233,
+     "yaw": 0.013,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 130.149,
+   "lane": 0.127,
+   "time": 48,
+   "travel": 119.133,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": 1.34,
+   "phase": 0,
+   "hit": {
+    "time": 7.808,
+    "s": 112.248,
+    "d": 1.332,
+    "v": 16.701,
+    "impact": 0.853,
+    "id": 500
+   },
+   "settled": [
+    {
+     "id": 500,
+     "s": 138.142,
+     "d": -3.059,
+     "yaw": -0.306,
+     "age": 1.608
+    },
+    {
+     "id": 501,
+     "s": 133.44,
+     "d": -3.676,
+     "yaw": -0.034,
+     "age": 1.617
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    },
+    "loose": {
+     "episodes": 2,
+     "samples": 4,
+     "max": 0.004
+    }
+   },
+   "loose": 2,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 130.917,
+   "lane": -0.545,
+   "time": 48,
+   "travel": 119.79,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 2,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    },
+    "loose": {
+     "episodes": 2,
+     "samples": 4,
+     "max": 0.004
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 7.817,
+     "a": {
+      "s": 116.674,
+      "d": -0.1,
+      "v": 11.22,
+      "id": 500,
+      "model": "Aftab",
+      "parked": false,
+      "loose": true
+     },
+     "b": {
+      "s": 112.248,
+      "d": 1.332,
+      "v": 16.701,
+      "parked": false,
+      "loose": false,
+      "yaw": 0.001
+     },
+     "depth": 0.003,
+     "phase": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "loose",
+     "t": 8.883,
+     "a": {
+      "s": 126.912,
+      "d": -3.314,
+      "v": 9.37,
+      "id": 501,
+      "model": "Pearl",
+      "parked": false,
+      "loose": true,
+      "yaw": 0.016,
+      "age": 0.008
+     },
+     "b": {
+      "s": 130.639,
+      "d": -2.576,
+      "v": 7.284,
+      "id": 500,
+      "model": "Aftab",
+      "parked": false,
+      "loose": true,
+      "yaw": -0.615
+     },
+     "depth": 0.004,
+     "phase": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "loose",
+     "t": 9.108,
+     "a": {
+      "s": 128.863,
+      "d": -3.497,
+      "v": 8.12,
+      "id": 501,
+      "model": "Pearl",
+      "parked": false,
+      "loose": true,
+      "yaw": -0.133,
+      "age": 0.233
+     },
+     "b": {
+      "s": 132.432,
+      "d": -2.719,
+      "v": 6.839,
+      "id": 500,
+      "model": "Aftab",
+      "parked": false,
+      "loose": true,
+      "yaw": -0.514
+     },
+     "depth": 0.003,
+     "phase": [
+      2,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": 2.82,
+   "phase": 0,
+   "hit": {
+    "time": 2.617,
+    "s": 24.716,
+    "d": 2.988,
+    "v": 5.083,
+    "impact": 0.913,
+    "id": 504
+   },
+   "settled": [
+    {
+     "id": 504,
+     "s": 32.657,
+     "d": 3.797,
+     "yaw": 0.089,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 26.831,
+   "lane": 3.141,
+   "time": 48,
+   "travel": 15.922,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": -1.38,
+   "phase": 0,
+   "hit": {
+    "time": 7.8,
+    "s": 111.388,
+    "d": -1.388,
+    "v": 17.634,
+    "impact": 0.688,
+    "id": 501
+   },
+   "settled": [
+    {
+     "id": 500,
+     "s": 133.746,
+     "d": 3.54,
+     "yaw": 0.019,
+     "age": 3.9
+    },
+    {
+     "id": 501,
+     "s": 137.305,
+     "d": -3.152,
+     "yaw": 0.102,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 2,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 126.883,
+   "lane": -1.938,
+   "time": 48,
+   "travel": 116.424,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 2,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": -2.87,
+   "phase": 0,
+   "hit": {
+    "time": 7.85,
+    "s": 111.967,
+    "d": -2.878,
+    "v": 16.6,
+    "impact": 0.891,
+    "id": 501
+   },
+   "settled": [
+    {
+     "id": 501,
+     "s": 151.513,
+     "d": -2.199,
+     "yaw": 0.021,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 131.782,
+   "lane": -2.609,
+   "time": 48,
+   "travel": 122.091,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": 1.57,
+   "phase": 0,
+   "hit": {
+    "time": 7.825,
+    "s": 112.438,
+    "d": 1.562,
+    "v": 16.99,
+    "impact": 0.8,
+    "id": 500
+   },
+   "settled": [
+    {
+     "id": 500,
+     "s": 138.572,
+     "d": -2.476,
+     "yaw": -0.698,
+     "age": 1.242
+    },
+    {
+     "id": 501,
+     "s": 134.817,
+     "d": -3.013,
+     "yaw": 0.002,
+     "age": 1.233
+    },
+    {
+     "id": 504,
+     "s": 29,
+     "d": 3.44,
+     "yaw": -0.004,
+     "age": 8.992
+    },
+    {
+     "id": 508,
+     "s": 119.311,
+     "d": 3.774,
+     "yaw": 0.046,
+     "age": 3.625
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    },
+    "loose": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "loose": 4,
+   "crashes": 3
+  },
+  "bad": false,
+  "report": {
+   "at": 128.842,
+   "lane": -0.416,
+   "time": 48,
+   "travel": 117.912,
+   "crashes": 3,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 4,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    },
+    "loose": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 7.833,
+     "a": {
+      "s": 116.861,
+      "d": -0.1,
+      "v": 11.22,
+      "id": 500,
+      "model": "Aftab",
+      "parked": false,
+      "loose": true
+     },
+     "b": {
+      "s": 112.438,
+      "d": 1.562,
+      "v": 16.99,
+      "parked": false,
+      "loose": false,
+      "yaw": 0.001
+     },
+     "depth": 0.003,
+     "phase": [
+      2,
+      0
+     ]
+    },
+    {
+     "type": "loose",
+     "t": 8.942,
+     "a": {
+      "s": 127.487,
+      "d": -3.369,
+      "v": 8.774,
+      "id": 501,
+      "model": "Pearl",
+      "parked": false,
+      "loose": true,
+      "yaw": 0.192,
+      "age": 0.008
+     },
+     "b": {
+      "s": 131.212,
+      "d": -2.525,
+      "v": 6.559,
+      "id": 500,
+      "model": "Aftab",
+      "parked": false,
+      "loose": true,
+      "yaw": -0.657
+     },
+     "depth": 0.003,
+     "phase": [
+      2,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": -0.97,
+   "phase": 0,
+   "hit": {
+    "time": 7.858,
+    "s": 112.773,
+    "d": -0.978,
+    "v": 16.084,
+    "impact": 0.978,
+    "id": 500
+   },
+   "settled": [
+    {
+     "id": 500,
+     "s": 140.595,
+     "d": 2.91,
+     "yaw": -0.199,
+     "age": 4
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 130.979,
+   "lane": 2.862,
+   "time": 48,
+   "travel": 120.806,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": 3.27,
+   "phase": 0,
+   "hit": {
+    "time": 2.625,
+    "s": 24.718,
+    "d": 3.455,
+    "v": 5.03,
+    "impact": 0.93,
+    "id": 504
+   },
+   "settled": [
+    {
+     "id": 504,
+     "s": 33.049,
+     "d": 3.388,
+     "yaw": -0.023,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 26.801,
+   "lane": 3.483,
+   "time": 48,
+   "travel": 15.985,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 11,
+   "d": -1.81,
+   "phase": 0,
+   "hit": {
+    "time": 7.808,
+    "s": 111.457,
+    "d": -1.818,
+    "v": 17.172,
+    "impact": 0.775,
+    "id": 501
+   },
+   "settled": [
+    {
+     "id": 501,
+     "s": 140.188,
+     "d": -2.888,
+     "yaw": 0.107,
+     "age": 4
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 130.219,
+   "lane": -3.604,
+   "time": 48,
+   "travel": 120.036,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 28,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": 0,
+   "phase": 0,
+   "hit": {
+    "time": 7.567,
+    "s": 6858.226,
+    "d": 0.008,
+    "v": 15.762,
+    "impact": 1,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 6895.329,
+     "d": -3.341,
+     "yaw": -0.102,
+     "age": 4.008
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 6878.32,
+   "lane": -0.732,
+   "time": 48,
+   "travel": 118.614,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.003
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 7.575,
+     "a": {
+      "s": 6862.653,
+      "d": 0.05,
+      "v": 10.55,
+      "id": 503,
+      "model": "Cedar",
+      "parked": false,
+      "loose": true
+     },
+     "b": {
+      "s": 6858.226,
+      "d": 0.008,
+      "v": 15.762,
+      "parked": false,
+      "loose": false,
+      "yaw": 0.001
+     },
+     "depth": 0.003,
+     "phase": [
+      2,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": 1.34,
+   "phase": 0,
+   "hit": {
+    "time": 1.05,
+    "s": 6761.961,
+    "d": 0.556,
+    "v": 4.007,
+    "impact": 0.082
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 6763.057,
+   "lane": 0.647,
+   "time": 48,
+   "travel": 3.39,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": 2.82,
+   "phase": 0,
+   "hit": {
+    "time": 0.75,
+    "s": 6760.858,
+    "d": 0.47,
+    "v": 2.524,
+    "impact": 0.172
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 6761.279,
+   "lane": 0.504,
+   "time": 48,
+   "travel": 1.641,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": -1.38,
+   "phase": 0,
+   "hit": {
+    "time": 1.525,
+    "s": 6764.387,
+    "d": -1.014,
+    "v": 6.298,
+    "impact": 0.127,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 6774.757,
+     "d": -2.979,
+     "yaw": 0.008,
+     "age": 3.55
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 6768.167,
+   "lane": -0.839,
+   "time": 48,
+   "travel": 8.567,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": -2.87,
+   "phase": 0,
+   "hit": {
+    "time": 1.325,
+    "s": 6763.087,
+    "d": -1.484,
+    "v": 5.623,
+    "impact": 0.173,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 6767.173,
+     "d": -3.562,
+     "yaw": 0.032,
+     "age": 2.325
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 6767.189,
+   "lane": -0.728,
+   "time": 48,
+   "travel": 8.169,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": 1.57,
+   "phase": 0,
+   "hit": {
+    "time": 0.942,
+    "s": 6761.523,
+    "d": 0.527,
+    "v": 3.551,
+    "impact": 0.09
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 6762.379,
+   "lane": 0.605,
+   "time": 48,
+   "travel": 2.719,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": -0.97,
+   "phase": 0,
+   "hit": {
+    "time": 7.558,
+    "s": 6858.12,
+    "d": -0.962,
+    "v": 16.474,
+    "impact": 1,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 6885.746,
+     "d": 3.127,
+     "yaw": -0.228,
+     "age": 4
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 6878.437,
+   "lane": 3.625,
+   "time": 48,
+   "travel": 119.188,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": 3.27,
+   "phase": 0,
+   "hit": {
+    "time": 0.725,
+    "s": 6760.783,
+    "d": 0.468,
+    "v": 2.404,
+    "impact": 0.179
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 6761.162,
+   "lane": 0.505,
+   "time": 48,
+   "travel": 1.526,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 6759.735955,
+   "d": -1.81,
+   "phase": 0,
+   "hit": {
+    "time": 1.417,
+    "s": 6763.705,
+    "d": -1.168,
+    "v": 5.915,
+    "impact": 0.142,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 6772.479,
+     "d": -3.604,
+     "yaw": -0.017,
+     "age": 3.375
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 6767.112,
+   "lane": -1.162,
+   "time": 48,
+   "travel": 7.568,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": 0,
+   "phase": 0,
+   "hit": {
+    "time": 7.883,
+    "s": 9099.82,
+    "d": 0.001,
+    "v": 15.555,
+    "impact": 1,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 9136.788,
+     "d": 0.192,
+     "yaw": 0.007,
+     "age": 4
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 9118.446,
+   "lane": 0.019,
+   "time": 48,
+   "travel": 120.41,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": 1.34,
+   "phase": 0,
+   "hit": {
+    "time": 3.683,
+    "s": 9014.937,
+    "d": 0.911,
+    "v": 1.026,
+    "impact": 1
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 9015.141,
+   "lane": 0.213,
+   "time": 48,
+   "travel": 17.546,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": 2.82,
+   "phase": 0,
+   "hit": {
+    "time": 0.758,
+    "s": 8999.115,
+    "d": 0.469,
+    "v": 2.562,
+    "impact": 0.148
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 8999.561,
+   "lane": 0.517,
+   "time": 48,
+   "travel": 1.662,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": -1.38,
+   "phase": 0,
+   "hit": {
+    "time": 1.508,
+    "s": 9002.365,
+    "d": -0.977,
+    "v": 5.985,
+    "impact": 0.14,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 9012.762,
+     "d": -2.922,
+     "yaw": 0.016,
+     "age": 3.633
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 9005.609,
+   "lane": -0.845,
+   "time": 48,
+   "travel": 7.736,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": -2.87,
+   "phase": 0,
+   "hit": {
+    "time": 1.317,
+    "s": 9001.165,
+    "d": -1.42,
+    "v": 5.344,
+    "impact": 0.189,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 9005.305,
+     "d": -3.394,
+     "yaw": 0.094,
+     "age": 2.625
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 9004.897,
+   "lane": -0.415,
+   "time": 48,
+   "travel": 7.636,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": 1.57,
+   "phase": 0,
+   "hit": {
+    "time": 0.95,
+    "s": 8999.768,
+    "d": 0.523,
+    "v": 3.439,
+    "impact": 0.109
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 9000.568,
+   "lane": 0.592,
+   "time": 48,
+   "travel": 2.643,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": -0.97,
+   "phase": 0,
+   "hit": {
+    "time": 7.917,
+    "s": 9100.194,
+    "d": -0.969,
+    "v": 16.269,
+    "impact": 1,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 9128.86,
+     "d": -0.194,
+     "yaw": -0.109,
+     "age": 4.008
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.004
+    }
+   },
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 9117.713,
+   "lane": 0.509,
+   "time": 48,
+   "travel": 119.888,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.004
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 7.925,
+     "a": {
+      "s": 9104.609,
+      "d": 0.05,
+      "v": 10.55,
+      "id": 503,
+      "model": "Cedar",
+      "parked": false,
+      "loose": true
+     },
+     "b": {
+      "s": 9100.194,
+      "d": -0.969,
+      "v": 16.269,
+      "parked": false,
+      "loose": false,
+      "yaw": 0
+     },
+     "depth": 0.004,
+     "phase": [
+      2,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": 3.27,
+   "phase": 0,
+   "hit": {
+    "time": 0.733,
+    "s": 8999.041,
+    "d": 0.468,
+    "v": 2.44,
+    "impact": 0.156
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 8999.449,
+   "lane": 0.512,
+   "time": 48,
+   "travel": 1.551,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 0,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 8998,
+   "d": -1.81,
+   "phase": 0,
+   "hit": {
+    "time": 1.408,
+    "s": 9001.759,
+    "d": -1.124,
+    "v": 5.639,
+    "impact": 0.157,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 9010.398,
+     "d": -3.548,
+     "yaw": -0.045,
+     "age": 3.425
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 9004.845,
+   "lane": -0.867,
+   "time": 48,
+   "travel": 7.052,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 21,
+   "parked": 0,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": 0,
+   "phase": 0,
+   "hit": {
+    "time": 4.233,
+    "s": 2348.321,
+    "d": 0.267,
+    "v": 15.235,
+    "impact": 0.404
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 2364.262,
+   "lane": 0.891,
+   "time": 48,
+   "travel": 54.233,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 0,
+   "passed": [
+    5,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    2
+   ],
+   "remaining": [
+    3,
+    2
+   ],
+   "maxWait": 30.158,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": 1.34,
+   "phase": 0,
+   "hit": {
+    "time": 0.95,
+    "s": 2312.49,
+    "d": 0.48,
+    "v": 3.849,
+    "impact": 0.113
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2313.535,
+   "lane": 0.516,
+   "time": 48,
+   "travel": 3.118,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 0,
+   "passed": [
+    5,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    4,
+    2
+   ],
+   "remaining": [
+    2,
+    2
+   ],
+   "maxWait": 35.842,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": 2.82,
+   "phase": 0,
+   "hit": {
+    "time": 0.692,
+    "s": 2311.546,
+    "d": 0.428,
+    "v": 2.571,
+    "impact": 0.152
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2312.013,
+   "lane": 0.468,
+   "time": 48,
+   "travel": 1.609,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 0,
+   "passed": [
+    5,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    4,
+    2
+   ],
+   "remaining": [
+    2,
+    2
+   ],
+   "maxWait": 35.933,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": -1.38,
+   "phase": 0,
+   "hit": {
+    "time": 1.467,
+    "s": 2315.352,
+    "d": -1.05,
+    "v": 6.699,
+    "impact": 0.104,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 2328.982,
+     "d": -1.748,
+     "yaw": 0.22,
+     "age": 2.692
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2320.051,
+   "lane": -1.057,
+   "time": 48,
+   "travel": 9.476,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 1,
+   "passed": [
+    2,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    7,
+    2
+   ],
+   "remaining": [
+    7,
+    2
+   ],
+   "maxWait": 43.808,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": -2.87,
+   "phase": 0,
+   "hit": {
+    "time": 1.242,
+    "s": 2313.833,
+    "d": -1.492,
+    "v": 5.917,
+    "impact": 0.193,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 2318.32,
+     "d": -3.576,
+     "yaw": 0.062,
+     "age": 1.8
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 2319.103,
+   "lane": -0.894,
+   "time": 48,
+   "travel": 9.012,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 1,
+   "passed": [
+    2,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    7,
+    2
+   ],
+   "remaining": [
+    7,
+    2
+   ],
+   "maxWait": 44.625,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": 1.57,
+   "phase": 0,
+   "hit": {
+    "time": 0.867,
+    "s": 2312.153,
+    "d": 0.458,
+    "v": 3.481,
+    "impact": 0.112
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2312.992,
+   "lane": 0.513,
+   "time": 48,
+   "travel": 2.577,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 0,
+   "passed": [
+    5,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    4,
+    2
+   ],
+   "remaining": [
+    2,
+    2
+   ],
+   "maxWait": 35.842,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": -0.97,
+   "phase": 0,
+   "hit": {
+    "time": 4.317,
+    "s": 2350.854,
+    "d": 0.049,
+    "v": 14.271,
+    "impact": 0.593,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 2339.354,
+     "d": -2.272,
+     "yaw": 0.176,
+     "age": 4.892
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 2364.744,
+   "lane": 0.9,
+   "time": 48,
+   "travel": 53.671,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 1,
+   "passed": [
+    2,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    7,
+    2
+   ],
+   "remaining": [
+    7,
+    2
+   ],
+   "maxWait": 42.967,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": 3.27,
+   "phase": 0,
+   "hit": {
+    "time": 0.675,
+    "s": 2311.494,
+    "d": 0.425,
+    "v": 2.467,
+    "impact": 0.16
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2311.926,
+   "lane": 0.461,
+   "time": 48,
+   "travel": 1.525,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 0,
+   "passed": [
+    5,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    4,
+    2
+   ],
+   "remaining": [
+    2,
+    2
+   ],
+   "maxWait": 35.842,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 2310.49637,
+   "d": -1.81,
+   "phase": 0,
+   "hit": {
+    "time": 1.35,
+    "s": 2314.574,
+    "d": -1.194,
+    "v": 6.264,
+    "impact": 0.134,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 2327.216,
+     "d": -3.419,
+     "yaw": 0.073,
+     "age": 2.775
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 2318.702,
+   "lane": -1.589,
+   "time": 48,
+   "travel": 8.191,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 41,
+   "parked": 22,
+   "loose": 1,
+   "passed": [
+    2,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    7,
+    2
+   ],
+   "remaining": [
+    7,
+    2
+   ],
+   "maxWait": 44,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": 0,
+   "phase": 0,
+   "hit": {
+    "time": 5.292,
+    "s": 10651.322,
+    "d": 0.027,
+    "v": 7.52,
+    "impact": 1,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 10667.43,
+     "d": -0.538,
+     "yaw": -0.095,
+     "age": 4.008
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.004
+    }
+   },
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10655.7,
+   "lane": 0.106,
+   "time": 48,
+   "travel": 52.873,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    4
+   ],
+   "stopline": [
+    0,
+    1
+   ],
+   "queuePeak": [
+    0,
+    4
+   ],
+   "remaining": [
+    0,
+    4
+   ],
+   "maxWait": 36.025,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.004
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 5.3,
+     "a": {
+      "s": 10655.735,
+      "d": 0.05,
+      "v": 0.462,
+      "id": 503,
+      "model": "Cedar",
+      "parked": false,
+      "loose": true
+     },
+     "b": {
+      "s": 10651.322,
+      "d": 0.027,
+      "v": 7.52,
+      "parked": false,
+      "loose": false,
+      "yaw": 0.024
+     },
+     "depth": 0.004,
+     "phase": [
+      2,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": 1.34,
+   "phase": 0,
+   "hit": {
+    "time": 1.075,
+    "s": 10604.988,
+    "d": 0.552,
+    "v": 3.824,
+    "impact": 0.093
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10605.964,
+   "lane": 0.629,
+   "time": 48,
+   "travel": 3.234,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    4
+   ],
+   "remaining": [
+    0,
+    3
+   ],
+   "maxWait": 40.333,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": 2.82,
+   "phase": 0,
+   "hit": {
+    "time": 0.767,
+    "s": 10603.899,
+    "d": 0.471,
+    "v": 2.342,
+    "impact": 0.195
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10604.268,
+   "lane": 0.472,
+   "time": 48,
+   "travel": 1.564,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    4
+   ],
+   "remaining": [
+    0,
+    3
+   ],
+   "maxWait": 40.7,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": -1.38,
+   "phase": 0,
+   "hit": {
+    "time": 1.5,
+    "s": 10606.988,
+    "d": -0.955,
+    "v": 5.81,
+    "impact": 0.147,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 10619.151,
+     "d": -2.938,
+     "yaw": 0.008,
+     "age": 3.083
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10609.966,
+   "lane": -0.86,
+   "time": 48,
+   "travel": 7.293,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    2
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    7
+   ],
+   "remaining": [
+    0,
+    7
+   ],
+   "maxWait": 44.092,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": -2.87,
+   "phase": 0,
+   "hit": {
+    "time": 1.292,
+    "s": 10605.762,
+    "d": -1.336,
+    "v": 5.186,
+    "impact": 0.223,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 10611.035,
+     "d": -3.345,
+     "yaw": 0.075,
+     "age": 3.033
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10609.473,
+   "lane": -0.116,
+   "time": 48,
+   "travel": 7.407,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    2
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    7
+   ],
+   "remaining": [
+    0,
+    7
+   ],
+   "maxWait": 44.792,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": 1.57,
+   "phase": 0,
+   "hit": {
+    "time": 0.967,
+    "s": 10604.566,
+    "d": 0.523,
+    "v": 3.405,
+    "impact": 0.097
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10605.328,
+   "lane": 0.594,
+   "time": 48,
+   "travel": 2.604,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    4
+   ],
+   "remaining": [
+    0,
+    3
+   ],
+   "maxWait": 40.7,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": -0.97,
+   "phase": 0,
+   "hit": {
+    "time": 3.442,
+    "s": 10624.117,
+    "d": -0.979,
+    "v": 10.746,
+    "impact": 0.091,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 10636.137,
+     "d": -1.866,
+     "yaw": 2.33,
+     "age": 2.683
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 10631.15,
+   "lane": -1.079,
+   "time": 48,
+   "travel": 28.436,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    2
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    7
+   ],
+   "remaining": [
+    0,
+    7
+   ],
+   "maxWait": 44.258,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": 3.27,
+   "phase": 0,
+   "hit": {
+    "time": 0.75,
+    "s": 10603.85,
+    "d": 0.463,
+    "v": 2.247,
+    "impact": 0.204
+   },
+   "settled": [],
+   "stats": {},
+   "loose": 0,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10604.186,
+   "lane": 0.462,
+   "time": 48,
+   "travel": 1.487,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 0,
+   "passed": [
+    0,
+    5
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    4
+   ],
+   "remaining": [
+    0,
+    3
+   ],
+   "maxWait": 40.792,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 10602.799492,
+   "d": -1.81,
+   "phase": 0,
+   "hit": {
+    "time": 1.4,
+    "s": 10606.403,
+    "d": -1.099,
+    "v": 5.48,
+    "impact": 0.164,
+    "id": 505
+   },
+   "settled": [
+    {
+     "id": 505,
+     "s": 10614.916,
+     "d": -3.458,
+     "yaw": -0.048,
+     "age": 3.467
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 10609.329,
+   "lane": -0.755,
+   "time": 48,
+   "travel": 6.759,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 22,
+   "parked": 7,
+   "loose": 1,
+   "passed": [
+    0,
+    2
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    7
+   ],
+   "remaining": [
+    0,
+    7
+   ],
+   "maxWait": 44.517,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": 0,
+   "phase": 0,
+   "hit": {
+    "time": 13.367,
+    "s": 379.309,
+    "d": -0.004,
+    "v": 18.149,
+    "impact": 1,
+    "id": 2
+   },
+   "settled": [
+    {
+     "id": 2,
+     "s": 424.477,
+     "d": 2.487,
+     "yaw": 0.271,
+     "age": 0.575
+    },
+    {
+     "id": 517,
+     "s": 428.562,
+     "d": 3.553,
+     "yaw": 0.22,
+     "age": 0.867
+    }
+   ],
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.005
+    }
+   },
+   "loose": 2,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 404.445,
+   "lane": 0.61,
+   "time": 48,
+   "travel": 254.047,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 2,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {
+    "player": {
+     "episodes": 1,
+     "samples": 1,
+     "max": 0.005
+    }
+   },
+   "first": [
+    {
+     "type": "player",
+     "t": 13.375,
+     "a": {
+      "s": 383.708,
+      "d": 0.08,
+      "v": 10.98,
+      "id": 2,
+      "model": "Cedar",
+      "parked": false,
+      "loose": true
+     },
+     "b": {
+      "s": 379.309,
+      "d": -0.004,
+      "v": 18.149,
+      "parked": false,
+      "loose": false,
+      "yaw": 0.002
+     },
+     "depth": 0.005,
+     "phase": [
+      0,
+      0
+     ]
+    }
+   ],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": 1.34,
+   "phase": 0,
+   "hit": {
+    "time": 13.383,
+    "s": 379.443,
+    "d": 1.336,
+    "v": 19.595,
+    "impact": 1,
+    "id": 2
+   },
+   "settled": [
+    {
+     "id": 2,
+     "s": 410.031,
+     "d": -1.582,
+     "yaw": -0.917,
+     "age": 3.742
+    },
+    {
+     "id": 515,
+     "s": 382.113,
+     "d": 3.743,
+     "yaw": 0.035,
+     "age": 3.883
+    }
+   ],
+   "stats": {},
+   "loose": 2,
+   "crashes": 3
+  },
+  "bad": false,
+  "report": {
+   "at": 403.482,
+   "lane": -1.625,
+   "time": 48,
+   "travel": 254.4,
+   "crashes": 3,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 2,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": 2.82,
+   "phase": 0,
+   "hit": {
+    "time": 1.983,
+    "s": 156.794,
+    "d": 2.415,
+    "v": 3.344,
+    "impact": 0.611,
+    "id": 509
+   },
+   "settled": [
+    {
+     "id": 509,
+     "s": 162.621,
+     "d": 3.491,
+     "yaw": -0.014,
+     "age": 4
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 157.597,
+   "lane": 2.619,
+   "time": 48,
+   "travel": 7.669,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": -1.38,
+   "phase": 0,
+   "hit": {
+    "time": 1.483,
+    "s": 154.126,
+    "d": -0.891,
+    "v": 5.313,
+    "impact": 0.169,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 167.51,
+     "d": -2.373,
+     "yaw": 0.072,
+     "age": 3.283
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 156.437,
+   "lane": -0.826,
+   "time": 48,
+   "travel": 6.154,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": -2.87,
+   "phase": 0,
+   "hit": {
+    "time": 1.292,
+    "s": 153.099,
+    "d": -1.241,
+    "v": 4.827,
+    "impact": 0.247,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 159.261,
+     "d": -3.672,
+     "yaw": -0.032,
+     "age": 3.35
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 156.064,
+   "lane": -0.313,
+   "time": 48,
+   "travel": 6.32,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": 1.57,
+   "phase": 0,
+   "hit": {
+    "time": 1.975,
+    "s": 156.967,
+    "d": 1.426,
+    "v": 3.981,
+    "impact": 0.481,
+    "id": 509
+   },
+   "settled": [
+    {
+     "id": 509,
+     "s": 161.864,
+     "d": 3.461,
+     "yaw": 0.268,
+     "age": 3.658
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 2
+  },
+  "bad": false,
+  "report": {
+   "at": 157.97,
+   "lane": 1.669,
+   "time": 48,
+   "travel": 7.746,
+   "crashes": 2,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": -0.97,
+   "phase": 0,
+   "hit": {
+    "time": 3.567,
+    "s": 171.454,
+    "d": -1.007,
+    "v": 9.608,
+    "impact": 0.315,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 183.536,
+     "d": -3.576,
+     "yaw": -0.012,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 178.231,
+   "lane": -1.59,
+   "time": 48,
+   "travel": 27.911,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": 3.27,
+   "phase": 0,
+   "hit": {
+    "time": 1.975,
+    "s": 156.651,
+    "d": 2.707,
+    "v": 3.71,
+    "impact": 0.544,
+    "id": 509
+   },
+   "settled": [
+    {
+     "id": 509,
+     "s": 162.154,
+     "d": 3.333,
+     "yaw": -0.355,
+     "age": 4.008
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 157.633,
+   "lane": 2.996,
+   "time": 48,
+   "travel": 7.831,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "x": 150.4,
+   "d": -1.81,
+   "phase": 0,
+   "hit": {
+    "time": 1.4,
+    "s": 153.679,
+    "d": -1.028,
+    "v": 5.078,
+    "impact": 0.189,
+    "id": 503
+   },
+   "settled": [
+    {
+     "id": 503,
+     "s": 162.014,
+     "d": -3.121,
+     "yaw": 0.013,
+     "age": 3.575
+    }
+   ],
+   "stats": {},
+   "loose": 1,
+   "crashes": 1
+  },
+  "bad": false,
+  "report": {
+   "at": 156.108,
+   "lane": -0.604,
+   "time": 48,
+   "travel": 5.959,
+   "crashes": 1,
+   "turns": 0,
+   "lesson": "",
+   "cruise": false,
+   "moving": 23,
+   "parked": 26,
+   "loose": 1,
+   "passed": [
+    0,
+    0
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    0,
+    0
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 0,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ }
+]

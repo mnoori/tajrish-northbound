@@ -1,0 +1,2054 @@
+[
+ {
+  "row": {
+   "arm": 0,
+   "offset": -34,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    6,
+    3
+   ],
+   "entries": [
+    18,
+    16
+   ],
+   "maxWait": 39.95,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 5,
+   "post": 11,
+   "atRelease": 6,
+   "stillWaiting": 0,
+   "releaseTime": 19.025,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    7.683
+   ],
+   [
+    25,
+    0,
+    8.825
+   ],
+   [
+    23,
+    0,
+    10.033
+   ],
+   [
+    21,
+    0,
+    11.167
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ]
+  ],
+  "report": {
+   "at": 3253.246,
+   "lane": 0.019,
+   "time": 120,
+   "travel": 906.734,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 55,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    18,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    6,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 39.95,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": -16.6,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    6,
+    3
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 37.567,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 5,
+   "post": 11,
+   "atRelease": 6,
+   "stillWaiting": 0,
+   "releaseTime": 19.025,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    5.625
+   ],
+   [
+    25,
+    0,
+    6.283
+   ],
+   [
+    23,
+    0,
+    7.392
+   ],
+   [
+    21,
+    0,
+    8.6
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ]
+  ],
+  "report": {
+   "at": 3278.505,
+   "lane": -0.008,
+   "time": 120,
+   "travel": 914.584,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    6,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 37.567,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": -10.79,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    6,
+    8
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 58.392,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 16,
+   "atRelease": 11,
+   "stillWaiting": 0,
+   "releaseTime": 21,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    5.133
+   ],
+   [
+    25,
+    0,
+    5.833
+   ],
+   [
+    23,
+    0,
+    6.483
+   ],
+   [
+    21,
+    0,
+    7.7
+   ],
+   [
+    125,
+    1,
+    18.983
+   ],
+   [
+    123,
+    1,
+    19.025
+   ],
+   [
+    124,
+    1,
+    19.692
+   ],
+   [
+    121,
+    1,
+    19.733
+   ],
+   [
+    122,
+    1,
+    20.342
+   ],
+   [
+    118,
+    1,
+    20.367
+   ],
+   [
+    120,
+    1,
+    21
+   ]
+  ],
+  "report": {
+   "at": 3284.289,
+   "lane": -0.017,
+   "time": 120,
+   "travel": 914.558,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    6,
+    8
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 58.392,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": -8,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    6,
+    8
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 58.392,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 16,
+   "atRelease": 11,
+   "stillWaiting": 0,
+   "releaseTime": 21,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    4.883
+   ],
+   [
+    25,
+    0,
+    5.608
+   ],
+   [
+    23,
+    0,
+    6.275
+   ],
+   [
+    21,
+    0,
+    7.292
+   ],
+   [
+    125,
+    1,
+    18.983
+   ],
+   [
+    123,
+    1,
+    19.025
+   ],
+   [
+    124,
+    1,
+    19.692
+   ],
+   [
+    121,
+    1,
+    19.733
+   ],
+   [
+    122,
+    1,
+    20.342
+   ],
+   [
+    118,
+    1,
+    20.367
+   ],
+   [
+    120,
+    1,
+    21
+   ]
+  ],
+  "report": {
+   "at": 3287.067,
+   "lane": -0.019,
+   "time": 120,
+   "travel": 914.546,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 55,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    6,
+    8
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 58.392,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": 8,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    8
+   ],
+   "entries": [
+    16,
+    16
+   ],
+   "maxWait": 58.392,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 16,
+   "atRelease": 11,
+   "stillWaiting": 0,
+   "releaseTime": 21,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    3.058
+   ],
+   [
+    25,
+    0,
+    4.092
+   ],
+   [
+    23,
+    0,
+    4.942
+   ],
+   [
+    21,
+    0,
+    5.683
+   ],
+   [
+    125,
+    1,
+    18.983
+   ],
+   [
+    123,
+    1,
+    19.025
+   ],
+   [
+    124,
+    1,
+    19.692
+   ],
+   [
+    121,
+    1,
+    19.733
+   ],
+   [
+    122,
+    1,
+    20.342
+   ],
+   [
+    118,
+    1,
+    20.367
+   ],
+   [
+    120,
+    1,
+    21
+   ]
+  ],
+  "report": {
+   "at": 3302.931,
+   "lane": 0.017,
+   "time": 120,
+   "travel": 914.414,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    16,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    8
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 58.392,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": 10.79,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    8
+   ],
+   "entries": [
+    16,
+    16
+   ],
+   "maxWait": 58.392,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 16,
+   "atRelease": 11,
+   "stillWaiting": 0,
+   "releaseTime": 21,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    2.608
+   ],
+   [
+    25,
+    0,
+    3.767
+   ],
+   [
+    23,
+    0,
+    4.667
+   ],
+   [
+    21,
+    0,
+    5.45
+   ],
+   [
+    125,
+    1,
+    18.983
+   ],
+   [
+    123,
+    1,
+    19.025
+   ],
+   [
+    124,
+    1,
+    19.692
+   ],
+   [
+    121,
+    1,
+    19.733
+   ],
+   [
+    122,
+    1,
+    20.342
+   ],
+   [
+    118,
+    1,
+    20.367
+   ],
+   [
+    120,
+    1,
+    21
+   ]
+  ],
+  "report": {
+   "at": 3305.67,
+   "lane": 0.02,
+   "time": 120,
+   "travel": 914.363,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    16,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    8
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 58.392,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": 13,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    8
+   ],
+   "entries": [
+    16,
+    16
+   ],
+   "maxWait": 58.392,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 16,
+   "atRelease": 11,
+   "stillWaiting": 0,
+   "releaseTime": 21,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    2.192
+   ],
+   [
+    25,
+    0,
+    3.483
+   ],
+   [
+    23,
+    0,
+    4.442
+   ],
+   [
+    21,
+    0,
+    5.25
+   ],
+   [
+    125,
+    1,
+    18.983
+   ],
+   [
+    123,
+    1,
+    19.025
+   ],
+   [
+    124,
+    1,
+    19.692
+   ],
+   [
+    121,
+    1,
+    19.733
+   ],
+   [
+    122,
+    1,
+    20.342
+   ],
+   [
+    118,
+    1,
+    20.367
+   ],
+   [
+    120,
+    1,
+    21
+   ]
+  ],
+  "report": {
+   "at": 3307.848,
+   "lane": 0.02,
+   "time": 120,
+   "travel": 914.332,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    16,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    8
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 58.392,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": 24,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    8
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 58.392,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 16,
+   "atRelease": 11,
+   "stillWaiting": 0,
+   "releaseTime": 21,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    26,
+    0,
+    1.283
+   ],
+   [
+    25,
+    0,
+    3.05
+   ],
+   [
+    23,
+    0,
+    4.133
+   ],
+   [
+    21,
+    0,
+    5.008
+   ],
+   [
+    125,
+    1,
+    18.983
+   ],
+   [
+    123,
+    1,
+    19.025
+   ],
+   [
+    124,
+    1,
+    19.692
+   ],
+   [
+    121,
+    1,
+    19.733
+   ],
+   [
+    122,
+    1,
+    20.342
+   ],
+   [
+    118,
+    1,
+    20.367
+   ],
+   [
+    120,
+    1,
+    21
+   ]
+  ],
+  "report": {
+   "at": 3318.811,
+   "lane": 0.007,
+   "time": 120,
+   "travel": 914.298,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 55,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    8
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 58.392,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 0,
+   "offset": 37,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    3
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 24.108,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 5,
+   "post": 11,
+   "atRelease": 4,
+   "stillWaiting": 0,
+   "releaseTime": 19.025,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    23,
+    0,
+    2
+   ],
+   [
+    21,
+    0,
+    3.483
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ]
+  ],
+  "report": {
+   "at": 3331.883,
+   "lane": 0,
+   "time": 120,
+   "travel": 914.369,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 56,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 24.108,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": -34,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    5
+   ],
+   "entries": [
+    17,
+    17
+   ],
+   "maxWait": 40.492,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 8,
+   "post": 9,
+   "atRelease": 5,
+   "stillWaiting": 0,
+   "releaseTime": 21.95,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    124,
+    1,
+    19.633
+   ],
+   [
+    122,
+    1,
+    20.275
+   ],
+   [
+    120,
+    1,
+    20.933
+   ],
+   [
+    119,
+    1,
+    21.95
+   ]
+  ],
+  "report": {
+   "at": 11368.215,
+   "lane": -0.005,
+   "time": 120,
+   "travel": 729.411,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 55,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    17
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    5
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 40.492,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": -16.6,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    5
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 52.192,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 8,
+   "post": 9,
+   "atRelease": 4,
+   "stillWaiting": 0,
+   "releaseTime": 20.917,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    124,
+    1,
+    19.617
+   ],
+   [
+    122,
+    1,
+    20.267
+   ],
+   [
+    120,
+    1,
+    20.917
+   ]
+  ],
+  "report": {
+   "at": 11368.419,
+   "lane": -0.004,
+   "time": 120,
+   "travel": 712.215,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    5
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 52.192,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": -10.79,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    9,
+    5
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 47.85,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 17,
+   "atRelease": 12,
+   "stillWaiting": 0,
+   "releaseTime": 42.95,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    24,
+    0,
+    8.442
+   ],
+   [
+    27,
+    0,
+    8.442
+   ],
+   [
+    22,
+    0,
+    9.158
+   ],
+   [
+    26,
+    0,
+    9.183
+   ],
+   [
+    19,
+    0,
+    9.883
+   ],
+   [
+    25,
+    0,
+    9.892
+   ],
+   [
+    23,
+    0,
+    10.95
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    124,
+    1,
+    18.992
+   ],
+   [
+    122,
+    1,
+    19.7
+   ],
+   [
+    120,
+    1,
+    20.358
+   ],
+   [
+    21,
+    0,
+    42.95
+   ]
+  ],
+  "report": {
+   "at": 11559.322,
+   "lane": 0,
+   "time": 120,
+   "travel": 897.307,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 53,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    9,
+    5
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 47.85,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": -8,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    9,
+    5
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 47.575,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 17,
+   "atRelease": 12,
+   "stillWaiting": 0,
+   "releaseTime": 42.95,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    24,
+    0,
+    8.167
+   ],
+   [
+    27,
+    0,
+    8.167
+   ],
+   [
+    22,
+    0,
+    8.883
+   ],
+   [
+    26,
+    0,
+    8.908
+   ],
+   [
+    19,
+    0,
+    9.608
+   ],
+   [
+    25,
+    0,
+    9.617
+   ],
+   [
+    23,
+    0,
+    10.675
+   ],
+   [
+    124,
+    1,
+    18.842
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    122,
+    1,
+    19.575
+   ],
+   [
+    120,
+    1,
+    20.233
+   ],
+   [
+    21,
+    0,
+    42.95
+   ]
+  ],
+  "report": {
+   "at": 11562.159,
+   "lane": 0,
+   "time": 120,
+   "travel": 897.354,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    9,
+    5
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 47.575,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": 8,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    9,
+    3
+   ],
+   "entries": [
+    17,
+    15
+   ],
+   "maxWait": 48.492,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 17,
+   "atRelease": 12,
+   "stillWaiting": 0,
+   "releaseTime": 43.742,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    124,
+    1,
+    3.058
+   ],
+   [
+    122,
+    1,
+    4.092
+   ],
+   [
+    24,
+    0,
+    9.083
+   ],
+   [
+    27,
+    0,
+    9.083
+   ],
+   [
+    22,
+    0,
+    9.8
+   ],
+   [
+    26,
+    0,
+    9.825
+   ],
+   [
+    19,
+    0,
+    10.525
+   ],
+   [
+    25,
+    0,
+    10.533
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ],
+   [
+    23,
+    0,
+    43.025
+   ],
+   [
+    21,
+    0,
+    43.742
+   ]
+  ],
+  "report": {
+   "at": 11578.282,
+   "lane": 0,
+   "time": 120,
+   "travel": 897.477,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    15
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    9,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 48.492,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": 10.79,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    9,
+    3
+   ],
+   "entries": [
+    17,
+    15
+   ],
+   "maxWait": 48.125,
+   "blocked": true,
+   "greenLeaks": 0,
+   "prior": 0,
+   "post": 17,
+   "atRelease": 12,
+   "stillWaiting": 0,
+   "releaseTime": 42.95,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    124,
+    1,
+    2.608
+   ],
+   [
+    122,
+    1,
+    3.758
+   ],
+   [
+    24,
+    0,
+    8.717
+   ],
+   [
+    27,
+    0,
+    8.717
+   ],
+   [
+    22,
+    0,
+    9.433
+   ],
+   [
+    26,
+    0,
+    9.458
+   ],
+   [
+    19,
+    0,
+    10.158
+   ],
+   [
+    25,
+    0,
+    10.167
+   ],
+   [
+    23,
+    0,
+    11.225
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ],
+   [
+    21,
+    0,
+    42.95
+   ]
+  ],
+  "report": {
+   "at": 11581.086,
+   "lane": 0,
+   "time": 120,
+   "travel": 897.491,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 54,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    15
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    9,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 48.125,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": 13,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    7,
+    3
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 36.208,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 2,
+   "post": 15,
+   "atRelease": 11,
+   "stillWaiting": 0,
+   "releaseTime": 19.025,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    125,
+    1,
+    2.192
+   ],
+   [
+    124,
+    1,
+    3.483
+   ],
+   [
+    122,
+    1,
+    4.442
+   ],
+   [
+    24,
+    0,
+    9.45
+   ],
+   [
+    25,
+    0,
+    9.458
+   ],
+   [
+    22,
+    0,
+    10.167
+   ],
+   [
+    23,
+    0,
+    10.167
+   ],
+   [
+    21,
+    0,
+    10.825
+   ],
+   [
+    19,
+    0,
+    10.892
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ]
+  ],
+  "report": {
+   "at": 11583.306,
+   "lane": 0,
+   "time": 120,
+   "travel": 897.501,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 55,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    7,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 36.208,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": 24,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    6,
+    3
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 34.742,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 2,
+   "post": 15,
+   "atRelease": 10,
+   "stillWaiting": 0,
+   "releaseTime": 19.025,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    124,
+    1,
+    1.275
+   ],
+   [
+    122,
+    1,
+    3.042
+   ],
+   [
+    24,
+    0,
+    7.983
+   ],
+   [
+    25,
+    0,
+    7.992
+   ],
+   [
+    22,
+    0,
+    8.7
+   ],
+   [
+    23,
+    0,
+    8.7
+   ],
+   [
+    21,
+    0,
+    9.358
+   ],
+   [
+    19,
+    0,
+    9.425
+   ],
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ]
+  ],
+  "report": {
+   "at": 11594.366,
+   "lane": 0,
+   "time": 120,
+   "travel": 897.561,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 55,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    6,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 34.742,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ },
+ {
+  "row": {
+   "arm": 1,
+   "offset": 37,
+   "phase": 0,
+   "hold": 50,
+   "peak": [
+    5,
+    3
+   ],
+   "entries": [
+    17,
+    16
+   ],
+   "maxWait": 24.108,
+   "blocked": false,
+   "greenLeaks": 0,
+   "prior": 8,
+   "post": 9,
+   "atRelease": 2,
+   "stillWaiting": 0,
+   "releaseTime": 19.025,
+   "redFlat": 0,
+   "red": [
+    0,
+    0
+   ],
+   "stats": {},
+   "loose": 0,
+   "crashes": 0
+  },
+  "bad": false,
+  "waiting": [],
+  "times": [
+   [
+    118,
+    1,
+    18.975
+   ],
+   [
+    120,
+    1,
+    19.025
+   ]
+  ],
+  "report": {
+   "at": 11607.424,
+   "lane": 0,
+   "time": 120,
+   "travel": 897.619,
+   "crashes": 0,
+   "turns": 0,
+   "lesson": "",
+   "cruise": true,
+   "moving": 56,
+   "parked": 28,
+   "loose": 0,
+   "passed": [
+    17,
+    16
+   ],
+   "stopline": [
+    0,
+    0
+   ],
+   "queuePeak": [
+    5,
+    3
+   ],
+   "remaining": [
+    0,
+    0
+   ],
+   "maxWait": 24.108,
+   "stats": {},
+   "first": [],
+   "worst": null
+  }
+ }
+]

@@ -1,0 +1,133 @@
+# Per-speaker lines. Order is the body/voice correspondence in Screenplay.local_cast.
+# The English text is subtitled for spoken rhythm. The optional third field is used only at recording.
+[memory]
+بابام اینجا ساعت تعمیر می‌کرد. منم شاگردش بودم.|Dad fixed watches here. I was his apprentice.
+وقتی دلم می‌گیره، از ونک تا اینجا پیاده میام.|When I’m down, I walk all the way from Vanak.|وقتی دلم می‌گیره، اَز وَنَک تا اینجا پیاده میام.
+یه بار از برفِ تیرماه عکس گرفتم. هنوز کسی باور نمی‌کنه.|I shot snow in July once. Nobody believes me.
+بچه که بودم می‌خواستم رانندهٔ اتوبوس شم.|I wanted to drive a bus when I was little.
+عروسی‌مون بارون اومد. همه تا خونه رقصیدیم.|It rained on our wedding day. We danced all the way home.
+اولین فیلممو با گوشیِ مامانم ساختم.|I shot my first film on Mum’s phone.|اَوَّلین فیلمَم رو با گوشیِ مامانَم ساختم.
+یه عمره هر پنجشنبه با رفیقام اینجا قرار داریم.|My friends and I have met here on Thursdays for years.
+من و خواهرم سر رنگ گل‌ها دعوامون می‌شه.|My sister and I always argue about the flower colors.|مَن و خواهَرم سَرِ رَنگِ گُل‌ها دعوامون می‌شه.
+حتی تو مرداد هم، زیر چنارای ولیعصر خنکه.|Even in August it’s cool under the plane trees on Valiasr.|حتّی تو مُرداد هَم، زیرِ چِنارایِ ولیعصر خُنَکه.
+تو این شلوغی، صدای بابامو از اون سر میدون می‌شناسم.|I can pick out Dad’s voice across that whole crowd.
+یه آهنگ ساختم که اولش صدای همین خیابونه.|One of my songs opens with the sound of this street.
+من از بچگی فکر می‌کردم اون کوه دنبال ماشینمون میاد.|As a kid I thought the mountain was following our car.
+[great]
+از تو بازار برو تا تکیه. میوه‌ها اونجاست.|Go through the bazaar to the Tekiyeh. That’s where the fruit is.|از تو بازار برو تا تِکیه. میوه‌ها اونجاست.
+تهِ بازار، همون‌جا که سقفش می‌ره بالا.|At the far end of the bazaar, where the roof opens up.
+برو تو بازار، تا برسی به اون سقف چوبی.|Head into the bazaar till you see the timber roof.
+تو بازار بوی ادویه رو بگیر برو، می‌رسی به تکیه.|In the bazaar, follow the spices to the Tekiyeh.|تو بازار بوی اَدویه رو بگیر بُرو، می‌رِسی به تِکیه.
+تکیه رو می‌گی؟ از همین بازار راه داره.|The Tekiyeh? You can get there through the bazaar.|تِکیه رو می‌گی؟ اَز هَمین بازار راه دارِه.
+یه کم تو بازار بری جلو، سر از تکیه درمیاری.|Keep going through the bazaar. You’ll reach the Tekiyeh.|یه کَم تو بازار بِری جِلو، سَر اَز تِکیه دَر میاری.
+تو بازار، هر جا نور از سقف می‌ریزه پایین. همون‌جاست.|Look for light pouring through the bazaar roof. That’s it.
+اون سر بازار، کنار بساط میوه‌فروشا.|At the end of the bazaar by the fruit stands.
+تکیه پشت بازاره. از تو بازار نزدیک‌تره.|The Tekiyeh’s behind the bazaar. Cut through the stalls.|تِکیه پُشتِ بازارِه. اَز تو بازار نَزدیک تَرِه.
+برو تا جایی که بازار یهو باز می‌شه.|Keep going until the bazaar suddenly opens out.
+برو سمت سر و صدای میوه‌فروشا، توی بازار.|Follow the fruit sellers’ voices into the bazaar.
+تکیه؟ از تو بازار برو. سر راهتم کلی خوراکیه!|The Tekiyeh? Go through the bazaar. Lots of snacks on the way!|تِکیه؟ اَز تو بازار بُرو. سَرِ راهِت هَم کُلّی خوراکیِه!
+[pool]
+برگرد سمت میدون، آب‌نما رو که دیدی وایسا.|Head back to the square. Stop at the fountain.
+من می‌گم برو وسط میدون، پیش گل‌ها.|I’d go right into the square, by the flowers.|من می‌گم برو وَسَطِ میدون، پیشِ گُل‌ها.
+از کنار فواره، کوه کامل می‌افته توی عکس.|By the fountain you can fit the whole mountain in the frame.|از کنارِ فواره، کوه کامل می‌اُفته تویِ عکس.
+برو وسط میدون، همون دور و بر فواره.|Go to the square, right by the fountain.|برو وسطِ میدون، هَمون دور و بَرِ فَوّاره.
+برو تا میدون، کنار آب بشین یه نفس بگیر.|Go sit by the fountain in the square for a breather.
+میدون تجریش. یه دور، دورِ حوض بزن.|Tajrish Square. Take a lap around the pool.
+اینجا همه قرارامون پای فواره‌ست.|We always meet right at the fountain.|اینجا هَمه قَرارامون پایِ فَوّاره‌ست.
+گل‌های وسط میدون رو دیدی؟ اونجا رو از دست نده.|Seen the flower beds in the square? Don’t miss them.|گُل‌هایِ وَسَطِ میدون رو دیدی؟ اونجا رو اَز دَست نَدِه.
+می‌دونی کجا خوبه؟ کنار حوض، وسط میدون.|Know a good spot? By the pool in the square.
+وسط میدون، پیش فواره. از اونجا همه‌جا پیداست.|The fountain in the square. You can see everything from there.
+برو سمت میدون، صدای آب رو می‌شنوی.|Head for the square. You’ll hear the fountain.
+وسط میدون، کنار فواره. شاید رنگین‌کمون دیدی.|Look low in the spray. You might see a rainbow.
+[deck]
+از پل عابرِ شهرداری برو بالا، میدون زیر پاته.|Climb the Shahrdari footbridge. The square’s at your feet.
+برو روی پل، همون که رو خیابون شهرداریه.|Go up on the bridge over Shahrdari Street.
+از پل عابرِ شهرداری عکس بگیر. رو به کوه.|Shoot from the Shahrdari footbridge, facing the mountains.
+بالای پل عابر، یه لحظه وایسا. می‌فهمی چی می‌گم.|Stop at the top of the footbridge. You’ll see what I mean.
+پله‌ها رو می‌بینی؟ از همون‌جا برو بالا روی پل.|See those stairs? Take them up to the footbridge.|پِلّه‌ها رو می‌بینی؟ از هَمون‌جا بِرو بالا روی پُل.
+پل عابرِ شهرداری. از بالا از ماشینا فیلم بگیر.|Shahrdari footbridge. Film the cars from above.
+تا بالای پل عابر بیشتر از چند تا پله نیست.|Just take the stairs up to the footbridge.
+تا سرِ پُل برو، اون بالا رو به میدون وایسا.|Up on the bridge. Stand facing the square.
+پل عابرو می‌بینی؟ برو بالا، رو به غرب نگاه کن.|See the footbridge? Go up and look west.
+من جات بودم می‌رفتم رو پل عابرِ شهرداری.|I’d go up on the Shahrdari footbridge.
+روی پُل وایسا. صدا از هر دو طرف میاد.|Stand on the bridge. You’ll hear traffic on both sides.
+اون بالا، روی پل. فقط گوشیتو سفت بگیر!|Up on the footbridge. Just hold on to your phone!|اُون بالا، رویِ پُل. فَقَط گوشیتو سِفت بِگیر!
+[water]
+اون طرف میدون، لبِ رودخونهٔ دربند.|Past the square. Down by the Darband River.
+لب رودخونه برو، اونجا هوا خنک‌تره.|Walk by the river. It’s cooler there.
+برو کنار رودخونه. دوربینو نزدیک آب بگیر.|Go to the river. Get your camera low by the water.
+کنار رودخونهٔ دربند یه کم خلوت‌تره.|The Darband riverside is a little quieter.
+راهِ کنار رودخونهٔ دربندو برو، پشیمون نمی‌شی.|Try the path by the Darband River. You’ll be glad you did.
+دربند، لب آب. دوربین رو بگیر سمت کوه.|The Darband River. Point your camera at the mountains.
+من همیشه کنار رودخونه قدم می‌زنم.|I always walk along the river.
+برو لب رودخونه، بوی خاک نم‌خورده میاد.|Down by the river you can smell the wet earth.|بُرو لَبِ رودخونه، بویِ خاکِ نَم خورده میاد.
+اون سمت که می‌ره به دربند، لب رودخونه.|Toward Darband, right by the river.
+تا کنار رودخونه راهی نیست. این‌وری برو.|The river’s close. Go this way.
+صدای آبو دنبال کن تا برسی به رودخونه.|Follow the sound of water to the river.
+یه قدمی تا رودخونه بزن. اونجا قشنگه.|Take a walk to the river. It’s lovely there.
+[upstairs]
+پله‌های عمارتو بگیر برو بالا، برس به ایوون.|Climb the stairs of the mansion to the balcony.
+تا ته باغ برو، بعد از پله‌ها برو بالا.|Go to the end of the garden, then up the steps.
+بالای پله‌ها، پشت به عمارت وایسا. یه قاب عالیه.|Top of the stairs, back to the mansion. That’s your shot.
+ایوونِ موزه رو دیدی؟ از پله‌ها برو بالا.|Seen the museum balcony? Take the stairs up.
+از بغل عمارت پله می‌خوره، برو بالا.|There are stairs by the side of the mansion. Head up.
+همهٔ باغ از ایوون موزه تو یه قاب جا می‌شه.|The whole garden fits in one shot from the museum balcony.
+برو روی ایوون، از اون بالا باغ دیدن داره.|Try the balcony. The garden’s worth seeing from up there.
+پله‌ها رو که رفتی بالا، برگرد سمت حوض.|Once you’re up the stairs, turn back toward the pool.
+آخرِ باغ، بالای پله‌های عمارت.|End of the garden. Top of the mansion stairs.
+از روی ایوون موزه، به باغ نگاه کن.|Look out at the garden from the museum balcony.|اَز رویِ اِیوونِ موزه، به باغ نِگاه کُن.
+پله‌ها می‌ره به ایوون، اون بالا آرومه.|The stairs lead to the balcony. It’s peaceful up there.
+برو بالای پله‌ها. اون بالا همه‌چی شبیه فیلمه.|Go up the stairs. Everything looks like a film up there.
+[gate]
+راهِ کنار آب رو تا درِ باغ برو.|Follow the water to the garden gate.
+از جلوی درِ باغ، عمارت خیلی قشنگه.|The mansion looks beautiful from the garden gate.
+از ورودی، وسطِ دو ردیف درخت عکس بگیر.|At the entrance, shoot between the two rows of trees.
+برگرد سمت درِ باغ. از اونجا شروع کن.|Go back to the gate. Start there.
+همین راهو بگیر تا برسی به درِ باغ.|Follow the path all the way to the gate.
+جلوی درِ باغ وایسا، عمارت درست وسط می‌افته.|Stand at the gate. The mansion will be dead centre.
+درختا رو دنبال کن تا ورودی باغ.|Follow the trees to the garden entrance.
+از دمِ در نگاه کن، انگار باغ تموم نمی‌شه.|Look in from the gate. The garden goes on forever.
+بیا پایین، کنار آب تا دمِ در برو.|Come down and walk along the water to the gate.
+برگرد تا ورودی باغ، طرفِ ولیعصر.|Back to the garden entrance on the Valiasr side.
+همین مسیر کنار آب می‌ره تا در باغ.|This path by the water leads to the gate.|هَمین مَسیرِ کِنارِ آب می‌رِه تا دَرِ باغ.
+دمِ درِ باغ یه عکس بگیر، رو به عمارت.|Take a picture from the gate, facing the mansion.
+[evening]
+بارون که بند میاد، میدون می‌شه آینه.|When the rain stops, the square’s a mirror.
+چراغا افتادن توی آب. دیدی؟|See those lights reflected in the water?
+باور می‌کنی این رنگِ آبی ده دقیقه دیگه نیست؟|Can you believe this blue will be gone in ten minutes?
+بوی آسفالتِ خیسو دوست دارم.|I love the smell of wet asphalt.
+هوا تاریک شد، ما هنوز اینجاییم!|Night’s falling and we’re still here!
+چراغا رو نگاه کن. یکی یکی روشن شدن.|Look at those lights. One by one.
+خدا رو شکر، دیگه چتر لازم نداریم.|Thank goodness we can put the umbrellas away.
+گل‌ها رو دیدی بعد بارون چه رنگی شدن؟|See what the rain’s done to the flowers?|گُل‌ها رو دیدی بعدِ بارون چه رَنگی شُدَن؟
+به‌به، چه هوایی شده بعد بارون!|Ah, this air after the rain!
+امشب چراغای میدون یه رنگ دیگه دارن.|The lights in the square are a different color tonight.|امشب چراغای میدون، یه رنگ دیگه دارن.
+بارون تموم شد، صدای لاستیکا موند.|The rain’s gone. You can still hear it under the tyres.
+انقدر عکس گرفتم باتریم تموم شد!|I took so many pictures my battery died!
+[early]
+صبح به این زودی، شما هم بیداری؟|You’re up this early too?
+صبح به خیر! نونِ تازه گرفتی؟|Morning! Did you get fresh bread?
+نورِ این ساعتو با هیچی عوض نمی‌کنم.|I wouldn’t trade this light for anything.
+امروز با بوی نون تازه از خواب بیدار شدم.|I woke up to the smell of fresh bread.|امروز با بوی نونِ تازه از خواب بیدار شدم.
+صبح به خیر. دنبال آدرس می‌گردی؟|Good morning. Are you looking for an address?
+عاشق این نورِ اول صبحم.|I love the light this early.
+هنوز یه استکان چایی هم نخوردم.|I haven’t even had my first glass of tea.
+صبح به خیر. چه بوی خوبی میاد، نه؟|Morning. Smells lovely, doesn’t it?
+این وقت صبح، هوا مثل قدیماست.|At this hour the air feels like the old days.
+من تازه شیفتم تموم شده. صبح شما به خیر!|My shift just ended. Good morning to you!
+یه لحظه گوش کن، صدای گنجشکا رو می‌شنوی؟|Listen. Can you hear the sparrows?
+از صدای پرنده‌ها زودتر از ساعتم بیدار شدم.|The birds woke me up before my alarm.
+
+[pastry]
+سرِ ولیعصر یه قنادی هست. اسمش نسترنه.|There’s a pastry shop at the top of Valiasr. Nastaran.|سَرِ وَلی عَصر یِه قَنّادی هَست. اِسمِش نَستَرَنِه.
+نسترن رو می‌گین؟ همون سرِ نبشه، با گلدونای زرد.|Nastaran? On the corner with the yellow flowers.|نَستَرَن رو می‌گین؟ هَمون سَرِ نَبشِه، با گُلدونایِ زَرد.
+نون خامه‌ای دوست دارین؟ نسترن حرف نداره.|Like cream puffs? Try Nastaran. They’re incredible.|نون خامِه‌ای دوست دارین؟ نَستَرَن حَرف نَدارِه.
+اون قنادیه که دو تا پله می‌خوره. چاییشم خوبه.|The one with two steps up to the door. Great tea, too.|اون قَنّادیِه کِه دو تا پِلِّه می‌خورِه. چاییشَم خوبِه.
+من باقلوا رو از نسترن می‌گیرم. دمِ میدونه.|I buy my baklava at Nastaran. Right by the square.|مَن باقْلَوا رو اَز نَستَرَن می‌گیرَم. دَمِ مِیدونِه.
+نسترن یه شیرینی مربایی داره، محشره!|Nastaran makes the most amazing jam cookies.|نَستَرَن یِه شیرینی مُرَبّایی دارِه، مَحشَرِه!
+نسترن هنوزم با همون جعبه‌های قدیمی می‌ده.|Nastaran still uses those old-fashioned boxes.|نَستَرَن هَنوزَم با هَمون جَعبِه‌هایِ قَدیمی می‌دِه.
+قنادیِ نسترن رو دیدین؟ کنار پنجره‌ش بشینین.|Have you seen Nastaran? Get the seat by the window.|قَنّادیِ نَستَرَن رو دیدین؟ کِنارِ پَنجِرِه‌ش بِشینین.
+نه بابا، دور نیست! همین سرِ میدونه.|It’s close! Just by the square.|نَه بابا. دور نیس! هَمین سَرِ مِیدونِه.
+ما شیرینی عروسی‌مونو از نسترن گرفتیم.|We got our wedding pastries at Nastaran.|ما شیرینیِ عَروسی‌مونو اَز نَستَرَن گِرِفتیم.
+تازه از نسترن اومدم. هنوز بازه.|I just came from Nastaran. It’s still open.|تازِه اَز نَستَرَن اومَدَم. هَنوز بازِه.
+اون سرِ میدون، نسترن. واسه منم یکی بگیرین!|Nastaran, across the square. Get one for me too!|اون سَرِ مِیدون، نَستَرَن. واسِه مَنَم یِکی بِگیرین!

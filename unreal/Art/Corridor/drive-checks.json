@@ -1,0 +1,55 @@
+{
+  "roadSHA256": "da6f14ee7eb3de7ac889f64b4192743ca46a760de1545c9dcdc8039126f204c1",
+  "stationCount": 35751,
+  "missingCenter": 0,
+  "lanes": [
+    {
+      "offset": -2.94,
+      "rearRadiusM": 9.57538,
+      "peakSteerDeg": 15.4917,
+      "stationM": 2343.6834,
+      "wheels": 108656,
+      "misses": 0,
+      "bodyToCurbM": 0.3304,
+      "closestBodyM": 6934.7577,
+      "bodyProbes": 271640
+    },
+    {
+      "offset": 0.13,
+      "rearRadiusM": 12.64538,
+      "peakSteerDeg": 11.8531,
+      "stationM": 2343.6834,
+      "wheels": 108656,
+      "misses": 0,
+      "bodyToCurbM": 0.30614,
+      "closestBodyM": 2343.3136,
+      "bodyProbes": 271640
+    }
+  ],
+  "maxCenterErrorM": 0.000364,
+  "p99CenterErrorM": 7e-05,
+  "opening": {
+    "south": 729.08,
+    "north": 12288.77940382815,
+    "center": [
+      -263.6090908408545,
+      -631.9920467409345
+    ],
+    "tangent": [
+      -0.8591408407858881,
+      -0.5117392067193182
+    ],
+    "right": [
+      0.5117392067193182,
+      -0.8591408407858881
+    ],
+    "halfOpening": 9.0,
+    "contactCameraZ": 15.532933390359089,
+    "gridSamples": 20091,
+    "wheelSamples": 4328,
+    "maxStepMeters": 0.0015256505383245411,
+    "maxLateralMeters": 6.971591386771997,
+    "rearAxleRadius": 5.034,
+    "legacyNorth": 2591.2964228281517
+  }
+}

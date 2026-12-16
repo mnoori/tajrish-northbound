@@ -1,0 +1,34 @@
+// All joints and surface positions are component local, in centimetres.
+// Solve shoulder <-> wrist in a rotated pole plane. The wheel has a power-
+// assisted short range. Never extend either bone to reach the rim.
+if (Mix.x<.00001) return 0.;
+struct PilotBones
+{
+    float3 roll(float3 v,float3 axis,float theta){
+        float st,ct;
+        sincos(theta,st,ct);
+        return v*ct+cross(axis,v)*st+axis*(dot(axis,v)*(1.-ct));
+    }
+    float3 alignBone(float3 a,float3 b,float3 p){
+        a=normalize(a);b=normalize(b);
+        float3 c=cross(a,b);
+        return p+cross(c,p)+cross(c,cross(c,p))/max(.0001,1.+dot(a,b));
+    }
+};
+PilotBones Hand;
+float3 S=float3(A.xy,B.x), E=float3(B.y,C.xy), W=float3(D.xy,F.x);
+float3 hub=float3(47.6,0.,15.4);
+float3 axis=normalize(float3(-.608,0.,.794));
+float3 reach=hub+Hand.roll(W-hub,axis,Theta);
+float a=length(E-S),b=length(W-E);
+float3 axis2=normalize(reach-S);
+float d=clamp(length(reach-S),abs(a-b)+.0001,a+b-.002);
+float x=.5*(a*a+d*d-b*b)/d;
+float3 pole=float3(-.08,sign(W.y)*.18,-1.);
+float3 front=normalize(pole-axis2*dot(pole,axis2));
+float3 elbow=S+axis2*x+front*sqrt(max(0.,a*a-x*x));
+float3 wrist=S+axis2*d;
+float3 upper=S+Hand.alignBone(E-S,elbow-S,P-S);
+float3 fore=elbow+Hand.alignBone(W-E,wrist-elbow,P-E);
+float3 fingers=wrist+Hand.roll(P-W,axis,Theta);
+return (upper-P)*(Mix.x-Mix.y)+(lerp(fore,fingers,F.y)-P)*Mix.y;

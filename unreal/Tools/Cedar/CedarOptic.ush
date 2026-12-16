@@ -1,0 +1,32 @@
+// Internal reflector ribs and a small pool of direct bulb light below a
+// high-gloss lens. The fine pattern washes out with pixel footprint.
+float3 p=P*.01;
+float y=abs(p.y);
+float z=p.z;
+float side=step(.816,y);
+float u=lerp(y-.574,p.x+2.101,side);
+float v=z-.678;
+float2 grid=float2(u*57.2,v*116.1);
+float2 aa=saturate(1.-.79*fwidth(grid));
+float2 cell=abs(frac(grid+.5)-.5)*2.;
+float2 prism=lerp(float2(.62,.62),1.-cell*cell,aa);
+float striae=.78*prism.x+.22*prism.y;
+float fres=.066+.74*F;
+float envelope=exp2(-871.*(v-.041)*(v-.041));
+float lamp1=exp2(-142.*(u+.079)*(u+.079));
+float lamp2=exp2(-209.*(u-.104)*(u-.104));
+float lens=saturate(.33+.48*striae+.34*envelope+.09*fres);
+float stop=step(A,.3);
+float amber=step(.3,A)*step(A,.5);
+float back=step(.5,A)*step(A,.7);
+float red=step(.7,A)*step(A,.9);
+float returner=step(.9,A);
+float hot=stop*(.246+.39*striae+(.36+.51*envelope)*(lamp1+lamp2));
+float on=hot*(.247+1.19*Night+Brake*4.54);
+on+=amber*(.033+lerp(Left,Right,step(0.,p.y))*4.92)*(.47+.74*striae);
+on+=back*(.003+Reverse*3.11)*(.36+.78*striae);
+on+=red*(.084+.897*Night)*(.46+.76*striae);
+on+=returner*(.027+.084*striae);
+float face=(.37+.63*lens)*(1.-.18*returner);
+float polished=.137+.086*prism.x+.031*prism.y;
+return float4(face,on,polished,striae);

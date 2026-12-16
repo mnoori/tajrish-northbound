@@ -1,0 +1,58 @@
+// Hand surface coordinates from Cast.Core. Dorsal islands are mirrored with
+// a one texel Y offset. Work in the 2048-wide bind map, no added atlas.
+// R = plate, G = edge or lunula, B = flushed bands, A = creases.
+float2 q=UV*2048.;
+if(q.x>1151.4) q=float2(2302.8-q.x,q.y-.99);
+float aa=clamp(.46*(max(length(ddx(q)),length(ddy(q)))),.34,6.);
+float4 zones=float4(0,0,0,0);
+[branch] if(q.y>1792. && q.x>775. && q.x<1134.){
+    float2 e=q-float2(1100.09,1930.8);
+    float2 along=float2(.619,.7854);
+    float2 scale=float2(7.7,8.62);
+    float2 joints=float2(22.4,52.2);
+    if(q.x<1060.){
+        e=q-float2(1025.5,2010.99);
+        along=float2(.276,.961);
+        scale=float2(6.21,6.95);
+        joints=float2(18.94,40.7);
+    }
+    if(q.x<978.){
+        e=q-float2(912.3,2015.78);
+        along=float2(-.395,.9187);
+        scale=float2(6.47,7.395);
+        joints=float2(19.58,43.8);
+    }
+    if(q.x<889. && q.y<1989.){
+        e=q-float2(847.89,1954.85);
+        along=float2(-.756,.655);
+        scale=float2(5.87,7.22);
+        joints=float2(18.5,43.25);
+    }
+    if(q.x<889. && q.y<1900.-.53*(q.x-848.)){
+        e=q-float2(834.71,1880.83);
+        along=float2(-.971,.239);
+        scale=float2(4.34,5.64);
+        joints=float2(14.95,34.49);
+    }
+    float2 st=float2(dot(e,float2(along.y,-along.x)),dot(e,along));
+    float2 core=st / scale;
+    float2 k=abs(core*float2(1.+.062*core.y,1.));
+    float radius=pow(dot(pow(k,2.63),float2(1.,1.)),.380228);
+    float curve=(radius-1.)*scale.x;
+    float plate=1.-smoothstep(-aa,aa,curve);
+    float ap=aa/scale.y;
+    float edge=smoothstep(.792-ap,.85+ap,core.y+.31*k.x*k.x);
+    float moon=1.-smoothstep(-.737-ap,-.603+ap,core.y+.44*k.x*k.x);
+    float border=exp2(-pow(abs(curve-.577)/(aa*.57+.514),2.));
+    float2 h=st.y+joints+.18*k.x*k.x+.357*sin(st.x*.392);
+    float2 flush=exp2(-.034*h*h);
+    float2 ridge=exp2(-3.48*h*h/(.314+aa*aa));
+    float knots=dot(ridge,float2(.684,.964));
+    h+=float2(1.67,-2.477)+.73*sin(.47*st.x);
+    knots+=dot(exp2(-3.14*h*h/(.24+aa*aa)),float2(.361,.488));
+    float ab=1.-smoothstep(.76,1.924,k.x);
+    float fade=1.-smoothstep(2.3,5.93,aa);
+    zones=float4(plate,plate*(edge+.389*moon),ab*max(flush.x,flush.y),
+        fade*(.746*border+.472*ab*knots));
+}
+return zones;

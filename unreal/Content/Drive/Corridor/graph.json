@@ -1,0 +1,1278 @@
+{
+  "format": "tajrish.corridor.v1",
+  "runtimeEnabled": false,
+  "frame": {
+    "originOSM": 26817301,
+    "originWGS84": [
+      35.8069548,
+      51.4283242
+    ],
+    "units": "metres",
+    "x": "north",
+    "y": "east",
+    "z": "up from Tajrish game origin",
+    "azimuth": "clockwise from north",
+    "station": "planar arc length",
+    "projection": "WGS84 to local ECEF tangent at ellipsoidal height zero"
+  },
+  "runtimeAdapter": {
+    "layer": "Survey",
+    "route": "vanak",
+    "path": "Survey.tsv",
+    "markers": "Survey.txt",
+    "grade": "Grade.bin",
+    "boundaries": "Curbs.tsv",
+    "road": "Survey.road",
+    "note": "Offline graph. The game loads the fitted loop and contact mesh."
+  },
+  "sampleFile": "profiles.bin",
+  "dtype": "float32 little endian",
+  "columns": [
+    "sM",
+    "northM",
+    "eastM",
+    "upM",
+    "tangentNorth",
+    "tangentEast",
+    "curvaturePerM",
+    "gradeRatio",
+    "roadLeftM",
+    "roadRightM",
+    "crossfallRatio",
+    "designSpeedMps"
+  ],
+  "rows": 28104,
+  "nodes": {
+    "tajrish": {
+      "xyz": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "in": [
+        "square"
+      ],
+      "out": [
+        "start"
+      ]
+    },
+    "south-in": {
+      "xyz": [
+        -256.272524,
+        -633.454704,
+        15.82937
+      ],
+      "in": [
+        "start"
+      ],
+      "out": [
+        "thru-s",
+        "early-return"
+      ]
+    },
+    "south-out": {
+      "xyz": [
+        -265.809565,
+        -639.138465,
+        15.501238
+      ],
+      "in": [
+        "thru-s",
+        "turn-south"
+      ],
+      "out": [
+        "gardens"
+      ]
+    },
+    "homayouni-s": {
+      "xyz": [
+        -996.43547,
+        -946.612122,
+        -6.573445
+      ],
+      "in": [
+        "gardens"
+      ],
+      "out": [
+        "crescent",
+        "down"
+      ]
+    },
+    "homayouni-n": {
+      "xyz": [
+        -999.099718,
+        -936.902939,
+        -6.645912
+      ],
+      "in": [
+        "crescent",
+        "up"
+      ],
+      "out": [
+        "museum"
+      ]
+    },
+    "north-in": {
+      "xyz": [
+        -270.900495,
+        -630.452426,
+        15.313182
+      ],
+      "in": [
+        "museum"
+      ],
+      "out": [
+        "thru-n",
+        "turn-south"
+      ]
+    },
+    "north-out": {
+      "xyz": [
+        -261.497851,
+        -624.848833,
+        15.654491
+      ],
+      "in": [
+        "thru-n",
+        "early-return"
+      ],
+      "out": [
+        "home"
+      ]
+    },
+    "tajrish-in": {
+      "xyz": [
+        -23.053757,
+        -0.055508,
+        2e-06
+      ],
+      "in": [
+        "home"
+      ],
+      "out": [
+        "square"
+      ]
+    },
+    "parkway-fork": {
+      "xyz": [
+        -1799.619887,
+        -1106.550497,
+        -39.265819
+      ],
+      "in": [
+        "down"
+      ],
+      "out": [
+        "return",
+        "crossEast"
+      ]
+    },
+    "parkway-merge": {
+      "xyz": [
+        -1790.659333,
+        -1091.75123,
+        -39.171614
+      ],
+      "in": [
+        "return",
+        "crossNorth"
+      ],
+      "out": [
+        "up"
+      ]
+    },
+    "signal-east": {
+      "xyz": [
+        -1803.42161,
+        -1094.136338,
+        -39.706888
+      ],
+      "in": [
+        "crossEast"
+      ],
+      "out": [
+        "east"
+      ]
+    },
+    "vanak-in": {
+      "xyz": [
+        -5453.512861,
+        -1624.260043,
+        -181.063819
+      ],
+      "in": [
+        "east",
+        "orbit"
+      ],
+      "out": [
+        "entry"
+      ]
+    },
+    "vanak-exit": {
+      "xyz": [
+        -5443.442663,
+        -1635.816958,
+        -180.882981
+      ],
+      "in": [
+        "entry"
+      ],
+      "out": [
+        "orbit",
+        "north"
+      ]
+    },
+    "signal-north": {
+      "xyz": [
+        -1803.42161,
+        -1094.136338,
+        -39.706888
+      ],
+      "in": [
+        "north"
+      ],
+      "out": [
+        "crossNorth"
+      ]
+    }
+  },
+  "edges": {
+    "start": {
+      "from": "tajrish",
+      "to": "south-in",
+      "names": [
+        "Tajrish Square",
+        "میدان تجریش"
+      ],
+      "status": "existing",
+      "startRow": 0,
+      "rows": 1449,
+      "lengthM": 723.52492,
+      "climbM": 20.0141,
+      "elevationRangeM": 16.5915,
+      "minRadiusM": 15.5047,
+      "peakGradePct": 8.3023,
+      "legacyStationsM": [
+        0.0,
+        723.52529
+      ],
+      "sourceSpans": [
+        {
+          "way": 1172084494,
+          "fromM": 0.0,
+          "toM": 145.4826,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 209018585,
+          "fromM": 145.4826,
+          "toM": 723.5249,
+          "lanes": 3,
+          "maxspeedKph": 50,
+          "class": "primary"
+        }
+      ]
+    },
+    "thru-s": {
+      "from": "south-in",
+      "to": "south-out",
+      "names": [
+        "Valiasr south",
+        "ولیعصر به جنوب"
+      ],
+      "status": "existing",
+      "startRow": 1449,
+      "rows": 24,
+      "lengthM": 11.10238,
+      "climbM": 0.0,
+      "elevationRangeM": 0.3281,
+      "minRadiusM": 613.6734,
+      "peakGradePct": 3.1474,
+      "legacyStationsM": [
+        723.52529,
+        734.627668
+      ],
+      "sourceSpans": [
+        {
+          "way": 209018585,
+          "fromM": 0.0,
+          "toM": 11.1024,
+          "lanes": 3,
+          "maxspeedKph": 50,
+          "class": "primary"
+        }
+      ]
+    },
+    "gardens": {
+      "from": "south-out",
+      "to": "homayouni-s",
+      "names": [
+        "Ferdows Garden",
+        "باغ فردوس"
+      ],
+      "status": "existing",
+      "startRow": 1473,
+      "rows": 1588,
+      "lengthM": 793.37233,
+      "climbM": 0.0,
+      "elevationRangeM": 22.0747,
+      "minRadiusM": 259.0651,
+      "peakGradePct": 3.3623,
+      "legacyStationsM": [
+        734.627668,
+        1528.0
+      ],
+      "sourceSpans": [
+        {
+          "way": 209018585,
+          "fromM": 0.0,
+          "toM": 188.1966,
+          "lanes": 3,
+          "maxspeedKph": 50,
+          "class": "primary"
+        },
+        {
+          "way": 916707031,
+          "fromM": 188.1966,
+          "toM": 207.1102,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1017768955,
+          "fromM": 207.1102,
+          "toM": 783.2022,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 824679358,
+          "fromM": 783.2022,
+          "toM": 793.3723,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    },
+    "crescent": {
+      "from": "homayouni-s",
+      "to": "homayouni-n",
+      "names": [
+        "Crescent return",
+        "دوربرگردان هلال"
+      ],
+      "status": "existing",
+      "startRow": 3061,
+      "rows": 536,
+      "lengthM": 267.08624,
+      "climbM": 3.3161,
+      "elevationRangeM": 3.3886,
+      "minRadiusM": 12.1101,
+      "peakGradePct": 2.7192,
+      "legacyStationsM": [
+        1528.0,
+        1795.088702
+      ],
+      "sourceSpans": []
+    },
+    "museum": {
+      "from": "homayouni-n",
+      "to": "north-in",
+      "names": [
+        "Cinema Museum",
+        "موزه سینما"
+      ],
+      "status": "existing",
+      "startRow": 3597,
+      "rows": 1583,
+      "lengthM": 790.73121,
+      "climbM": 21.9591,
+      "elevationRangeM": 21.9591,
+      "minRadiusM": 249.0569,
+      "peakGradePct": 3.3594,
+      "legacyStationsM": [
+        1795.088702,
+        2585.819916
+      ],
+      "sourceSpans": [
+        {
+          "way": 1243212517,
+          "fromM": 0.0,
+          "toM": 7.2205,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 824679356,
+          "fromM": 7.2205,
+          "toM": 366.6533,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1546574440,
+          "fromM": 366.6533,
+          "toM": 579.4514,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1017768956,
+          "fromM": 579.4514,
+          "toM": 601.8588,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1017768954,
+          "fromM": 601.8588,
+          "toM": 790.7312,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    },
+    "thru-n": {
+      "from": "north-in",
+      "to": "north-out",
+      "names": [
+        "Valiasr north",
+        "ولیعصر به شمال"
+      ],
+      "status": "existing",
+      "startRow": 5180,
+      "rows": 23,
+      "lengthM": 10.94588,
+      "climbM": 0.3413,
+      "elevationRangeM": 0.3413,
+      "minRadiusM": 603.6313,
+      "peakGradePct": 3.1921,
+      "legacyStationsM": [
+        2585.819916,
+        2596.765801
+      ],
+      "sourceSpans": [
+        {
+          "way": 1017768954,
+          "fromM": 0.0,
+          "toM": 10.9459,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    },
+    "home": {
+      "from": "north-out",
+      "to": "tajrish-in",
+      "names": [
+        "Tajrish approach",
+        "ورودی تجریش"
+      ],
+      "status": "existing",
+      "startRow": 5203,
+      "rows": 1422,
+      "lengthM": 710.48511,
+      "climbM": 3.9347,
+      "elevationRangeM": 16.5914,
+      "minRadiusM": 202.6469,
+      "peakGradePct": 8.2966,
+      "legacyStationsM": [
+        2596.765801,
+        3307.250941
+      ],
+      "sourceSpans": [
+        {
+          "way": 1017768954,
+          "fromM": 0.0,
+          "toM": 684.2727,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 783749671,
+          "fromM": 684.2727,
+          "toM": 702.6145,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 783749658,
+          "fromM": 702.6145,
+          "toM": 710.4851,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    },
+    "square": {
+      "from": "tajrish-in",
+      "to": "tajrish",
+      "names": [
+        "Tajrish roundabout",
+        "گردش در میدان تجریش"
+      ],
+      "status": "existing",
+      "startRow": 6625,
+      "rows": 448,
+      "lengthM": 223.03422,
+      "climbM": 0.0,
+      "elevationRangeM": 0.0,
+      "minRadiusM": 11.1606,
+      "peakGradePct": 0.0006,
+      "legacyStationsM": [
+        3307.250941,
+        3530.287312
+      ],
+      "sourceSpans": []
+    },
+    "early-return": {
+      "from": "south-in",
+      "to": "north-out",
+      "names": [
+        "Return to Tajrish",
+        "بازگشت به تجریش"
+      ],
+      "status": "opening",
+      "startRow": 7073,
+      "rows": 101,
+      "lengthM": 16.76178,
+      "climbM": 0.131,
+      "elevationRangeM": 0.3059,
+      "minRadiusM": 5.0259,
+      "peakGradePct": 4.1189,
+      "legacyStationsM": null,
+      "sourceSpans": []
+    },
+    "turn-south": {
+      "from": "north-in",
+      "to": "south-out",
+      "names": [
+        "Return to Ferdows",
+        "بازگشت به باغ فردوس"
+      ],
+      "status": "opening",
+      "startRow": 7174,
+      "rows": 101,
+      "lengthM": 16.76177,
+      "climbM": 0.2745,
+      "elevationRangeM": 0.2745,
+      "minRadiusM": 5.0259,
+      "peakGradePct": 3.4757,
+      "legacyStationsM": null,
+      "sourceSpans": []
+    },
+    "down": {
+      "from": "homayouni-s",
+      "to": "parkway-fork",
+      "names": [
+        "Mahmoudiyeh to Parkway",
+        "محمودیه تا پارک‌وی"
+      ],
+      "status": "study",
+      "startRow": 7275,
+      "rows": 1681,
+      "lengthM": 839.51313,
+      "climbM": 0.0,
+      "elevationRangeM": 32.6924,
+      "minRadiusM": 12.4611,
+      "peakGradePct": 5.424,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 824679358,
+          "fromM": 0.0,
+          "toM": 722.2514,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 4295360,
+          "fromM": 722.2514,
+          "toM": 762.1039,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 153259307,
+          "fromM": 762.1039,
+          "toM": 822.0611,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1078964956,
+          "fromM": 822.0611,
+          "toM": 839.5131,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "trunk_link"
+        }
+      ]
+    },
+    "return": {
+      "from": "parkway-fork",
+      "to": "parkway-merge",
+      "names": [
+        "Parkway return",
+        "بازگشت از پارک‌وی"
+      ],
+      "status": "study",
+      "startRow": 8956,
+      "rows": 83,
+      "lengthM": 19.52506,
+      "climbM": 0.249,
+      "elevationRangeM": 0.249,
+      "minRadiusM": 10.1428,
+      "peakGradePct": 4.138,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 1078964956,
+          "fromM": 0.0,
+          "toM": 9.7625,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "trunk_link"
+        },
+        {
+          "way": 879182328,
+          "fromM": 9.7625,
+          "toM": 18.0773,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1078964952,
+          "fromM": 18.0773,
+          "toM": 19.5251,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    },
+    "up": {
+      "from": "parkway-merge",
+      "to": "homayouni-n",
+      "names": [
+        "Mahmoudiyeh north",
+        "محمودیه به شمال"
+      ],
+      "status": "study",
+      "startRow": 9039,
+      "rows": 1615,
+      "lengthM": 806.78895,
+      "climbM": 32.5257,
+      "elevationRangeM": 32.5257,
+      "minRadiusM": 153.3507,
+      "peakGradePct": 5.4284,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 1078964952,
+          "fromM": 0.0,
+          "toM": 29.1186,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 469770775,
+          "fromM": 29.1186,
+          "toM": 649.944,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1243212517,
+          "fromM": 649.944,
+          "toM": 806.789,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    },
+    "crossEast": {
+      "from": "parkway-fork",
+      "to": "signal-east",
+      "names": [
+        "Eastbound connector",
+        "کنارگذر شرقی"
+      ],
+      "status": "study",
+      "startRow": 10654,
+      "rows": 27,
+      "lengthM": 12.98324,
+      "climbM": 0.0,
+      "elevationRangeM": 0.4411,
+      "minRadiusM": null,
+      "peakGradePct": 3.5339,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 1078964956,
+          "fromM": 0.0,
+          "toM": 12.9832,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "trunk_link"
+        }
+      ]
+    },
+    "east": {
+      "from": "signal-east",
+      "to": "vanak-in",
+      "names": [
+        "Modarres · Jordan · Haghani",
+        "مدرس، جردن، حقانی"
+      ],
+      "status": "study",
+      "startRow": 10681,
+      "rows": 9132,
+      "lengthM": 4565.23959,
+      "climbM": 12.1515,
+      "elevationRangeM": 152.0699,
+      "minRadiusM": 19.2122,
+      "peakGradePct": 7.8022,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 884898981,
+          "fromM": 0.0,
+          "toM": 50.1834,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "trunk_link"
+        },
+        {
+          "way": 1274838077,
+          "fromM": 50.1834,
+          "toM": 85.2881,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "trunk_link"
+        },
+        {
+          "way": 57018908,
+          "fromM": 85.2881,
+          "toM": 280.2066,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "trunk_link"
+        },
+        {
+          "way": 58532887,
+          "fromM": 280.2066,
+          "toM": 995.8744,
+          "lanes": 3,
+          "maxspeedKph": null,
+          "class": "trunk"
+        },
+        {
+          "way": 457692972,
+          "fromM": 995.8744,
+          "toM": 1070.1803,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "secondary_link"
+        },
+        {
+          "way": 890835928,
+          "fromM": 1070.1803,
+          "toM": 1090.9523,
+          "lanes": null,
+          "maxspeedKph": 50,
+          "class": "secondary_link"
+        },
+        {
+          "way": 378353413,
+          "fromM": 1090.9523,
+          "toM": 2516.0778,
+          "lanes": 2,
+          "maxspeedKph": 50,
+          "class": "secondary"
+        },
+        {
+          "way": 1319222921,
+          "fromM": 2516.0778,
+          "toM": 2550.2477,
+          "lanes": null,
+          "maxspeedKph": 50,
+          "class": "secondary"
+        },
+        {
+          "way": 875420302,
+          "fromM": 2550.2477,
+          "toM": 3550.0094,
+          "lanes": null,
+          "maxspeedKph": 50,
+          "class": "secondary"
+        },
+        {
+          "way": 903399198,
+          "fromM": 3550.0094,
+          "toM": 4200.685,
+          "lanes": 3,
+          "maxspeedKph": 50,
+          "class": "secondary"
+        },
+        {
+          "way": 1237992210,
+          "fromM": 4200.685,
+          "toM": 4237.344,
+          "lanes": null,
+          "maxspeedKph": null,
+          "class": "primary_link"
+        },
+        {
+          "way": 330434498,
+          "fromM": 4237.344,
+          "toM": 4565.2396,
+          "lanes": 2,
+          "maxspeedKph": null,
+          "class": "primary"
+        }
+      ]
+    },
+    "entry": {
+      "from": "vanak-in",
+      "to": "vanak-exit",
+      "names": [
+        "Vanak Square",
+        "میدان ونک"
+      ],
+      "status": "study",
+      "startRow": 19813,
+      "rows": 45,
+      "lengthM": 15.39422,
+      "climbM": 0.1808,
+      "elevationRangeM": 0.1808,
+      "minRadiusM": 45.4479,
+      "peakGradePct": 1.2494,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 1203878964,
+          "fromM": 0.0,
+          "toM": 15.3942,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        }
+      ]
+    },
+    "orbit": {
+      "from": "vanak-exit",
+      "to": "vanak-in",
+      "names": [
+        "Vanak circle",
+        "گردش در میدان ونک"
+      ],
+      "status": "study",
+      "startRow": 19858,
+      "rows": 794,
+      "lengthM": 277.4458,
+      "climbM": 1.1004,
+      "elevationRangeM": 1.2813,
+      "minRadiusM": 34.6569,
+      "peakGradePct": 1.4294,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 1203878963,
+          "fromM": 0.0,
+          "toM": 19.5077,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1436386456,
+          "fromM": 19.5077,
+          "toM": 32.8694,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1436386464,
+          "fromM": 32.8694,
+          "toM": 65.0875,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1544285347,
+          "fromM": 65.0875,
+          "toM": 92.7589,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 783749663,
+          "fromM": 92.7589,
+          "toM": 146.483,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1436386463,
+          "fromM": 146.483,
+          "toM": 165.9583,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1436386457,
+          "fromM": 165.9583,
+          "toM": 179.2803,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1544601365,
+          "fromM": 179.2803,
+          "toM": 208.159,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1544601366,
+          "fromM": 208.159,
+          "toM": 215.8629,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        },
+        {
+          "way": 1203878962,
+          "fromM": 215.8629,
+          "toM": 277.4458,
+          "lanes": null,
+          "maxspeedKph": 30,
+          "class": "primary"
+        }
+      ]
+    },
+    "north": {
+      "from": "vanak-exit",
+      "to": "signal-north",
+      "names": [
+        "Valiasr · Mellat Park",
+        "ولیعصر، پارک ملت"
+      ],
+      "status": "study",
+      "startRow": 20652,
+      "rows": 7425,
+      "lengthM": 3711.66932,
+      "climbM": 141.1761,
+      "elevationRangeM": 141.1761,
+      "minRadiusM": 32.8096,
+      "peakGradePct": 5.6584,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 175818344,
+          "fromM": 0.0,
+          "toM": 51.9686,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 454880911,
+          "fromM": 51.9686,
+          "toM": 316.4628,
+          "lanes": 2,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1243212526,
+          "fromM": 316.4628,
+          "toM": 576.4557,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 618586784,
+          "fromM": 576.4557,
+          "toM": 605.8526,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 618586779,
+          "fromM": 605.8526,
+          "toM": 609.7444,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 618586781,
+          "fromM": 609.7444,
+          "toM": 1187.5837,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1203878965,
+          "fromM": 1187.5837,
+          "toM": 1553.9849,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1294575367,
+          "fromM": 1553.9849,
+          "toM": 1561.3823,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1243212523,
+          "fromM": 1561.3823,
+          "toM": 2539.0747,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 475246993,
+          "fromM": 2539.0747,
+          "toM": 3633.5501,
+          "lanes": 1,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1078964955,
+          "fromM": 3633.5501,
+          "toM": 3672.8741,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1078964953,
+          "fromM": 3672.8741,
+          "toM": 3681.6804,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1078964951,
+          "fromM": 3681.6804,
+          "toM": 3711.6693,
+          "lanes": null,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    },
+    "crossNorth": {
+      "from": "signal-north",
+      "to": "parkway-merge",
+      "names": [
+        "Parkway north",
+        "پارک‌وی به شمال"
+      ],
+      "status": "study",
+      "startRow": 28077,
+      "rows": 27,
+      "lengthM": 12.98324,
+      "climbM": 0.5353,
+      "elevationRangeM": 0.5353,
+      "minRadiusM": null,
+      "peakGradePct": 4.1421,
+      "legacyStationsM": null,
+      "sourceSpans": [
+        {
+          "way": 879182328,
+          "fromM": 0.0,
+          "toM": 11.526,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        },
+        {
+          "way": 1078964952,
+          "fromM": 11.526,
+          "toM": 12.9832,
+          "lanes": 3,
+          "maxspeedKph": 60,
+          "class": "primary"
+        }
+      ]
+    }
+  },
+  "routes": {
+    "avenue": {
+      "path": [
+        "start",
+        "thru-s",
+        "gardens",
+        "crescent",
+        "museum",
+        "thru-n",
+        "home",
+        "square"
+      ],
+      "lengthM": 3530.282,
+      "status": "existing"
+    },
+    "opening": {
+      "path": [
+        "start",
+        "early-return",
+        "home",
+        "square"
+      ],
+      "lengthM": 1673.806,
+      "status": "opening"
+    },
+    "parkway": {
+      "path": [
+        "start",
+        "thru-s",
+        "gardens",
+        "down",
+        "return",
+        "up",
+        "museum",
+        "thru-n",
+        "home",
+        "square"
+      ],
+      "lengthM": 4929.023,
+      "status": "study"
+    },
+    "vanak": {
+      "path": [
+        "start",
+        "thru-s",
+        "gardens",
+        "down",
+        "crossEast",
+        "east",
+        "entry",
+        "north",
+        "crossNorth",
+        "up",
+        "museum",
+        "thru-n",
+        "home",
+        "square"
+      ],
+      "lengthM": 13227.768,
+      "status": "study"
+    },
+    "circle": {
+      "path": [
+        "start",
+        "thru-s",
+        "gardens",
+        "down",
+        "crossEast",
+        "east",
+        "entry",
+        "orbit",
+        "entry",
+        "north",
+        "crossNorth",
+        "up",
+        "museum",
+        "thru-n",
+        "home",
+        "square"
+      ],
+      "lengthM": 13520.608,
+      "status": "study"
+    },
+    "ferdows": {
+      "path": [
+        "gardens",
+        "crescent",
+        "museum",
+        "turn-south"
+      ],
+      "lengthM": 1867.952,
+      "status": "opening"
+    }
+  },
+  "portConflicts": [
+    {
+      "id": "parkway-east",
+      "ports": [
+        "signal-east",
+        "signal-north"
+      ],
+      "sourceNode": 1659643591,
+      "control": "traffic_signals",
+      "phases": null
+    }
+  ],
+  "variants": {
+    "existing": {
+      "exclude": [
+        "down",
+        "return",
+        "up",
+        "crossEast",
+        "east",
+        "entry",
+        "orbit",
+        "north",
+        "crossNorth"
+      ]
+    },
+    "study": {
+      "exclude": [
+        "crescent"
+      ]
+    }
+  },
+  "attribution": {
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "terms": "https://www.openstreetmap.org/copyright",
+    "source": "https://download.geofabrik.de/asia/iran.html"
+  },
+  "survey": "2026-12-13T21:20:59Z",
+  "terrain": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "sourceSHA256": "c5be8f9c57caefe9975eaa88338f83a7d09b3eb6bc693606fd995d3c28df6fc8",
+  "profilesSHA256": "51cf1f676367ed182a484495144f54e389eeddab42527f06028eb45da7f34edd"
+}

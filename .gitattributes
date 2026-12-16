@@ -1,0 +1,17 @@
+# Preserve authored bytes on every platform. The browser manifest hashes
+# and Unreal road profiles are defined on the files as distributed.
+* -text
+*.bin binary
+*.tjz binary
+*.zip binary
+*.gz binary
+*.mp4 binary
+*.png binary
+*.webp binary
+*.jpg binary
+*.ttf binary
+*.mp3 binary
+*.road binary
+*.walk binary
+*.paths binary
+*.roof binary

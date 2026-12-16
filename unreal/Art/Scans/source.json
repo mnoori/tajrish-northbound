@@ -1,0 +1,794 @@
+{
+  "Road": {
+    "name": "Road",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      3.0,
+      3.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Road_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+        "md5": "336af399fd98a39ab986d8b3bf73b4ff"
+      },
+      "N": {
+        "file": "Road_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_nor_dx_2k.jpg",
+        "md5": "801b454d4070a499e48c448d299fcf1f"
+      },
+      "A": {
+        "file": "Road_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_arm_2k.jpg",
+        "md5": "152c0fb79ad6f33040b79779fea98664"
+      }
+    }
+  },
+  "Tar": {
+    "name": "Tar",
+    "source": "https://polyhaven.com/a/road_damaged_clean",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.2,
+      2.2
+    ],
+    "maps": {
+      "D": {
+        "file": "Tar_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/road_damaged_clean/road_damaged_clean_diff_1k.jpg",
+        "md5": "31f5131c8001abc89d8e22582ce20f76"
+      },
+      "N": {
+        "file": "Tar_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/road_damaged_clean/road_damaged_clean_nor_dx_1k.jpg",
+        "md5": "4a33bfd39e77a4768a1e6ae06a82181f"
+      },
+      "A": {
+        "file": "Tar_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/road_damaged_clean/road_damaged_clean_arm_1k.jpg",
+        "md5": "1d441c2f721712c2f2e571cdbe01934f"
+      }
+    }
+  },
+  "Bark": {
+    "name": "Bark",
+    "source": "https://polyhaven.com/a/bark_platanus",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      1.5,
+      1.5
+    ],
+    "maps": {
+      "D": {
+        "file": "Bark_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_diff_2k.jpg",
+        "md5": "b07eb7b5ba4e90dab31bcad7a00d0381"
+      },
+      "N": {
+        "file": "Bark_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_nor_dx_2k.jpg",
+        "md5": "f5f9c0e72322d3a5d92043c5e268e2a8"
+      },
+      "A": {
+        "file": "Bark_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_platanus/bark_platanus_arm_2k.jpg",
+        "md5": "8d71bd2cddd8e8734a129a1e2257c8f5"
+      }
+    }
+  },
+  "Walk": {
+    "name": "Walk",
+    "source": "https://polyhaven.com/a/pavement_03",
+    "authors": [
+      "Dario Barresi",
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Walk_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_03/pavement_03_diff_2k.jpg",
+        "md5": "4b30b7cdada2e98c9a04b8c84ee3efb1"
+      },
+      "N": {
+        "file": "Walk_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_03/pavement_03_nor_dx_2k.jpg",
+        "md5": "ace20314ede6dbc23be8dd4505d39f5f"
+      },
+      "A": {
+        "file": "Walk_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pavement_03/pavement_03_arm_2k.jpg",
+        "md5": "c9d3f50167c17779975e210c8554cd48"
+      }
+    }
+  },
+  "Pavers": {
+    "name": "Pavers",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      1.8,
+      1.8
+    ],
+    "maps": {
+      "D": {
+        "file": "Pavers_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_diff_1k.jpg",
+        "md5": "bdee8d4deebb78609414453a5fb299e2"
+      },
+      "N": {
+        "file": "Pavers_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_nor_dx_1k.jpg",
+        "md5": "4b05404e2912905501f4d73ae21f9a4f"
+      },
+      "A": {
+        "file": "Pavers_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_arm_1k.jpg",
+        "md5": "0aa6febd7b811c980d13374142f0030c"
+      }
+    }
+  },
+  "Cement": {
+    "name": "Cement",
+    "source": "https://polyhaven.com/a/brushed_concrete",
+    "authors": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.5,
+      2.5
+    ],
+    "maps": {
+      "D": {
+        "file": "Cement_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_diff_1k.jpg",
+        "md5": "731d450cd11906e926adeb2d5caa29f9"
+      },
+      "N": {
+        "file": "Cement_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_nor_dx_1k.jpg",
+        "md5": "557dcc54179f0c8c8bfdb0dfbf14f04c"
+      },
+      "A": {
+        "file": "Cement_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brushed_concrete/brushed_concrete_arm_1k.jpg",
+        "md5": "1e7712c0e6f4094a594ac17e7b99b366"
+      }
+    }
+  },
+  "Dust": {
+    "name": "Dust",
+    "source": "https://polyhaven.com/a/concrete_floor_worn_02",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Dust_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_diff_1k.jpg",
+        "md5": "ccd9c2b165411c6aec1270fc6226d335"
+      },
+      "N": {
+        "file": "Dust_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_nor_dx_1k.jpg",
+        "md5": "aaa5f7bc7bbf952b84a9c4c082610459"
+      },
+      "A": {
+        "file": "Dust_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_floor_worn_02/concrete_floor_worn_02_arm_1k.jpg",
+        "md5": "5f932608305c9c1fa5ad48f0db7f16e3"
+      }
+    }
+  },
+  "Brick": {
+    "name": "Brick",
+    "source": "https://polyhaven.com/a/red_bricks_04",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.5,
+      2.5
+    ],
+    "maps": {
+      "D": {
+        "file": "Brick_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_bricks_04/red_bricks_04_diff_2k.jpg",
+        "md5": "31853e9c8519c54a0df96cbe3dd7f31f"
+      },
+      "N": {
+        "file": "Brick_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_bricks_04/red_bricks_04_nor_dx_2k.jpg",
+        "md5": "15451bea7a8ace9ee90a320d291ab4fe"
+      },
+      "A": {
+        "file": "Brick_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_bricks_04/red_bricks_04_arm_2k.jpg",
+        "md5": "2fd33790ad5a1de62f5cbd8c33fe9f77"
+      }
+    }
+  },
+  "Ochre": {
+    "name": "Ochre",
+    "source": "https://polyhaven.com/a/brick_wall_13",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Ochre_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_13/brick_wall_13_diff_1k.jpg",
+        "md5": "a85abb2b2af133ef9c3870df3bb706d7"
+      },
+      "N": {
+        "file": "Ochre_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_13/brick_wall_13_nor_dx_1k.jpg",
+        "md5": "57d29777da64c48950f4b8bc813904f7"
+      },
+      "A": {
+        "file": "Ochre_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brick_wall_13/brick_wall_13_arm_1k.jpg",
+        "md5": "a5a7ae32009b1905f06d717bdc0b4210"
+      }
+    }
+  },
+  "Stone": {
+    "name": "Stone",
+    "source": "https://polyhaven.com/a/marble_tiles",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Stone_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_tiles/marble_tiles_diff_1k.jpg",
+        "md5": "8a023d7399c685ab7b539b05a433bc89"
+      },
+      "N": {
+        "file": "Stone_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_tiles/marble_tiles_nor_dx_1k.jpg",
+        "md5": "2e09d9faa1be24722c57df070325ac90"
+      },
+      "A": {
+        "file": "Stone_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/marble_tiles/marble_tiles_arm_1k.jpg",
+        "md5": "c024a5d457f6e48c2254537b2b42989d"
+      }
+    }
+  },
+  "Stucco": {
+    "name": "Stucco",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      1.0,
+      1.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Stucco_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg",
+        "md5": "7b10c2686bcfd76d1f309a20fd06b57e"
+      },
+      "N": {
+        "file": "Stucco_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_dx_1k.jpg",
+        "md5": "8b986d493048f2b6ba0da41f3d8de9fc"
+      },
+      "A": {
+        "file": "Stucco_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_arm_1k.jpg",
+        "md5": "4a5a080e2421fac4fa602680bef4c8b1"
+      }
+    }
+  },
+  "Facade": {
+    "name": "Facade",
+    "source": "https://polyhaven.com/a/concrete_tile_facade",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.09,
+      2.09
+    ],
+    "maps": {
+      "D": {
+        "file": "Facade_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg",
+        "md5": "73a90c8d921e477164100855aad21bc6"
+      },
+      "N": {
+        "file": "Facade_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_nor_dx_1k.jpg",
+        "md5": "5975a9973dbf602ad3095e76b5bf45f0"
+      },
+      "A": {
+        "file": "Facade_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_arm_1k.jpg",
+        "md5": "d123208761adb829b634024d1fe60fd9"
+      }
+    }
+  },
+  "Soil": {
+    "name": "Soil",
+    "source": "https://polyhaven.com/a/brown_mud_leaves_01",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      1.3,
+      1.3
+    ],
+    "maps": {
+      "D": {
+        "file": "Soil_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_diff_1k.jpg",
+        "md5": "5340848384f9bb19bfa6e7ac459683d7"
+      },
+      "N": {
+        "file": "Soil_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_nor_dx_1k.jpg",
+        "md5": "6f1e029956e04aa20c573af338dfe877"
+      },
+      "A": {
+        "file": "Soil_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/brown_mud_leaves_01/brown_mud_leaves_01_arm_1k.jpg",
+        "md5": "9d2a6f3c244c177503c5e441fad91a6e"
+      }
+    }
+  },
+  "Leather": {
+    "name": "Leather",
+    "source": "https://polyhaven.com/a/leather_white",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.3,
+      0.3
+    ],
+    "maps": {
+      "D": {
+        "file": "Leather_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_white/leather_white_diff_1k.jpg",
+        "md5": "a580e1c45d806a56d89331f9a549ecb2"
+      },
+      "N": {
+        "file": "Leather_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_white/leather_white_nor_dx_1k.jpg",
+        "md5": "97976c458549a7e1b2f917e740404c44"
+      },
+      "A": {
+        "file": "Leather_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/leather_white/leather_white_arm_1k.jpg",
+        "md5": "7bc2cce4c64c0d227aeb353066dc3f39"
+      }
+    }
+  },
+  "Wood": {
+    "name": "Wood",
+    "source": "https://polyhaven.com/a/wood_table",
+    "authors": [
+      "Dimitrios Savva"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      1.0,
+      1.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Wood_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table/wood_table_diff_1k.jpg",
+        "md5": "45af5766b300f7e940ee8984c5fabd4f"
+      },
+      "N": {
+        "file": "Wood_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table/wood_table_nor_dx_1k.jpg",
+        "md5": "8887ab54f981ede60daf78e0b3ed96eb"
+      },
+      "A": {
+        "file": "Wood_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/wood_table/wood_table_arm_1k.jpg",
+        "md5": "8b8022e4fc02e558d772e013d675a389"
+      }
+    }
+  },
+  "Shutter": {
+    "name": "Shutter",
+    "source": "https://polyhaven.com/a/rusty_metal_shutter",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      1.9,
+      1.9
+    ],
+    "maps": {
+      "D": {
+        "file": "Shutter_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_shutter/rusty_metal_shutter_diff_1k.jpg",
+        "md5": "e9f21eeb17dd5123eca04c413d989920"
+      },
+      "N": {
+        "file": "Shutter_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_shutter/rusty_metal_shutter_nor_dx_1k.jpg",
+        "md5": "df1d53f73f754cdef59ea2ba10f7e8f3"
+      },
+      "A": {
+        "file": "Shutter_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rusty_metal_shutter/rusty_metal_shutter_arm_1k.jpg",
+        "md5": "dd4ec7184830f1ffe0ef206adb70ead4"
+      }
+    }
+  },
+  "Plaster": {
+    "name": "Plaster",
+    "source": "https://polyhaven.com/a/concrete_layers_02",
+    "authors": [
+      "Rob Tuytel"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Plaster_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers_02/concrete_layers_02_diff_1k.jpg",
+        "md5": "d308cd7bb23bcf1208d37d4ba670c2e6"
+      },
+      "N": {
+        "file": "Plaster_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers_02/concrete_layers_02_nor_dx_1k.jpg",
+        "md5": "b37c9ac65546a32731688f98f88c3e5f"
+      },
+      "A": {
+        "file": "Plaster_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_layers_02/concrete_layers_02_arm_1k.jpg",
+        "md5": "41cf57c26706eaa048ea639c7b18b90f"
+      }
+    }
+  },
+  "Hills": {
+    "name": "Hills",
+    "source": "https://polyhaven.com/a/rocky_terrain_02",
+    "authors": [
+      "Amal Kumar"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      90.0,
+      90.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Hills_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_diff_1k.jpg",
+        "md5": "cf604d3868398a6a996cb5ba330dd3ab"
+      },
+      "N": {
+        "file": "Hills_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_nor_dx_1k.jpg",
+        "md5": "55851e8db735023d7cc4d99726e2da3c"
+      },
+      "A": {
+        "file": "Hills_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rocky_terrain_02/rocky_terrain_02_arm_1k.jpg",
+        "md5": "04ce14025d95d31da8367f265dcf66b4"
+      }
+    }
+  },
+  "Bed": {
+    "name": "Bed",
+    "source": "https://polyhaven.com/a/leafy_grass",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.0,
+      2.0
+    ],
+    "maps": {
+      "D": {
+        "file": "Bed_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+        "md5": "8014f4dace676a62ed71b3dd76119dae"
+      },
+      "N": {
+        "file": "Bed_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_dx_2k.jpg",
+        "md5": "82936efe4dd20543414cb55d47a9f53c"
+      },
+      "A": {
+        "file": "Bed_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_arm_2k.jpg",
+        "md5": "64f2eb364e806301df19edc7a67d65bb"
+      }
+    }
+  },
+  "Verge": {
+    "name": "Verge",
+    "source": "https://polyhaven.com/a/grass_ground",
+    "authors": [
+      "Charlotte Baglioni"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      2.51,
+      2.51
+    ],
+    "maps": {
+      "D": {
+        "file": "Verge_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_diff_2k.jpg",
+        "md5": "fd97f2402677e6686b2d9159fc3a4256"
+      },
+      "N": {
+        "file": "Verge_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_nor_dx_2k.jpg",
+        "md5": "f9ad5cd4c2027e8e095eba28c9670335"
+      },
+      "A": {
+        "file": "Verge_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grass_ground/grass_ground_arm_2k.jpg",
+        "md5": "75b34cc0f86f6b7ccd7f41898963ad15"
+      }
+    }
+  },
+  "Twill": {
+    "name": "Twill",
+    "source": "https://polyhaven.com/a/denim_fabric_03",
+    "authors": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.271,
+      0.271
+    ],
+    "maps": {
+      "D": {
+        "file": "Twill_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_03/denim_fabric_03_diff_1k.jpg",
+        "md5": "47d393fc300542e8694912fd5201dc8c"
+      },
+      "N": {
+        "file": "Twill_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_03/denim_fabric_03_nor_dx_1k.jpg",
+        "md5": "cd4ba9ed17a498e665a1bc12ab223c38"
+      },
+      "A": {
+        "file": "Twill_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/denim_fabric_03/denim_fabric_03_arm_1k.jpg",
+        "md5": "c7100a692f158727d1decd726e260657"
+      }
+    }
+  },
+  "Summer": {
+    "name": "Summer",
+    "source": "https://polyhaven.com/a/rough_linen",
+    "authors": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.271,
+      0.271
+    ],
+    "maps": {
+      "D": {
+        "file": "Summer_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_diff_1k.jpg",
+        "md5": "663db789fb075462b685c1f740e58930"
+      },
+      "N": {
+        "file": "Summer_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_nor_dx_1k.jpg",
+        "md5": "c96edc1e421322064624f8d8c2682f02"
+      },
+      "A": {
+        "file": "Summer_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/rough_linen/rough_linen_arm_1k.jpg",
+        "md5": "ffe777973056d79d6b2a1324e8451295"
+      }
+    }
+  },
+  "Marl": {
+    "name": "Marl",
+    "source": "https://polyhaven.com/a/poly_wool_herringbone",
+    "authors": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.27,
+      0.276
+    ],
+    "maps": {
+      "D": {
+        "file": "Marl_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_diff_1k.jpg",
+        "md5": "5c0981092ba0129d5951720ea23d50c2"
+      },
+      "N": {
+        "file": "Marl_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_nor_dx_1k.jpg",
+        "md5": "4a25d034779ec2a36e6acf68e9c8bd4d"
+      },
+      "A": {
+        "file": "Marl_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/poly_wool_herringbone/poly_wool_herringbone_arm_1k.jpg",
+        "md5": "30cb990f0569e90c5e7e7ef81f0e3b6f"
+      }
+    }
+  },
+  "Nap": {
+    "name": "Nap",
+    "source": "https://polyhaven.com/a/scuba_suede",
+    "authors": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.285,
+      0.279
+    ],
+    "maps": {
+      "D": {
+        "file": "Nap_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/scuba_suede/scuba_suede_diff_1k.jpg",
+        "md5": "afacab8f1c8dcc0d5f3c026b0c2e01f1"
+      },
+      "N": {
+        "file": "Nap_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/scuba_suede/scuba_suede_nor_dx_1k.jpg",
+        "md5": "19b07c4dee05413ed52b42f1393c8702"
+      },
+      "A": {
+        "file": "Nap_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/scuba_suede/scuba_suede_arm_1k.jpg",
+        "md5": "2c9bf3c74ae655fd0b5e0deded6e5a3e"
+      }
+    }
+  },
+  "Loop": {
+    "name": "Loop",
+    "source": "https://polyhaven.com/a/knitted_fleece",
+    "authors": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.266,
+      0.27
+    ],
+    "maps": {
+      "D": {
+        "file": "Loop_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_diff_1k.jpg",
+        "md5": "712475d9e6358c001260f6555a7821be"
+      },
+      "N": {
+        "file": "Loop_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_nor_dx_1k.jpg",
+        "md5": "f419b0980ecc26b1dfb6d5d2e02b6fec"
+      },
+      "A": {
+        "file": "Loop_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/knitted_fleece/knitted_fleece_arm_1k.jpg",
+        "md5": "58d16521420595def8e3dce8e0c5b0e2"
+      }
+    }
+  },
+  "Pique": {
+    "name": "Pique",
+    "source": "https://polyhaven.com/a/waffle_pique_cotton",
+    "authors": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.281,
+      0.277
+    ],
+    "maps": {
+      "D": {
+        "file": "Pique_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/waffle_pique_cotton/waffle_pique_cotton_diff_1k.jpg",
+        "md5": "35504804fc3859dd00cae542c59b0f72"
+      },
+      "N": {
+        "file": "Pique_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/waffle_pique_cotton/waffle_pique_cotton_nor_dx_1k.jpg",
+        "md5": "d2348905738ce5ab2b026ae92bee6618"
+      },
+      "A": {
+        "file": "Pique_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/waffle_pique_cotton/waffle_pique_cotton_arm_1k.jpg",
+        "md5": "097692d1d19a5dbe0ee0c4f5aa5f4e82"
+      }
+    }
+  },
+  "Jersey": {
+    "name": "Jersey",
+    "source": "https://polyhaven.com/a/cotton_jersey",
+    "authors": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "license": "CC0-1.0",
+    "meters": [
+      0.264,
+      0.264
+    ],
+    "maps": {
+      "D": {
+        "file": "Jersey_D.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_diff_1k.jpg",
+        "md5": "d2f4493fdd48634b50d40f810ce9deb7"
+      },
+      "N": {
+        "file": "Jersey_N.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_nor_dx_1k.jpg",
+        "md5": "eed2e0d3fddb971604c0f6764608ac38"
+      },
+      "A": {
+        "file": "Jersey_A.jpg",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/cotton_jersey/cotton_jersey_arm_1k.jpg",
+        "md5": "f568748c335892e00b767565a3d5b6ae"
+      }
+    }
+  }
+}

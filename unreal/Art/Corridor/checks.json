@@ -1,0 +1,20 @@
+{
+  "directedEdges": 19,
+  "ports": 14,
+  "edgeTransitions": 24,
+  "maxJoinGapM": 0.0,
+  "maxJoinHeadingDegrees": 1.5e-06,
+  "maxJoinGradeDelta": 0.0004168,
+  "minApproachSeparationM": 10.0619,
+  "maxStudyGradePct": 7.8022,
+  "minStudyRadiusM": 10.1428,
+  "requiredPeakBicycleSteerDeg": 14.663,
+  "fittedSourceNodes": 284,
+  "rmsInputOffsetM": 0.644,
+  "maxInputOffsetM": 2.833,
+  "mappedGradeCrossings": 15,
+  "mappedRestrictionsReviewed": 5,
+  "sourceWays": 58,
+  "laneCountKnownWays": 23,
+  "coordinateRoundTripM": 2e-09
+}

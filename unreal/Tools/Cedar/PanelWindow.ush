@@ -1,0 +1,17 @@
+// The crack origin sits low on the pane nearest the damaged body panel.
+float3 p=P*.01;
+float hatch=saturate(-Profile),truck=saturate(Profile);
+float side=p.y<0.?-1.:1.;
+float rear=N.x<0.?1.:0.;
+float lateral=abs(N.y)>.61?1.:0.;
+float score=lateral>.5?(p.y<0.?CrushLeft:CrushRight):(rear>.5?CrushRear:CrushFront);
+float axis=lateral>.5?(p.y<0.?StrikeLeft:StrikeRight):(rear>.5?StrikeRear:StrikeFront);
+float u=lateral>.5?p.x:p.y;
+float low=lerp(-1.07,.152,truck);
+float high=lerp(.76,1.004,truck);
+float centre=lateral>.5?clamp(axis,low,high):clamp(.761*axis+.061,-.612,.612);
+float height=1.032+.207*truck+.046*hatch+.087*rear*(1.-lateral);
+float2 q=float2(u-centre,(p.z-height)*(lateral>.5?1.:1.31));
+float seed=lateral>.5?side*2.79:3.23+rear*2.91;
+float power=smoothstep(.367,.932,score);
+return float4(q,power,seed);

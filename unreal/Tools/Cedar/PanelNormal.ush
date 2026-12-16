@@ -1,0 +1,11 @@
+// Rotate the artist normal by the change in geometric normal, preserving
+// smooth islands and hard seams. Heights are expressed in centimetres.
+float3 n=N*rsqrt(max(1e-9,dot(N,N)));
+float3 rest=cross(ddx(P),ddy(P));
+float3 bent=P+Move-n*Height;
+float3 now=cross(ddx(bent),ddy(bent));
+rest*=rsqrt(max(1e-17,dot(rest,rest)));
+now*=rsqrt(max(1e-17,dot(now,now)));
+float3 axis=cross(rest,now);
+float3 t=n+cross(axis,n)+cross(axis,cross(axis,n))/max(.35,1.+dot(rest,now));
+return t*rsqrt(max(1e-10,dot(t,t)));

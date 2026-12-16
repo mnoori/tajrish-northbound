@@ -1,0 +1,129 @@
+// Analytic leg, arm and torso solver on top of the measured shoe support.
+struct TRotate {
+    float2 turn(float2 v,float a) {
+        float si,co;
+        sincos(a,si,co);
+        return float2(v.x*co-v.y*si,v.y*co+v.x*si);
+    }
+};
+TRotate Rx;
+// On the right palm clothing never uses leg pivots. This negative tag
+// carries the solved finger displacement. It is applied before the wrist rotates.
+float3 closed=0.;
+if (Leg.x < -63. && Rest.y>0. && Arm.y>.3){
+    closed=float3(-120.-Leg.x,Leg.y,Extra.x)*saturate(-Elbow);
+    Rest+=closed;
+    Extra.x=0.;
+    Leg=float2(0.,0.);
+}
+float side=step(0.,Rest.y);
+float t=frac(Phase+side*.5);
+float wave=6.2831853*Phase;
+float2 hipMove=float2(.65*sin(2.*wave),-6.28-2.655*cos(2.*wave+.123))*Walk;
+float2 qrest=Rest.xz;
+float2 move=0.;
+float sway=-2.36*sin(wave-.128)*Walk;
+if (Leg.x>.0005) {
+    float2 v0=J1-J0,v1=J2-J1;
+    float a=max(length(v0),1.),b=max(length(v1),1.);
+    float3 stride=Step.stepAt(t,Walk);
+    float roll=stride.y;
+    float sg=side*2.-1.;
+    // Shared tangent from the foot grid, plus the localised tactile ridges.
+    float2 encoded=float2(Grade,Bank);
+    float2 scales=floor(encoded/2048.);
+    float2 plane=(encoded-scales*2048.-1024.)*(1./8192.)*step(1.,Bank)*step(63.,J0.y);
+    float grade=plane.x,bank=plane.y;
+    float section=0.;
+    if(scales.y>.5){
+        float si,co;
+        sincos(scales.x*.000766990394,si,co);
+        float lane=6.+scales.y*(1./2048.);
+        float x=(stride.x+6.2-39.*roll)*.01;
+        float y=(13.52-7.3*Walk)*sg*.01;
+        float sampleD=lane+x*si+y*co;
+        float r=.049*abs(co)+.074*abs(si);
+        float tactile=1.-smoothstep(.161+r,.211+r,abs(sampleD-7.9325));
+        float red=1.-smoothstep(.106+r,.153+r,abs(sampleD-7.155));
+        float inlay=1.-smoothstep(.046+r,.099+r,abs(sampleD-8.65));
+        section=.8*red+1.9*tactile+.5*inlay-.308;
+    }
+    float angle=roll+atan(grade);
+    float shift=-7.3*sg*Walk;
+    float h=Step.floorHeight(roll)*sqrt(1.+grade*grade)+stride.z;
+    h+=section+grade*stride.x+bank*(13.52*sg+shift);
+    float2 target=Rx.turn(J2,angle)+float2(stride.x,h);
+    float2 delta=target-J0-hipMove;
+    float r=clamp(length(delta),1.,max(1.,a+b-.0001));
+    float along=atan2(delta.x,-delta.y);
+    float phi=along+acos(clamp((r*r+a*a-b*b)/(2.*a*r),-1.,1.));
+    float theta=along-acos(clamp((r*r+b*b-a*a)/(2.*b*r),-1.,1.));
+    float th=phi-atan2(v0.x,-v0.y);
+    float kn=theta-atan2(v1.x,-v1.y);
+    // Keep the separate seated bind pose and driver's pedals untouched.
+    float useLeg=step(63.,J0.y)*saturate(5.03*Walk+3.*abs(section)+285.*(abs(grade)+abs(bank)));
+    th*=useLeg; kn*=useLeg;
+    float2 knee=J0+Rx.turn(v0,th);
+    float2 shoe=knee+Rx.turn(v1,kn);
+    float2 upper=J0+Rx.turn(qrest-J0,th);
+    float2 lower=knee+Rx.turn(qrest-J1,kn);
+    float2 foot=shoe+Rx.turn(qrest-J2,angle);
+    foot.y+=bank*(Rest.y-sg*13.52);
+    move=(upper-qrest)*(Leg.x-Leg.y)+(lower-qrest)*(Leg.y-Extra.x)+(foot-qrest)*Extra.x;
+    float inward=saturate((J0.y-Rest.z)*1.056/max(1.,J0.y-J2.y));
+    sway=lerp(sway,shift,Leg.x*lerp(inward,1.,saturate(Extra.x)));
+} else if (Arm.x>.0001) {
+    float swing=-cos(6.2831853*(t-.027));
+    float gesture=Gesture*side;
+    float hand=step(.5,side);
+    float liftphone=hand*Reading;
+    float bag=(1.-hand)*Carrying;
+    float idle=max(.0,Elbow)*(1.-Walk)*(.86+.14*Breath)*hand;
+    float relaxed=(1.-Walk)*(1.-saturate(abs(Gesture)))*(1.-idle);
+    float uneven=(side*2.-1.)*Lean;
+    float angle=(-.091+.054*uneven+.026*side)*relaxed;
+    float ra=lerp(.347*swing*Walk+.031*Breath+.509*gesture+.252*idle+angle,.314+.04*Breath,liftphone);
+    float bend=(.212+.052*side-.107*uneven+.031*Breath)*relaxed;
+    float rb=lerp(ra+.115*(swing+1.36)*Walk+.76*gesture+1.066*idle+bend,1.891+.027*Breath,liftphone);
+    ra=lerp(ra,.102*swing*Walk-.068+.025*Breath,bag);
+    rb=lerp(rb,.19*swing*Walk+.047+.016*Breath,bag);
+    // A negative elbow channel is the rain gesture. The CPU attachment follows
+    // these same elbow and wrist rotations about the measured character hinges.
+    float cover=saturate(-Elbow)*hand;
+    ra=lerp(ra,-.158+.027*Breath+.042*Walk*swing,cover);
+    rb=lerp(rb,1.942-.009*Breath+.018*Walk*swing,cover);
+    float2 elbow=J0+Rx.turn(J1-J0,ra);
+    float2 upper=J0+Rx.turn(qrest-J0,ra);
+    float2 lower=elbow+Rx.turn(qrest-J1,rb);
+    // A hanging shopping bag follows the hand. Gravity limits the swing around the grip.
+    if(Extra.x<-.25){
+        float2 pivot=elbow+Rx.turn(J2-J1,rb);
+        lower=pivot+Rx.turn(qrest-J2,-.127*Walk*sin(wave+.36)+.025*Breath);
+    }
+    move=(upper-qrest)*(Arm.x-Arm.y)+(lower-qrest)*Arm.y;
+    sway+=(-9.3*bag-4.9*liftphone)*Arm.y;
+    sway+=(side*2.-1.)*(1.29*Arm.x-(.97+.46*Breath)*Arm.y)*(1.-max(bag,liftphone));
+}
+float3 result=float3(hipMove.x+move.x,sway,hipMove.y+move.y);
+float chest=smoothstep(92.,139.,Rest.z);
+float spare=Lean*(1.-Walk);
+float held=step(.01,Arm.x);
+float load=max(held,smoothstep(10.,92.,Rest.z));
+result.y+=load*(3.8*spare+.32*Breath);
+result.x+=max(chest,held)*(2.3*abs(spare)+Reading*2.13);
+result.z+=(1.-held)*smoothstep(4.,74.,Rest.z)*(-1.38*abs(spare)+spare*.069*Rest.y)*(1.-chest);
+result.z+=held*(-.828*abs(spare)+spare*.014*Rest.y);
+result.x+=.42*Breath*chest;
+result.z+=.18*Breath*chest;
+// Local facial motion is evaluated before the two neck rotations, including in the mirror pass.
+float lid=J0.x*lerp(.127,1.,Blink);
+float3 motion=float3(.306*abs(lid)-.236*J0.y*Speak,0.,-.868*lid-.846*Speak*J0.y+.022*J1.x*Speak);
+float corner=smoothstep(.89,2.17,abs(Rest.y))*Lip;
+motion.y+=(-Rest.y*.166*RoundLips+.142*Smile*sign(Rest.y))*Lip;
+motion.x+=.297*RoundLips*Lip-.09*Smile*corner;
+motion.z+=.21*corner*Smile+.083*Speak*Lip*(1.-J0.y);
+float3 head=Rest+motion;
+head.xz=Rx.turn(head.xz-Neck,Nod)+Neck;
+head.xy=Rx.turn(head.xy-float2(Neck.x,0.),Gaze)+float2(Neck.x,0.);
+result+=(head-Rest)*Extra.y;
+return result+closed;

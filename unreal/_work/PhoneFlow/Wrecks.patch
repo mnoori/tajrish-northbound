@@ -1,0 +1,71 @@
+diff --git a/asphalt.js b/asphalt.js
+index c05be44..806b1e8 100644
+--- a/asphalt.js
++++ b/asphalt.js
+@@ -237,9 +237,32 @@ export function recover(game,opening=false){
+ }
+ 
+ 
++// A 34 m lookahead spans at most three bins, including across the lap seam.
++const trafficBins=Math.floor(L/18),perMetre=trafficBins/L
++function trafficIndex(g){
++ const list=g.traffic
++ if(!g.lanes||g.lanes.next.length!==list.length){
++  g.lanes={first:new Int32Array(trafficBins),next:new Int32Array(list.length)}
++ }
++ const {first,next}=g.lanes
++ first.fill(-1)
++ for(let i=0;i<list.length;i++){
++  const c=list[i]
++  if(c.parked&&!c.loose)continue
++  const bin=Math.floor(c.s*perMetre)
++  next[i]=first[bin];first[bin]=i
++ }
++ return g.lanes
++}
++// Project a displaced car's full silhouette onto the lane normal. Allow
++// for the approaching car and a curved lane through the wreck's corners.
++function wreckWidth(r,c){
++ return 1.06+c.body.b*abs(cos(c.yaw))+c.body.l*abs(sin(c.yaw))+3*abs(r.curve(c.s))
++}
+ function driveTraffic(g,h){
+  if(survey)updateSignal(g)
+  const tick=g.tick=((g.tick||0)+1),r=g.road,b=g.body
++ const {first,next}=trafficIndex(g)
+  // Only oncoming drivers with enough distance to brake yield to the
+  // indicated U-turn. Vehicles already in the opening must clear it first.
+  const turning=!!g.lesson||((g.s>705&&g.s<745)&&(g.d<-1.84)&&(g.v>0&&g.v<5.4))||
+@@ -279,10 +302,13 @@ function driveTraffic(g,h){
+      c.cap=Math.min(c.cap,Math.max(0,Math.min((gap-13)*.88,Math.sqrt(8.4*Math.max(0,gap-12)))))
+     }else c.yielding=false
+    }else c.yielding=false
+-   for(const n of g.traffic){
+-    if(c===n||n.parked&&!n.loose||abs(c.d-n.d)>1.91)continue
+-    const d=delta(c.s,n.s)
+-    if(d>0&&d<34)c.cap=Math.min(c.cap,Math.max(0,n.v+(d-7.35)*.84))
++   const bin=Math.floor(c.s*perMetre)
++   for(let k=0;k<3;k++)for(let j=first[(bin+k)%trafficBins];j>=0;j=next[j]){
++    const n=g.traffic[j],d=delta(c.s,n.s)
++    if(d<=0||d>=34||abs(c.d-n.d)>(n.loose?wreckWidth(r,n):1.91))continue
++    const speed=n.loose?Math.max(0,n.v*cos(n.yaw)):n.v
++    c.cap=Math.min(c.cap,Math.max(0,speed+(d-7.35)*.84))
++    if(n.loose)c.cap=Math.min(c.cap,Math.sqrt(Math.max(0,speed*speed+10.4*(d-7.35))))
+    }
+    c.braking=c.cap<c.v-.4
+   }
+@@ -381,9 +407,13 @@ export function advance(g,h){
+   wheel=clamp(atan(2*wheelbase*(b.c*dy-b.s*dx)/Math.max(1,dx*dx+dy*dy))/maxSteer,-1,1)
+   let goal=governed(g,g.s,v,r.limit(g.s,13.48,3.03))
+   for(const c of g.traffic){
+-   if(abs(c.d-g.d)>1.93)continue
+    const rel=delta(g.s,c.s)
+-   if(rel>0&&rel<34)goal=Math.min(goal,Math.max(0,c.v+(rel-8)*.72))
++   if(rel<=0||rel>=34)continue
++   // Cruise tracks the centreline and cuts slightly inside a bend.
++   const side=abs(c.d-g.d)
++   if(c.loose?Math.min(abs(c.d),side)>wreckWidth(r,c)+.18:side>1.93)continue
++   const speed=c.loose?Math.max(0,c.v*cos(c.yaw)):c.v
++   goal=Math.min(goal,Math.max(0,speed+(rel-8)*.72))
+   }
+   gas=clamp((goal-v)*.73,0,1);stop=clamp((v-goal)*.43,0,1)
+  }

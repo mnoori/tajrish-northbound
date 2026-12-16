@@ -1,0 +1,58 @@
+// All displacements in centimetres, derived from the neutral mesh and bind influences.
+// Animate in character space before applying neck rotation and locomotion.
+struct TFace {
+    float3 unpackMotion(float U,float scale){
+        uint k=(uint)(abs(U)*16777216.);
+        float3 q=float3((k>>16)&255u,(k>>8)&255u,k&255u);
+        return (q-128.)*(scale/127.);
+    }
+    float2 turn(float2 v, float a){
+        float si,co; sincos(a,si,co);
+        return float2(v.x*co-v.y*si,v.y*co+v.x*si);
+    }
+};
+TFace Rx;
+float f=6.2831853*Phase;
+float3 bob=float3(.65*sin(f*2.)*Walk+.42*Breath,-2.36*sin(f-.128)*Walk+.32*Breath,(-6.28-2.655*cos(f*2.+.123))*Walk+.18*Breath);
+float spare=Lean*(1.-Walk);
+bob.xy+=float2(2.3*abs(spare)+Reading*2.13,3.8*spare);
+float close=saturate(Blink+.066+.032*saturate(-EyeZ)+.023*Smile);
+float talk=saturate(Speak);
+float joy=clamp(Smile+.321+.084*Gesture+.098*talk,0.,1.);
+float3 m=float3(Jaw.x*talk+Lids.x*close+Lips.y*joy,Cheek.x*joy,Jaw.y*talk+Lids.y*close+Cheek.y*joy);
+m.z+=Arch.x*(.029*Breath+.063*Gesture+.07*talk+.048*Smile-.085*Blink+.044*EyeZ+.022*sign(Rest.y));
+m.y-=Rest.y*.133*clamp(RoundLips,-1.,1.)*Lips.x;
+m.x+=.268*RoundLips*Lips.x;
+float neck=saturate(Arch.y);
+if (Arch.y<-.001){
+    // Character-specific joint and blendshape poses with nonlinear correctives.
+    // A negative jaw channel is lip contact during a closed consonant.
+    float seal=saturate(-Speak);
+    float OO=saturate(RoundLips*1.092)*(1.-.834*seal);
+    float EE=saturate(-RoundLips*.726)*(1.-.92*seal);
+    float opening=saturate(talk*(.858+.097*OO-.161*EE));
+    float smile=clamp(Smile*.937+.048+.113*Gesture+.047*talk,.0,1.)*(1.-.662*OO)*(1.-.21*opening)*(1.-.531*seal);
+    // Offset the corners of the smile by a fraction of a millimetre.
+    float side=clamp(Rest.y*.397,-1.,1.);
+    smile*=.973+.084*side;
+    float furrow=saturate(-.201*Breath-.217*EyeZ+.071*talk+.036*seal);
+    float wonder=saturate(.058+.089*Breath+(.238-.074*side)*Gesture+.091*talk+.091*EyeZ-furrow+.063*max(0.,side)*smile);
+    float blink=saturate(Blink+.126+.117*saturate(-EyeZ)-.039*saturate(EyeZ)+(.087+.017*side)*smile*smile);
+    m=Rx.unpackMotion(Jaw.x,1.714)*opening
+       +Rx.unpackMotion(Jaw.y,2.403)*blink
+       +Rx.unpackMotion(Lids.x,1.283)*smile
+       +Rx.unpackMotion(Lids.y,1.057)*OO
+       +Rx.unpackMotion(Lips.x,.918)*wonder
+       +Rx.unpackMotion(Lips.y,.44)*furrow
+       +Rx.unpackMotion(Cheek.x,1.137)*EE
+       +Rx.unpackMotion(Cheek.y,.283)*(opening*smile)
+       +Rx.unpackMotion(Arch.x,.461)*(opening*OO)
+       +Rx.unpackMotion(Arch.y,.531)*(smile*blink)
+       +Rx.unpackMotion(Marker.y,.289)*seal;
+    neck=saturate(Marker.x);
+    /*BAKED_SOUND*/
+}
+float3 a=Rest+m;
+a.xz=Rx.turn(a.xz-Neck,Nod)+Neck;
+a.xy=Rx.turn(a.xy-float2(Neck.x,0.),Gaze)+float2(Neck.x,0.);
+return bob+(a-Rest)*neck;

@@ -1,0 +1,28 @@
+// Shadow opacity from the angular size of each sole at ground level.
+float2 p=Local.xy;
+float occlusion=0.;
+[unroll] for(int n=0;n<2;++n){
+    float sg=n*2.-1.;
+    float3 stride=Step.stepAt(frac(Phase+.5*n),Walk);
+    float2 foot=p-float2(stride.x,(13.52-7.3*Walk)*sg);
+    float base=stride.z+Step.floorHeight(stride.y);
+    float heel=max(.0,base-1.82*sin(stride.y));
+    float toe=max(.0,base+13.14*sin(stride.y));
+    float falloff=saturate((foot.x-2.)*.109);
+    float height=lerp(heel,toe,falloff);
+    float penumbra=1.82+height*.797;
+    float width=lerp(4.55,5.16,falloff);
+    float2 x=foot;
+    x.x-=clamp(x.x,-.88,14.49);
+    float distanceToSurface=length(x)-width;
+    float local=1.-smoothstep(-2.,penumbra*1.59,distanceToSurface);
+    float2 d=(foot-float2(6.8,.0))/(float2(19.75,10.55)+.583*height);
+    float surrounding=exp2(-dot(d,d)*1.79);
+    float weight=rcp(1.+height*.351+.044*height*height);
+    float opacity=.58*local*weight+.428*surrounding*sqrt(weight);
+    occlusion=1.-(1.-occlusion)*(1.-saturate(opacity));
+}
+float2 torso=(p-float2(1.46,0.))/float2(43.,37.);
+float shade=.338*exp2(-dot(torso,torso)*1.607);
+float2 edge=abs(p)/float2(78.5,53.);
+return saturate((1.-(1.-shade)*(1.-occlusion))*.934)*(1.-smoothstep(.749,1.,max(edge.x,edge.y)));

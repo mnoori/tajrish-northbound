@@ -1,0 +1,25 @@
+// Laminate and lens fracture. Q is a local offset from the impact in
+// metres. Reach and the radial spoke spacing vary by the glass type.
+float r=max(.00001,length(Q));
+float angle=atan2(Q.y,Q.x+.000001);
+float fw=clamp(length(fwidth(Q)),.00015,.065);
+float amp=saturate(Strength);
+float hit=smoothstep(.122,.42,amp);
+float reach=Radius*(.19+.81*amp);
+float limit=1.-smoothstep(.54*reach,reach,r);
+float phase=angle*1.7507044+.053*sin(85.*r+Seed)+.021*sin(231.*r+Seed*1.8)+Seed;
+float sector=floor(phase+.5);
+float pick=frac(sin(sector*7.41+Seed)*132.77);
+float beam=abs(frac(phase+.5)-.5)*r*.571199;
+float crack=(1.-smoothstep(.00046,.00164+.55*fw,beam))/(1.+42.*fw);
+float branch=abs(frac(phase*2.0+17.3*r-.23+.31*sin(21.*r))-.5)*r*.286;
+float fork=(1.-smoothstep(.00019,.0013+.5*fw,branch))/(1.+61.*fw);
+float arcs=abs(frac(r*(17.+pick*8.)+.094*sin(6.*angle)+.1*sin(12.*angle))-.5);
+float ring=(1.-smoothstep(.014,.052+7.*fw,arcs))/(1.+63.*fw);
+float star=saturate(crack+fork*(1.-smoothstep(.32,.95,r/reach))*.76+ring*.72);
+float frost=1.-smoothstep(.003,.016+.09*fw,r);
+float wedge=smoothstep(.38,.77,amp)*(.18+.73*step(.56,pick));
+float shard=hit*limit*max(star,frost);
+float dark=limit*wedge;
+float failure=smoothstep(.24,.71,amp);
+return float3(shard,dark,failure);

@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "test": "Unreal linear spline in local coordinates, horizontal only",
+  "unreal": "5.9.0-61469031+++UE5+Release-5.9",
+  "points": 11,
+  "path_cm": 20000.0,
+  "max_csv_station_difference_cm": 0.000244,
+  "start_to_end_bearing_deg": 269.13863,
+  "time_at_constant_30_km_h_seconds": 24.0,
+  "limitations": "Internal consistency only. No measurement of the physical street, vehicle behaviour, elevation or rendering performance."
+}

@@ -1,0 +1,41 @@
+// Everything is anchored in undeformed vehicle coordinates. Project a
+// series of nicks through the trim so the scratches meet across seams.
+float3 p=P*.01;
+float x=abs(p.x),y=abs(p.y),z=p.z;
+float rear=p.x<0.?1.:0.;
+float truck=saturate(Profile),hatch=saturate(-Profile);
+float back=2.206-.010*rear-hatch*(.270+.064*rear)+truck*(.086+.039*rear)-x;
+float de=saturate(p.x<0.?CrushRear:CrushFront);
+float ds=saturate(p.y<0.?CrushLeft:CrushRight);
+float e=p.y-clamp(p.x<0.?StrikeRear:StrikeFront,-.84,.84);
+float s=p.x-clamp(p.y<0.?StrikeLeft:StrikeRight,-2.3,2.3);
+float we=.236+.576*de,ws=.613+.761*ds;
+float re=de*exp2(-e*e/(we*we))*(1.-smoothstep(.082,.63,back));
+float rs=ds*exp2(-s*s/(ws*ws))*smoothstep(.645,.829,y);
+float weight=max(re,rs);
+float u=re>rs?e:s;
+float h=z-.544-.104*truck-.028*sin(5.6*u+.19)-.043*u;
+float jitter=(Grain.r-.38)*.039+(Fleck.g-.4)*.006;
+float v=h+jitter;
+float paint=exp2(-80.*v*v)+.66*exp2(-343.*(v+.162)*(v+.162))+
+            .55*exp2(-275.*(v-.154)*(v-.154));
+float taper=smoothstep(.002,.12,weight);
+float wipe=taper*paint*(.51+.66*saturate(weight*1.93));
+float fp=max(.00005,fwidth(v));
+float strip=abs(frac(v*46.+.143*sin(12.*u)+.4*Fleck.r)-.5);
+float thin=abs(frac(v*101.7+.236*sin(8.*u)+.18*Grain.b)-.5);
+float cut=(1.-smoothstep(.016,.121+15.*fp,strip))/(1.+35.*fp);
+float hair=(1.-smoothstep(.015,.071+32.*fp,thin))/(1.+104.*fp);
+float stripe=1.-smoothstep(.002,.007+fp,abs(v-.031*sin(u*1.32)));
+float nick=1.-smoothstep(.001,.008+fp,abs(v+.162-.011*cos(8.4*u)));
+float streak=saturate(.84*cut+.64*hair+.93*stripe+.65*nick);
+float dirt=saturate((Fleck.r+Grain.g)*1.79-.51);
+float scuff=saturate(wipe*(.33+1.42*streak)*(.61+.47*dirt));
+float alloy=saturate((wipe*(1.38*streak+.41*dirt)-.283)*1.91);
+float hinge=back-.472+.092*rear+.048*hatch+.071*e+.025*sin(9.*p.y);
+float kink=de*exp2(-e*e/(we*we))*exp2(-170.*hinge*hinge)*smoothstep(.518,.79,z);
+float fold=saturate(.43*kink+.57*weight*exp2(-21.*h*h));
+float chip=saturate(kink*(.43+streak)+.39*wipe*dirt);
+scuff=max(scuff,chip);
+alloy=max(alloy,saturate((chip-.41)*1.52));
+return float4(scuff,alloy,fold,saturate(.71*alloy+.47*scuff+.34*chip));

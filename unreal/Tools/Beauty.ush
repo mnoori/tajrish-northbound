@@ -1,0 +1,41 @@
+// Laleh and Roham have independent albedos and normal fields. No photographic lighting.
+float lip=smoothstep(.061,.784,Color.r);
+float powder=saturate(Cosmetics);
+float eye=saturate(Color.g*.893);
+float cheek=Color.b;
+float3 value=Skin*float3(1.178,1.122,1.047);
+// Microcavity channels are independent of the colour, so a turn
+// toward the light retains the darker recesses without baked highlights.
+float grain=clamp(1.+.128*(Relief.g-Relief.r)+.074*(.326-Relief.b),.818,1.143);
+value*=grain;
+float nose=exp2(-pow(abs(UV.x-.5)/.067,2.)-pow(abs(UV.y-.477)/.051,2.));
+float hueShift=powder*saturate(.312*cheek+.145*nose);
+value*=lerp(1.,float3(1.073,.964,.984),hueShift);
+float vignette=saturate(1.-AO);
+float mascara=(smoothstep(.12,.82,eye)*.658+.167*eye)*powder;
+float3 smoke=float3(.021,.0064,.0051);
+value=lerp(value,value*float3(.67,.569,.578),saturate(1.17*eye));
+value=lerp(value,smoke,mascara);
+value*=lerp(1.,float3(1.09,.91,.924),cheek*powder);
+float rosetone=saturate(1.41*(Skin.r-Skin.g));
+float3 rose=value*float3(1.114,.584,.626)*float3(1.,1.-.064*rosetone,1.);
+value=lerp(value,rose,lip*powder);
+value*=1.+powder*cheek*float3(.039,-.021,-.024);
+value*=lerp(1.,float3(.871,.821,.8),vignette);
+float2 eyePos=abs(abs(UV-.5)-float2(.119,.12));
+float lower=exp2(-pow(eyePos.x/.066,2.)-pow(abs(UV.y-.398)/.033,2.));
+value=lerp(value,value*float3(1.176,1.221,1.184)+float3(.021,.009,.004),lower*powder);
+float cavity=smoothstep(.12,.71,vignette);
+value*=1.-.673*cavity;
+float beard=saturate(-Cosmetics)*pow(saturate(Color.b),.78);
+value=lerp(value,value*float3(.446,.503,.602),beard);
+// Optical depth from world-space arcs projected back to the moving skin.
+// Green carries soft self-shadow from the volume between fibres and skin.
+float stroke=saturate(.976*Fibers.r+.369*Fibers.g);
+float3 hairTone=lerp(float3(.021,.015,.0089),float3(.044,.018,.0093),powder);
+float localShadow=saturate(.792*Fibers.g+.279*Fibers.r);
+value*=lerp(float3(1.,1.,1.),float3(.196,.134,.112),localShadow);
+float3 ink=hairTone*(.672+1.09*(1.-Fibers.r)+.24*Skin.r);
+value=lerp(value,ink,stroke);
+value=lerp(value,hairTone*.52,saturate(Fibers.b*(1.09+.499*powder)));
+return max(.0005,value);

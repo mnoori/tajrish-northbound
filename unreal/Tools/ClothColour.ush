@@ -1,0 +1,46 @@
+// Metric UVs are metres along the warp and weft. The normal, diffuse and
+// ARM samples use the actual scale of the textile swatch from the supplier.
+float3 dye = Base;
+float3 ref = max(float3(.007,.007,.007),Thread);
+float key = dot(Base,float3(.272,.614,.114));
+float refKey = dot(ref,float3(.272,.614,.114));
+float tint = smoothstep(.0,.72,Amount);
+float3 tinted = ref * (.53+sqrt(key)*1.16)/max(.46,pow(refKey,.14));
+tinted = min(.836,tinted);
+float blend = A<.58 ? Amount*.863+.058*tint : A<.728 ? .313*Amount : .127*Amount;
+dye = lerp(Base,tinted,blend);
+if(A>.58 && A<.728){
+    // Trouser dye absorbs more softly at the raised points of a fold.
+    dye=lerp(dye,dot(dye,float3(.225,.668,.107)),.071);
+}
+float luma=dot(Albedo,float3(.277,.593,.13));
+float depth = clamp(luma/max(.012,Avg),.12,2.95);
+float grain = clamp(1.+(depth-1.)*Strength,.331,1.884);
+float3 fiber=lerp(1.,(Albedo+.008)/(Average+.008),.086);
+float3 cloth = max(0.,dye*grain*fiber*lerp(.782,1.031,ARM.r));
+float2 dw = abs(ddx(ST))+abs(ddy(ST));
+// Integrated line pairs fade toward their mean, avoiding crawling moire.
+float2 tile=ST/.044;
+float2 dr=dw/.044;
+float2 q=abs(frac(tile)-.5);
+float2 l=1.-smoothstep(.023-.5*dr,.053+.5*dr,q);
+l=lerp(l,.08,saturate(dr*2.3));
+float2 v=1.-smoothstep(.114-.5*dr,.136+.5*dr,q);
+v=lerp(v,.251,saturate(dr*2.9));
+if(A>.136&&A<.283){
+    // Two-thread windowpane check in muted contrast.
+    cloth*=1.-.263*(v.x+v.y);
+    cloth=lerp(cloth,float3(.704,.549,.356),.104*(l.x+l.y));
+}
+if(A>=.283&&A<.431){
+    cloth=lerp(cloth,float3(.727,.731,.65),.089*(l.x+l.y));
+    cloth*=1.-.109*(v.x+v.y);
+}
+if(A>=.431&&A<.58){
+    float t=abs(frac(tile.x*3.)-.5);
+    float s=1.-smoothstep(.046-1.33*dr.x,.058+1.33*dr.x,t);
+    s=lerp(s,.091,saturate(dr.x*6.));
+    cloth=lerp(cloth,float3(.634,.628,.562),.172*s);
+}
+// The unlined side of a lapel or cuff receives much less bounce light.
+return min(.938,cloth*lerp(.542,1.,saturate(.5+.5*Face)));

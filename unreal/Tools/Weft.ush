@@ -1,0 +1,34 @@
+// Plain weave and a jacquard border with a small eight-petal rosette.
+// Limit the high-frequency detail as the thread spacing falls below a pixel.
+float2 cell=UV*518.;
+float ripple=cos(cell.x*6.283185)*cos(cell.y*6.283185);
+float irr=1.-smoothstep(.12,.60,max(fwidth(cell.x),fwidth(cell.y)));
+float r=.054*N.y+.113*ripple*irr;
+float3 warp=T*(1.+r);
+if (Plain>.5) {
+    float2 uv=UV*float2(18.,17.6);
+    float2 v=frac(uv+.5)-.5;
+    float2 b=abs(v);
+    float a=atan2(b.x,b.y+.00001);
+    float rho=length(b);
+    float edge=.236+.121*cos(8.*a);
+    float aa=clamp(.62*max(fwidth(uv.x),fwidth(uv.y)),.006,.26);
+    float loop=1.-smoothstep(.014,.015+aa,abs(rho-edge));
+    float heart=1.-smoothstep(.058,.06+aa,rho);
+    float lobes=1.-smoothstep(.03,.032+aa,abs(rho-edge*.617));
+    float seam=1.-smoothstep(.013,.014+aa,abs(max(b.x,b.y)-.454));
+    float corner=1.-smoothstep(.028,.028+aa,abs(abs(v.x)+abs(v.y)-.72));
+    float middle=abs(UV.y-.0568);
+    float silk=smoothstep(.017,.024,UV.y)*(1.-smoothstep(.093,.112,UV.y));
+    float bindingYarn=1.-smoothstep(.0011,.0011+aa*.049,abs(middle-.0386));
+    float quiet=1.-smoothstep(.117,.213,UV.y);
+    float fill=saturate(1.-.63*aa);
+    float3 warm=float3(.703,.445,.223);
+    float3 pale=float3(.51,.683,.533);
+    float3 metallic=lerp(pale,warm,smoothstep(.041,.13,T.r));
+    float fade=1.-smoothstep(.103,.466,aa);
+    float metallicYarn=(.46*loop+.466*heart+.198*lobes+.17*corner+.124*seam)*(.069+.77*silk)+.71*bindingYarn;
+    warp*=1.-.17*quiet-.116*silk;
+    warp=lerp(warp,metallic*(.82+.149*N.x),saturate(metallicYarn*fade*fill));
+}
+return max(.0004,warp*1.024);

@@ -1,0 +1,53 @@
+// Finishing layers for the Laleh scan. All input colour is linear.
+// Preserve the scanned pores in the lips and through the outer cheeks.
+float lip=smoothstep(.061,.784,Color.r);
+float eye=saturate(Color.g*.893);
+float cheek=Color.b;
+float powder=saturate(Cosmetics);
+float3 value=Skin*float3(1.178,1.122,1.047);
+float grain=clamp(1.+(.128+.037*lip)*(Relief.g-Relief.r)+.074*(.326-Relief.b),.818,1.143);
+value*=grain;
+
+float2 noseUV=(UV-float2(.5,.477))/float2(.067,.051);
+float nose=exp2(-dot(noseUV,noseUV));
+float hueShift=powder*saturate(.29*cheek+.145*nose);
+value*=lerp(1.,float3(1.073,.964,.984),hueShift);
+float vignette=saturate(1.-AO);
+
+// Keep contact at the upper lid. The separate lash geometry provides
+// the hard edge, with a warm umber shadow in the follicle map.
+float mascara=(smoothstep(.12,.82,eye)*.487+.124*eye)*powder;
+float3 smoke=float3(.027,.0091,.0062);
+value=lerp(value,value*float3(.692,.61,.603),saturate(1.096*eye));
+value=lerp(value,smoke,mascara);
+value*=lerp(1.,float3(1.082,.922,.931),cheek*powder);
+float rosetone=saturate(1.41*(Skin.r-Skin.g));
+float3 rose=value*float3(1.071,.684,.701)*float3(1.,1.-.043*rosetone,1.);
+value=lerp(value,rose,lip*powder);
+value*=1.+powder*cheek*float3(.034,-.017,-.021);
+value*=lerp(1.,float3(.871,.821,.8),vignette);
+
+// A narrow bounced fill across the lower lid and malar plane, fading
+// back to the source occlusion at the nostrils and at lip contact.
+float dx=abs(UV.x-.5);
+float2 lowerUV=float2((dx-.119)/.066,(UV.y-.398)/.033);
+float lower=exp2(-dot(lowerUV,lowerUV));
+float2 cheekUV=float2((dx-.136)/.081,(UV.y-.452)/.082);
+float malar=exp2(-dot(cheekUV,cheekUV));
+float2 wingUV=float2((dx-.042)/.027,(UV.y-.498)/.028);
+float wing=exp2(-dot(wingUV,wingUV));
+value=lerp(value,value*float3(1.184,1.227,1.192)+float3(.022,.011,.007),lower*powder);
+float cavity=smoothstep(.12,.71,vignette);
+float fill=saturate(.894*lower+.692*malar+.562*wing)*(1.-smoothstep(.59,.84,vignette));
+value*=1.-.673*cavity*(1.-.156*fill);
+float collar=smoothstep(.78,.884,UV.y);
+value*=lerp(float3(1.,1.,1.),float3(1.026,1.042,1.044),collar);
+
+float stroke=saturate(.976*Fibers.r+.369*Fibers.g);
+float3 hairTone=float3(.044,.018,.0093);
+float localShadow=saturate(.792*Fibers.g+.279*Fibers.r);
+value*=lerp(float3(1.,1.,1.),float3(.196,.134,.112),localShadow);
+float3 ink=hairTone*(.672+1.09*(1.-Fibers.r)+.24*Skin.r);
+value=lerp(value,ink,stroke);
+value=lerp(value,hairTone*.52,saturate(Fibers.b*1.175));
+return max(.0005,value);

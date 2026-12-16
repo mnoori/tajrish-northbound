@@ -1,0 +1,63 @@
+// Rest position in component centimetres. All shells, plates, glazing,
+// reflectors and trim use this single continuous field before rotation.
+float3 p=P*.01;
+float x=abs(p.x), y=abs(p.y), z=p.z;
+float endSign=p.x<0.?-1.:1.;
+float wallSign=p.y<0.?-1.:1.;
+float hatch=saturate(-Profile), truck=saturate(Profile);
+float tail=p.x<0.?1.:0.;
+float bumper=2.206-.010*tail-hatch*(.270+.064*tail)+truck*(.086+.039*tail);
+float back=bumper-x;
+float axle=1.327-.107*hatch+truck*(.258-.305*tail);
+float tyre=.302+.069*truck;
+float endDamage=saturate(p.x<0.?CrushRear:CrushFront);
+float wallDamage=saturate(p.y<0.?CrushLeft:CrushRight);
+float e=p.y-clamp(p.x<0.?StrikeRear:StrikeFront,-.84,.84);
+float s=p.x-clamp(p.y<0.?StrikeLeft:StrikeRight,-2.3,2.3);
+float plane=.574+.127*truck;
+float load=1.-smoothstep(.94+.17*truck,1.32+.15*truck,z);
+
+// Longitudinal energy spreads into both rails. A corner strike pulls the
+// near rail and its lamp inward, with a smaller movement on the far side.
+float width=.284+.394*endDamage;
+float zone=exp2(-e*e/(width*width));
+float hit=endDamage*(.215+.785*zone)*load;
+float rail=1.-smoothstep(-.077,.986-.092*hatch,back);
+float squash=(.437-.036*tail-.116*hatch-.051*truck)*hit*rail;
+float ridge=back-.472+.092*tail+.048*hatch+.071*e+.025*sin(9.*p.y);
+float fold=exp2(-42.*ridge*ridge);
+float peak=exp2(-118.*ridge*ridge);
+float bead=exp2(-192.*(ridge+.217)*(ridge+.217));
+float upper=smoothstep(plane-.095,plane+.189,z);
+float bow=(.095*fold+.094*peak-.045*bead)*upper*(1.-.26*tail);
+float lip=smoothstep(.113,.298,z)*(1.-smoothstep(plane-.159,plane+.084,z));
+float wrinkle=.015*rail*sin(16.1*p.y+.53)*sin(13.4*z+.18);
+float lift=hit*(bow+wrinkle-.084*lip*rail-.021*upper*rail);
+float widen=hit*wallSign*smoothstep(.25,.795,y)*(.048*fold-.026*rail);
+
+// The fender rolls against a fixed tread envelope. Allow a deeper buckle
+// in the central grille where there is no wheel underneath.
+float dy=z-tyre;
+float distanceToHub=sqrt((x-axle)*(x-axle)+dy*dy);
+float outboard=smoothstep(.377,.644,y);
+float guard=outboard*(1.-smoothstep(tyre+.056,tyre+.25,distanceToHub));
+float safe=max(0.,x-axle-sqrt(max(0.,(tyre+.054)*(tyre+.054)-dy*dy)));
+float atTyre=outboard*(1.-smoothstep(tyre+.038,tyre+.106,abs(dy)));
+squash=lerp(squash,min(squash,.734*safe),atTyre);
+lift*=1.-.90*guard;
+
+// A shallow strike leaves a long sill rub. A stronger one folds the door
+// above and below a local horizontal crease, while the roof rail is stiff.
+float span=.293+.466*wallDamage;
+float travel=exp2(-s*s/(span*span));
+float side=wallDamage*travel*smoothstep(.292,.854,y)*load*(1.-.95*guard);
+float crease=z-plane+.036*sin(5.9*s+.22)+.035*s;
+float dent=exp2(-6.16*crease*crease);
+float flange=exp2(-168.*crease*crease);
+float hollow=.162*dent+.052*flange+.013*dent*sin(16.7*s+4.1*z);
+float scallop=.031*exp2(-141.*(crease-.254)*(crease-.254));
+float mirror=wallDamage*travel*smoothstep(.842,1.012,y)*smoothstep(.894,.979,z);
+float inwards=side*(hollow-scallop)+mirror*.106;
+float shift=side*(.027*sin(5.9*s)+.013*flange)-.071*mirror;
+float roll=side*(.031*flange-.029*dent-.024*crease)-mirror*.073;
+return 100.*float3(-endSign*squash+shift,widen-wallSign*inwards,lift+roll);

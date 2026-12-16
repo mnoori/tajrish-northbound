@@ -1,0 +1,35 @@
+{
+ "at": 2598.659,
+ "lane": 0.8,
+ "time": 18,
+ "travel": 31.337,
+ "crashes": 0,
+ "turns": 1,
+ "lesson": "",
+ "cruise": false,
+ "moving": 51,
+ "parked": 40,
+ "loose": 0,
+ "passed": [
+  0,
+  0
+ ],
+ "stopline": [
+  0,
+  0
+ ],
+ "queuePeak": [
+  0,
+  0
+ ],
+ "remaining": [
+  0,
+  0
+ ],
+ "maxWait": 0,
+ "stats": {},
+ "first": [],
+ "worst": null,
+ "duration": 1.397,
+ "stepUs": 543.42
+}

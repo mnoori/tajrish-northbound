@@ -1,0 +1,15 @@
+// Deep blue-green base coat under a separate varnish. Keep inserts,
+// reflectors and headlight faces in their own original colours.
+float3 p=P*.01;
+float body=1.-smoothstep(.051,.152,max(C.r,C.g));
+body*=smoothstep(.004,.021,C.b-C.r);
+float3 ink=C*float3(.93,1.036,1.027);
+float3 flop=float3(.006,.019,.022)*F;
+float3 blue=ink+flop+float3(.001,.003,.004)*saturate(.5+Grain.g-D.g);
+float3 paint=lerp(C,blue,body);
+float sill=1.-smoothstep(.194,.511,p.z-.058*(D.r-.38));
+float arch=exp2(-4.17*(abs(p.x)-1.327)*(abs(p.x)-1.327));
+float low=sill*(.036+.16*D.r+.072*arch);
+float salt=low*(.57+.66*Grain.r)*(1.-.47*Wet);
+float3 dust=float3(.134,.102,.074)*(.71+.65*D.g);
+return lerp(paint*(1.-.05*Wet),dust,salt*body);

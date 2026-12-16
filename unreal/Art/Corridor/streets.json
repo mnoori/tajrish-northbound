@@ -1,0 +1,5588 @@
+{
+  "map": {
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "terms": "https://www.openstreetmap.org/copyright",
+    "source": "https://download.geofabrik.de/asia/iran.html",
+    "replicationUTC": "2026-12-13T21:20:59Z",
+    "extractMD5": "de3f59f0748173895038ab3fccd83af0",
+    "extentS_W_N_E": [
+      35.749,
+      51.393,
+      35.8145,
+      51.438
+    ],
+    "coordinateOrder": "latitude,longitude",
+    "filters": "Selected street, terrain, footprint, landmark, signal, access and turn fields. Whole ways retained."
+  },
+  "ways": {
+    "4295360": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "57018908": {
+      "highway": "trunk_link",
+      "name": "کنارگذر شهید مدرس",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "58532887": {
+      "highway": "trunk",
+      "lanes": "3",
+      "lit": "yes",
+      "name": "بزرگراه آیت الله مدرس",
+      "name:en": "Shahid Modarres Expressway",
+      "oneway": "yes",
+      "ref": "15",
+      "surface": "asphalt"
+    },
+    "153259299": {
+      "bridge": "yes",
+      "highway": "trunk",
+      "layer": "1",
+      "lit": "yes",
+      "name": "پل پارک وی",
+      "name:en": "Parkway Bridge",
+      "oneway": "yes",
+      "ref": "17",
+      "surface": "asphalt"
+    },
+    "153259300": {
+      "bridge": "yes",
+      "highway": "trunk",
+      "layer": "1",
+      "lit": "yes",
+      "name": "پل پارک وی",
+      "name:en": "Parkway Bridge",
+      "oneway": "yes",
+      "ref": "15",
+      "surface": "asphalt"
+    },
+    "153259307": {
+      "highway": "primary",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "175818344": {
+      "highway": "primary",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "209018585": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "50",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "330434498": {
+      "highway": "primary",
+      "lanes": "2",
+      "lit": "yes",
+      "name": "بزرگراه حقانی",
+      "name:en": "Haghani Expressway",
+      "oneway": "yes",
+      "ref": "42",
+      "sidewalk": "left",
+      "surface": "asphalt"
+    },
+    "378353413": {
+      "highway": "secondary",
+      "lanes": "2",
+      "lit": "yes",
+      "loc_name": "خیابان جردن",
+      "maxspeed": "50",
+      "name": "بلوار نلسون ماندلا",
+      "name:en": "Nelson Mandela Boulevard",
+      "oneway": "yes",
+      "ref": "325",
+      "surface": "asphalt"
+    },
+    "454880911": {
+      "highway": "primary",
+      "lanes": "2",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "sidewalk": "right",
+      "surface": "asphalt"
+    },
+    "457692972": {
+      "highway": "secondary_link",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "469770775": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "475246993": {
+      "highway": "primary",
+      "lanes": "1",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "499592133": {
+      "bridge": "yes",
+      "highway": "trunk",
+      "layer": "1",
+      "lit": "yes",
+      "name": "پل پارک وی",
+      "name:en": "Parkway Bridge",
+      "oneway": "yes",
+      "ref": "15",
+      "surface": "asphalt"
+    },
+    "618586779": {
+      "highway": "primary",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr street",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "618586781": {
+      "highway": "primary",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "618586784": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "783749658": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "783749663": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "783749671": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "816546285": {
+      "bridge": "yes",
+      "highway": "trunk",
+      "layer": "1",
+      "lit": "yes",
+      "name": "پل پارک وی",
+      "name:en": "Parkway Bridge",
+      "oneway": "yes",
+      "ref": "17",
+      "surface": "asphalt"
+    },
+    "824679356": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "824679358": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "875420302": {
+      "highway": "secondary",
+      "lit": "yes",
+      "loc_name": "خیابان جردن",
+      "maxspeed": "50",
+      "name": "بلوار نلسون ماندلا",
+      "name:en": "Nelson Mandela Boulevard",
+      "oneway": "yes",
+      "ref": "325",
+      "surface": "asphalt"
+    },
+    "879182328": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "884898981": {
+      "highway": "trunk_link",
+      "name": "کنارگذر شهید مدرس",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "890835928": {
+      "highway": "secondary_link",
+      "loc_name": "خیابان جردن",
+      "maxspeed": "50",
+      "name": "بلوار نلسون ماندلا",
+      "name:en": "Nelson Mandela Boulevard",
+      "oneway": "yes",
+      "ref": "325",
+      "surface": "asphalt"
+    },
+    "903399198": {
+      "highway": "secondary",
+      "lanes": "3",
+      "lit": "yes",
+      "loc_name": "خیابان جردن",
+      "maxspeed": "50",
+      "name": "بلوار نلسون ماندلا",
+      "name:en": "Nelson Mandela Boulevard",
+      "oneway": "yes",
+      "ref": "325",
+      "sidewalk": "left",
+      "surface": "asphalt"
+    },
+    "916707031": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1017768954": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1017768955": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1017768956": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1078964951": {
+      "highway": "primary",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1078964952": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1078964953": {
+      "highway": "primary",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1078964955": {
+      "highway": "primary",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1078964956": {
+      "highway": "trunk_link",
+      "name": "کنارگذر شهید چمران",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "1172084494": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1203878962": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1203878963": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1203878964": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1203878965": {
+      "highway": "primary",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1237992210": {
+      "highway": "primary_link",
+      "lit": "yes",
+      "oneway": "yes"
+    },
+    "1243212517": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1243212523": {
+      "highway": "primary",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1243212526": {
+      "highway": "primary",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "sidewalk": "left",
+      "surface": "asphalt"
+    },
+    "1274838077": {
+      "highway": "trunk_link",
+      "name": "کنارگذر شهید مدرس",
+      "oneway": "yes",
+      "surface": "asphalt"
+    },
+    "1294575367": {
+      "highway": "primary",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    },
+    "1319222921": {
+      "highway": "secondary",
+      "lit": "yes",
+      "loc_name": "خیابان جردن",
+      "maxspeed": "50",
+      "name": "بلوار نلسون ماندلا",
+      "name:en": "Nelson Mandela Boulevard",
+      "oneway": "yes",
+      "ref": "325",
+      "surface": "asphalt"
+    },
+    "1436386456": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1436386457": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1436386463": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1436386464": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1544285347": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1544601365": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1544601366": {
+      "highway": "primary",
+      "junction": "roundabout",
+      "lit": "yes",
+      "maxspeed": "30",
+      "name": "میدان ونک",
+      "name:en": "Vanak Square",
+      "surface": "asphalt"
+    },
+    "1546574440": {
+      "highway": "primary",
+      "lanes": "3",
+      "lit": "yes",
+      "maxspeed": "60",
+      "name": "ولی عصر",
+      "name:en": "Valiasr Street",
+      "oneway": "yes",
+      "ref": "175",
+      "surface": "asphalt"
+    }
+  },
+  "axes": {
+    "south": {
+      "from": 26817301,
+      "to": 1659643599,
+      "lengthM": 2352.2986,
+      "ranges": [
+        [
+          1172084494,
+          0.0,
+          145.0678
+        ],
+        [
+          209018585,
+          145.0678,
+          922.5027
+        ],
+        [
+          916707031,
+          922.5027,
+          941.4144
+        ],
+        [
+          1017768955,
+          941.4144,
+          1517.4749
+        ],
+        [
+          824679358,
+          1517.4749,
+          2249.9696
+        ],
+        [
+          4295360,
+          2249.9696,
+          2290.4544
+        ],
+        [
+          153259307,
+          2290.4544,
+          2352.2986
+        ]
+      ]
+    },
+    "link": {
+      "from": 1659643599,
+      "to": 1659643591,
+      "lengthM": 31.5013,
+      "ranges": [
+        [
+          1078964956,
+          0.0,
+          31.5013
+        ]
+      ]
+    },
+    "east": {
+      "from": 1659643591,
+      "to": 1659642359,
+      "lengthM": 4569.1517,
+      "ranges": [
+        [
+          884898981,
+          0.0,
+          50.1667
+        ],
+        [
+          1274838077,
+          50.1667,
+          85.2851
+        ],
+        [
+          57018908,
+          85.2851,
+          280.3791
+        ],
+        [
+          58532887,
+          280.3791,
+          996.3758
+        ],
+        [
+          457692972,
+          996.3758,
+          1071.3955
+        ],
+        [
+          890835928,
+          1071.3955,
+          1092.2871
+        ],
+        [
+          378353413,
+          1092.2871,
+          2517.4145
+        ],
+        [
+          1319222921,
+          2517.4145,
+          2551.5847
+        ],
+        [
+          875420302,
+          2551.5847,
+          3551.3507
+        ],
+        [
+          903399198,
+          3551.3507,
+          4203.4968
+        ],
+        [
+          1237992210,
+          4203.4968,
+          4241.3414
+        ],
+        [
+          330434498,
+          4241.3414,
+          4569.1517
+        ]
+      ]
+    },
+    "ring": {
+      "from": 1659642359,
+      "to": 1659642359,
+      "lengthM": 293.9899,
+      "ranges": [
+        [
+          1203878964,
+          0.0,
+          15.4771
+        ],
+        [
+          1203878963,
+          15.4771,
+          35.0295
+        ],
+        [
+          1436386456,
+          35.0295,
+          48.4388
+        ],
+        [
+          1436386464,
+          48.4388,
+          80.7733
+        ],
+        [
+          1544285347,
+          80.7733,
+          108.558
+        ],
+        [
+          783749663,
+          108.558,
+          162.4946
+        ],
+        [
+          1436386463,
+          162.4946,
+          182.0537
+        ],
+        [
+          1436386457,
+          182.0537,
+          195.4369
+        ],
+        [
+          1544601365,
+          195.4369,
+          224.4376
+        ],
+        [
+          1544601366,
+          224.4376,
+          232.172
+        ],
+        [
+          1203878962,
+          232.172,
+          293.9899
+        ]
+      ]
+    },
+    "north": {
+      "from": 2087493445,
+      "to": 7651136077,
+      "lengthM": 6078.6381,
+      "ranges": [
+        [
+          175818344,
+          0.0,
+          51.8361
+        ],
+        [
+          454880911,
+          51.8361,
+          316.6125
+        ],
+        [
+          1243212526,
+          316.6125,
+          576.608
+        ],
+        [
+          618586784,
+          576.608,
+          606.005
+        ],
+        [
+          618586779,
+          606.005,
+          609.8987
+        ],
+        [
+          618586781,
+          609.8987,
+          1187.7395
+        ],
+        [
+          1203878965,
+          1187.7395,
+          1554.1412
+        ],
+        [
+          1294575367,
+          1554.1412,
+          1561.5386
+        ],
+        [
+          1243212523,
+          1561.5386,
+          2539.2377
+        ],
+        [
+          475246993,
+          2539.2377,
+          3633.7174
+        ],
+        [
+          1078964955,
+          3633.7174,
+          3673.0469
+        ],
+        [
+          1078964953,
+          3673.0469,
+          3681.8577
+        ],
+        [
+          1078964951,
+          3681.8577,
+          3711.8233
+        ],
+        [
+          879182328,
+          3711.8233,
+          3723.3493
+        ],
+        [
+          1078964952,
+          3723.3493,
+          3753.9252
+        ],
+        [
+          469770775,
+          3753.9252,
+          4374.7095
+        ],
+        [
+          1243212517,
+          4374.7095,
+          4538.9601
+        ],
+        [
+          824679356,
+          4538.9601,
+          4898.5427
+        ],
+        [
+          1546574440,
+          4898.5427,
+          5111.3482
+        ],
+        [
+          1017768956,
+          5111.3482,
+          5133.7659
+        ],
+        [
+          1017768954,
+          5133.7659,
+          6018.2632
+        ],
+        [
+          783749671,
+          6018.2632,
+          6036.6174
+        ],
+        [
+          783749658,
+          6036.6174,
+          6078.6381
+        ]
+      ]
+    }
+  },
+  "turnRestrictions": [
+    {
+      "id": 13628772,
+      "members": [
+        [
+          "from",
+          "w",
+          409209237
+        ],
+        [
+          "via",
+          "n",
+          3854683544
+        ],
+        [
+          "to",
+          "w",
+          1017768956
+        ]
+      ],
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "id": 13863873,
+      "members": [
+        [
+          "from",
+          "w",
+          1017768956
+        ],
+        [
+          "via",
+          "w",
+          916707032
+        ],
+        [
+          "to",
+          "w",
+          916707031
+        ]
+      ],
+      "tags": {
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "id": 14357643,
+      "members": [
+        [
+          "from",
+          "w",
+          1078964955
+        ],
+        [
+          "via",
+          "w",
+          1078964953
+        ],
+        [
+          "to",
+          "w",
+          424472850
+        ]
+      ],
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "id": 14357644,
+      "members": [
+        [
+          "from",
+          "w",
+          1078964953
+        ],
+        [
+          "via",
+          "n",
+          9891054209
+        ],
+        [
+          "to",
+          "w",
+          424472850
+        ]
+      ],
+      "tags": {
+        "restriction": "no_left_turn",
+        "type": "restriction"
+      }
+    },
+    {
+      "id": 18106017,
+      "members": [
+        [
+          "from",
+          "w",
+          1319222921
+        ],
+        [
+          "via",
+          "w",
+          373034257
+        ],
+        [
+          "to",
+          "w",
+          1306351872
+        ]
+      ],
+      "tags": {
+        "restriction": "no_u_turn",
+        "type": "restriction"
+      }
+    }
+  ],
+  "controls": [
+    {
+      "id": 25940774,
+      "ll": [
+        35.7631832,
+        51.4101718
+      ],
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 25955607,
+      "ll": [
+        35.7678792,
+        51.4197419
+      ],
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 25972153,
+      "ll": [
+        35.7715605,
+        51.4120093
+      ],
+      "tags": {
+        "crossing": "traffic_signals",
+        "highway": "traffic_signals",
+        "traffic_signals:sound": "no",
+        "traffic_signals:vibration": "no"
+      }
+    },
+    {
+      "id": 26150904,
+      "ll": [
+        35.7716261,
+        51.4120239
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 431378596,
+      "ll": [
+        35.7582332,
+        51.4098444
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 1659643591,
+      "ll": [
+        35.7907006,
+        51.4162211
+      ],
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 1659643599,
+      "ll": [
+        35.7907837,
+        51.4158879
+      ],
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 1659643628,
+      "ll": [
+        35.7910736,
+        51.4163066
+      ],
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 1659643636,
+      "ll": [
+        35.7912653,
+        51.4161326
+      ],
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 3890470566,
+      "ll": [
+        35.7906039,
+        51.4162079
+      ],
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 3890470570,
+      "ll": [
+        35.7906751,
+        51.4163671
+      ],
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 3890470587,
+      "ll": [
+        35.791163,
+        51.4163269
+      ],
+      "tags": {
+        "crossing:signals": "yes",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5373004055,
+      "ll": [
+        35.7619058,
+        51.4183725
+      ],
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 5373004058,
+      "ll": [
+        35.7622616,
+        51.418454
+      ],
+      "tags": {
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 10175731337,
+      "ll": [
+        35.8009896,
+        51.4194107
+      ],
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 10175731338,
+      "ll": [
+        35.8010978,
+        51.4193682
+      ],
+      "tags": {
+        "highway": "traffic_signals"
+      }
+    },
+    {
+      "id": 12043940995,
+      "ll": [
+        35.7576115,
+        51.4112231
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12043940999,
+      "ll": [
+        35.7576598,
+        51.4106701
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12043941035,
+      "ll": [
+        35.7576604,
+        51.4118261
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12325387177,
+      "ll": [
+        35.7598286,
+        51.4094981
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12325387181,
+      "ll": [
+        35.7589237,
+        51.4096382
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12325387194,
+      "ll": [
+        35.765842,
+        51.4107496
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12325387199,
+      "ll": [
+        35.7671022,
+        51.4110249
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12325414534,
+      "ll": [
+        35.7799099,
+        51.4138679
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 12325414555,
+      "ll": [
+        35.7677209,
+        51.41116
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13140128117,
+      "ll": [
+        35.7700924,
+        51.4116839
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13140128118,
+      "ll": [
+        35.769498,
+        51.4115521
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13140128120,
+      "ll": [
+        35.7653367,
+        51.4106392
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "highway": "crossing"
+      }
+    },
+    {
+      "id": 13140128122,
+      "ll": [
+        35.7615034,
+        51.4097885
+      ],
+      "tags": {
+        "crossing": "uncontrolled",
+        "crossing:markings": "zebra",
+        "highway": "crossing"
+      }
+    }
+  ],
+  "intersections": [
+    {
+      "node": 25940771,
+      "way": 4296646,
+      "joins": [
+        1203878965
+      ],
+      "xy": [
+        -4199.7067,
+        -1524.5425
+      ],
+      "class": "secondary",
+      "names": [
+        "Vahid Dastgerdi",
+        "شهید وحید دستگردی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25955607,
+      "way": 4296646,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4335.6014,
+        -776.0731
+      ],
+      "class": "secondary",
+      "names": [
+        "Vahid Dastgerdi",
+        "شهید وحید دستگردی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25940796,
+      "way": 4299807,
+      "joins": [
+        1436386464,
+        1544285347
+      ],
+      "xy": [
+        -5451.8759,
+        -1695.2526
+      ],
+      "class": "secondary",
+      "names": [
+        "Vanak Street",
+        "ونک"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 5318588656,
+      "way": 4299862,
+      "joins": [
+        1544285347,
+        783749663
+      ],
+      "xy": [
+        -5476.6165,
+        -1706.9421
+      ],
+      "class": "primary",
+      "names": [
+        "Mollasadra",
+        "ملاصدرا"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2087493444,
+      "way": 4337201,
+      "joins": [
+        1544601366,
+        1203878962
+      ],
+      "xy": [
+        -5510.7842,
+        -1622.6774
+      ],
+      "class": "primary",
+      "names": [
+        "Haghani Expressway",
+        "بزرگراه حقانی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 28479988,
+      "way": 4554193,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3376.1141,
+        -1373.8107
+      ],
+      "class": "residential",
+      "names": [
+        "Sayeh Street",
+        "غلام عباس سلطانی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2166293334,
+      "way": 4554193,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3506.804,
+        -618.6087
+      ],
+      "class": "residential",
+      "names": [
+        "Sayeh Street",
+        "غلام عباس سلطانی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 30771395,
+      "way": 4795996,
+      "joins": [
+        890835928,
+        378353413
+      ],
+      "xy": [
+        -2607.2919,
+        -445.9179
+      ],
+      "class": "secondary_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25972153,
+      "way": 4810464,
+      "joins": [
+        1203878965,
+        1294575367
+      ],
+      "xy": [
+        -3927.0549,
+        -1475.2422
+      ],
+      "class": "secondary",
+      "names": [
+        "Esfandiar",
+        "اسفندیار"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 8148374904,
+      "way": 4810464,
+      "joins": [
+        1319222921,
+        875420302
+      ],
+      "xy": [
+        -4040.3777,
+        -721.2592
+      ],
+      "class": "secondary",
+      "names": [
+        "Esfandiar",
+        "اسفندیار"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927655,
+      "way": 31541932,
+      "joins": [
+        824679358
+      ],
+      "xy": [
+        -1534.4493,
+        -1051.3175
+      ],
+      "class": "tertiary",
+      "names": [
+        "Mahmoodiye",
+        "محمودیه"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 423801421,
+      "way": 31767367,
+      "joins": [
+        469770775
+      ],
+      "xy": [
+        -1569.7331,
+        -1051.2493
+      ],
+      "class": "tertiary",
+      "names": [
+        "Morteza Fayyazi St.",
+        "مرتضی فیاضی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378593,
+      "way": 37093967,
+      "joins": [
+        454880911,
+        1243212526
+      ],
+      "xy": [
+        -5145.0092,
+        -1694.362
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "مصطفی والی نژاد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378588,
+      "way": 37093973,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4541.6916,
+        -1585.7225
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "دکتر ثمره"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378600,
+      "way": 37093973,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4679.2997,
+        -840.3271
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "دکتر ثمره"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378942,
+      "way": 37094010,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2881.3129,
+        -1285.4373
+      ],
+      "class": "residential",
+      "names": [
+        "Taheri Street",
+        "حمید طاهری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378943,
+      "way": 37094013,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3738.4818,
+        -1441.4295
+      ],
+      "class": "residential",
+      "names": [
+        "Atefi Street",
+        "فیض الله عاطفی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378945,
+      "way": 37094013,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3858.9917,
+        -686.2239
+      ],
+      "class": "residential",
+      "names": [
+        "Atefi Street",
+        "فیض الله عاطفی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378591,
+      "way": 57034432,
+      "joins": [
+        1243212526
+      ],
+      "xy": [
+        -4961.8518,
+        -1660.6495
+      ],
+      "class": "residential",
+      "names": [
+        "Daman Afshar Street",
+        "علیرضا دامن افشار"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 856479065,
+      "way": 57388642,
+      "joins": [
+        824679356,
+        1546574440
+      ],
+      "xy": [
+        -657.4628,
+        -803.9254
+      ],
+      "class": "tertiary",
+      "names": [
+        "Pesyan",
+        "پسیان"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 717497064,
+      "way": 57832161,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4965.8569,
+        -893.8909
+      ],
+      "class": "primary_link",
+      "names": [
+        "Mirdamad Street",
+        "میرداماد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378609,
+      "way": 57832168,
+      "joins": [
+        903399198
+      ],
+      "xy": [
+        -5354.0946,
+        -1281.7806
+      ],
+      "class": "residential",
+      "names": [
+        "Sanei Street",
+        "محمد صانعی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 717496993,
+      "way": 57832188,
+      "joins": [
+        875420302,
+        903399198
+      ],
+      "xy": [
+        -5023.186,
+        -904.6131
+      ],
+      "class": "primary_link",
+      "names": [
+        "Mirdamad Street",
+        "میرداماد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25940774,
+      "way": 57832192,
+      "joins": [
+        618586779,
+        618586781
+      ],
+      "xy": [
+        -4856.5262,
+        -1641.5666
+      ],
+      "class": "primary",
+      "names": [
+        "Mirdamad Boulevard",
+        "بلوار میرداماد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378590,
+      "way": 57832193,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4756.0823,
+        -1623.941
+      ],
+      "class": "residential",
+      "names": [
+        "Western Ghobadian Street",
+        "قبادیان غربی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378603,
+      "way": 57832193,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4887.2915,
+        -879.2057
+      ],
+      "class": "residential",
+      "names": [
+        "Western Ghobadian Street",
+        "قبادیان غربی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378589,
+      "way": 57832197,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4662.7836,
+        -1607.3118
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "تابان غربی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378602,
+      "way": 57832197,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4797.8082,
+        -862.476
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "تابان غربی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378611,
+      "way": 58377366,
+      "joins": [
+        330434498
+      ],
+      "xy": [
+        -5470.8609,
+        -1507.1798
+      ],
+      "class": "tertiary",
+      "names": [
+        "North Gandi Street",
+        "گاندی شمالی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 723977567,
+      "way": 58377366,
+      "joins": [
+        330434498
+      ],
+      "xy": [
+        -5467.7484,
+        -1476.1679
+      ],
+      "class": "tertiary",
+      "names": [
+        "North Gandi Street",
+        "گاندی شمالی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 717497031,
+      "way": 58377369,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4978.8273,
+        -896.3158
+      ],
+      "class": "secondary_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378585,
+      "way": 58403782,
+      "joins": [
+        618586781,
+        1203878965
+      ],
+      "xy": [
+        -4287.5134,
+        -1540.961
+      ],
+      "class": "tertiary",
+      "names": [
+        null,
+        "رشید یاسمی شرقی"
+      ],
+      "direction": "yes",
+      "access": "yes",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 819644376,
+      "way": 67917644,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4557.396,
+        -817.5363
+      ],
+      "class": "secondary_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927654,
+      "way": 93213614,
+      "joins": [
+        824679358
+      ],
+      "xy": [
+        -1679.4314,
+        -1076.8275
+      ],
+      "class": "residential",
+      "names": [
+        "Hakami",
+        "حکمی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25942582,
+      "way": 153259306,
+      "joins": [
+        1274838077,
+        57018908
+      ],
+      "xy": [
+        -1826.155,
+        -1012.0003
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643164,
+      "way": 153259341,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3099.5937,
+        -540.4259
+      ],
+      "class": "residential",
+      "names": [
+        "Mehrad Street",
+        "مهراد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643179,
+      "way": 153259341,
+      "joins": [
+        1243212523,
+        475246993
+      ],
+      "xy": [
+        -2957.9364,
+        -1298.7572
+      ],
+      "class": "residential",
+      "names": [
+        "Mehrad Street",
+        "مهراد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642945,
+      "way": 153259355,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3945.9124,
+        -702.9137
+      ],
+      "class": "residential",
+      "names": [
+        "Rahimi",
+        "محمدعلی رحیمی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642972,
+      "way": 153259355,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3830.4273,
+        -1457.9103
+      ],
+      "class": "residential",
+      "names": [
+        "Rahimi",
+        "محمدعلی رحیمی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642805,
+      "way": 153259385,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4245.0305,
+        -759.1464
+      ],
+      "class": "residential",
+      "names": [
+        "Naseri",
+        "سعید ناصری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642869,
+      "way": 153259385,
+      "joins": [
+        1203878965
+      ],
+      "xy": [
+        -4110.6572,
+        -1508.4406
+      ],
+      "class": "residential",
+      "names": [
+        "Naseri",
+        "سعید ناصری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643220,
+      "way": 153259392,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2806.1318,
+        -1271.8285
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "فرامرز پایور"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643495,
+      "way": 153259408,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2065.5141,
+        -1139.199
+      ],
+      "class": "residential",
+      "names": [
+        "Tarkesh Dooz Dead End",
+        "سعید ترکش دوز"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643515,
+      "way": 153259431,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -1980.8017,
+        -1124.6693
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "سید کمال قریشی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643409,
+      "way": 153259434,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2350.3068,
+        -1190.0714
+      ],
+      "class": "residential",
+      "names": [
+        "Mahnaz",
+        "مهناز"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643151,
+      "way": 153259448,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3185.4495,
+        -556.9139
+      ],
+      "class": "residential",
+      "names": [
+        "Kaj Abadi Street",
+        "امین کاج آبادی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643170,
+      "way": 153259448,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3047.7853,
+        -1315.1986
+      ],
+      "class": "residential",
+      "names": [
+        "Kaj Abadi Street",
+        "امین کاج آبادی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642864,
+      "way": 153259453,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4143.0648,
+        -740.0851
+      ],
+      "class": "residential",
+      "names": [
+        "Babak Bahrami",
+        "بابک بهرامی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642908,
+      "way": 153259453,
+      "joins": [
+        1203878965
+      ],
+      "xy": [
+        -4022.5841,
+        -1492.511
+      ],
+      "class": "residential",
+      "names": [
+        "Babak Bahrami",
+        "بابک بهرامی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643382,
+      "way": 153259471,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2448.0226,
+        -1207.0812
+      ],
+      "class": "residential",
+      "names": [
+        "Shadi",
+        "شادی"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643522,
+      "way": 153259480,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -1931.5499,
+        -1115.5233
+      ],
+      "class": "residential",
+      "names": [
+        "Khakzad Street",
+        "خاکزاد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643252,
+      "way": 153259527,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2637.4514,
+        -1240.6039
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "کامکارها"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643432,
+      "way": 153259528,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2250.4274,
+        -1172.691
+      ],
+      "class": "residential",
+      "names": [
+        "Mohri",
+        "ابراهیم مهری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643214,
+      "way": 153259564,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -2840.9274,
+        -490.774
+      ],
+      "class": "residential",
+      "names": [
+        "Goldan Street",
+        "گلدان"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 28865877,
+      "way": 153259570,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3280.5292,
+        -1356.2732
+      ],
+      "class": "residential",
+      "names": [
+        "Hagh Shenas",
+        "حق شناس"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643061,
+      "way": 153259581,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3594.0688,
+        -635.3605
+      ],
+      "class": "residential",
+      "names": [
+        "Ansari",
+        "علی انصاری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2166293335,
+      "way": 153259581,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3462.4123,
+        -1389.593
+      ],
+      "class": "residential",
+      "names": [
+        "Ansari",
+        "علی انصاری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378597,
+      "way": 153259590,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4423.9087,
+        -792.5839
+      ],
+      "class": "residential",
+      "names": [
+        "Banisi",
+        "حسین بنیسی"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643348,
+      "way": 153259592,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2493.8015,
+        -1215.4321
+      ],
+      "class": "residential",
+      "names": [
+        "Shahnavaz",
+        "همایون شهنواز"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25940767,
+      "way": 153259594,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3553.9027,
+        -1408.3422
+      ],
+      "class": "residential",
+      "names": [
+        "Daryabandari",
+        "نجف دریابندری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642987,
+      "way": 153259600,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3769.1197,
+        -668.9736
+      ],
+      "class": "residential",
+      "names": [
+        "Seyyed Reza Saidi",
+        "سید رضا سعیدی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643031,
+      "way": 153259600,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3647.2574,
+        -1425.0758
+      ],
+      "class": "residential",
+      "names": [
+        "Seyyed Reza Saidi",
+        "سید رضا سعیدی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378586,
+      "way": 153259609,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4382.7319,
+        -1557.3992
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "علی یزدان پناه"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378598,
+      "way": 153259609,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4516.4767,
+        -809.8823
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "علی یزدان پناه"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643567,
+      "way": 153259633,
+      "joins": [
+        884898981,
+        1274838077
+      ],
+      "xy": [
+        -1815.3663,
+        -1045.4205
+      ],
+      "class": "service",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643190,
+      "way": 153259648,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -2902.9394,
+        -502.6757
+      ],
+      "class": "residential",
+      "names": [
+        "Ravanpoor Street",
+        "محمد روانپور"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643236,
+      "way": 153259648,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2735.3333,
+        -1258.5912
+      ],
+      "class": "residential",
+      "names": [
+        "Ravanpoor Street",
+        "محمد روانپور"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643462,
+      "way": 153259682,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2142.5594,
+        -1153.3662
+      ],
+      "class": "service",
+      "names": [
+        null,
+        "خیابان هتل استقلال"
+      ],
+      "direction": null,
+      "access": "destination",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4080000892,
+      "way": 175818339,
+      "joins": [
+        209018585
+      ],
+      "xy": [
+        -84.9468,
+        -456.7183
+      ],
+      "class": "tertiary",
+      "names": [
+        "Afraz",
+        "افراز"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1863734286,
+      "way": 191576567,
+      "joins": [
+        1243212517,
+        824679356
+      ],
+      "xy": [
+        -991.5583,
+        -936.8877
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "قرنی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2021608696,
+      "way": 191576584,
+      "joins": [
+        824679356
+      ],
+      "xy": [
+        -894.0105,
+        -898.1625
+      ],
+      "class": "residential",
+      "names": [
+        "Nasibi",
+        "نصیبی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2021608616,
+      "way": 191576586,
+      "joins": [
+        469770775
+      ],
+      "xy": [
+        -1454.0648,
+        -1030.1187
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "رزاق زاده"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2021632485,
+      "way": 191579074,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -41.6684,
+        -338.811
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "کاشانچی"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 856479065,
+      "way": 191580719,
+      "joins": [
+        824679356,
+        1546574440
+      ],
+      "xy": [
+        -657.4628,
+        -803.9254
+      ],
+      "class": "residential",
+      "names": [
+        "Ladan",
+        "دبیر سیاقی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2132095013,
+      "way": 203228555,
+      "joins": [
+        1243212526,
+        618586784
+      ],
+      "xy": [
+        -4889.2345,
+        -1647.7583
+      ],
+      "class": "primary_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 26527607,
+      "way": 205425384,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3103.6607,
+        -1325.2882
+      ],
+      "class": "secondary",
+      "names": [
+        "West Nahid Street",
+        "ناهید غربی"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 26527624,
+      "way": 205425384,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3240.9929,
+        -567.5774
+      ],
+      "class": "secondary",
+      "names": [
+        "West Nahid Street",
+        "ناهید غربی"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 12433112620,
+      "way": 206603696,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2905.9998,
+        -1289.6993
+      ],
+      "class": "service",
+      "names": [
+        null,
+        "جام جم"
+      ],
+      "direction": "yes",
+      "access": "private",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2021612659,
+      "way": 318192953,
+      "joins": [
+        469770775,
+        1243212517
+      ],
+      "xy": [
+        -1151.3631,
+        -974.8162
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "بهروز"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3245872159,
+      "way": 318192955,
+      "joins": [
+        469770775
+      ],
+      "xy": [
+        -1446.8085,
+        -1028.789
+      ],
+      "class": "residential",
+      "names": [
+        "Khaleghi",
+        "خالقی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3245880961,
+      "way": 318192956,
+      "joins": [
+        1243212517
+      ],
+      "xy": [
+        -1057.4642,
+        -951.7916
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "مه لقا ملاح"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3246218336,
+      "way": 318226961,
+      "joins": [
+        475246993,
+        1078964955
+      ],
+      "xy": [
+        -1880.6227,
+        -1105.7806
+      ],
+      "class": "residential",
+      "names": [
+        "Farid Dead End",
+        "فرید"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 906751154,
+      "way": 318226968,
+      "joins": [
+        1243212523
+      ],
+      "xy": [
+        -3203.8725,
+        -1343.0969
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "خرم"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 836544794,
+      "way": 318274810,
+      "joins": [
+        454880911
+      ],
+      "xy": [
+        -5214.2433,
+        -1702.5325
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "نگار"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3246719191,
+      "way": 318274814,
+      "joins": [
+        454880911
+      ],
+      "xy": [
+        -5344.6844,
+        -1686.9209
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "صیرفی"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927656,
+      "way": 332528598,
+      "joins": [
+        824679358
+      ],
+      "xy": [
+        -1441.6597,
+        -1032.8563
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "سالار"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25940796,
+      "way": 335882987,
+      "joins": [
+        1436386464,
+        1544285347
+      ],
+      "xy": [
+        -5451.8759,
+        -1695.2526
+      ],
+      "class": "busway",
+      "names": [
+        "BRT 7",
+        "مسیر تندرو میدان راه‌آهن - میدان تجریش"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 8148374904,
+      "way": 373034257,
+      "joins": [
+        1319222921,
+        875420302
+      ],
+      "xy": [
+        -4040.3777,
+        -721.2592
+      ],
+      "class": "secondary",
+      "names": [
+        "Arash Boulevard",
+        "بلوار آرش غربی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3783496661,
+      "way": 374967021,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3686.4817,
+        -653.1076
+      ],
+      "class": "residential",
+      "names": [
+        "Nelson Mandela Boulevard",
+        "بلوار نلسون ماندلا"
+      ],
+      "direction": "no",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3801834672,
+      "way": 376796360,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -2943.0381,
+        -510.3721
+      ],
+      "class": "secondary_link",
+      "names": [
+        "Golgasht Street",
+        null
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378944,
+      "way": 378944992,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3411.8723,
+        -600.3829
+      ],
+      "class": "residential",
+      "names": [
+        "Maryam Street",
+        "مریم"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3876061382,
+      "way": 384306196,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -127.8174,
+        -503.2955
+      ],
+      "class": "service",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3876061387,
+      "way": 384306196,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -101.978,
+        -465.143
+      ],
+      "class": "service",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643547,
+      "way": 385708834,
+      "joins": [
+        1078964955,
+        1078964953
+      ],
+      "xy": [
+        -1841.8891,
+        -1098.9866
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643567,
+      "way": 385708834,
+      "joins": [
+        884898981,
+        1274838077
+      ],
+      "xy": [
+        -1815.3663,
+        -1045.4205
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 12196686368,
+      "way": 404673945,
+      "joins": [
+        454880911
+      ],
+      "xy": [
+        -5280.6946,
+        -1699.2082
+      ],
+      "class": "residential",
+      "names": [
+        "Sharifi",
+        "برادران شریفی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2021648444,
+      "way": 405336347,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -229.5017,
+        -604.5509
+      ],
+      "class": "residential",
+      "names": [
+        "Kiarostami Street",
+        "عباس کیارستمی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2021648447,
+      "way": 405848990,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -94.2672,
+        -453.3023
+      ],
+      "class": "residential",
+      "names": [
+        "Qalamestan",
+        "قلمستان"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3854683544,
+      "way": 409209237,
+      "joins": [
+        1546574440,
+        1017768956
+      ],
+      "xy": [
+        -460.3132,
+        -723.815
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "عارف نسب"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 8226607150,
+      "way": 409209237,
+      "joins": [
+        916707031,
+        1017768955
+      ],
+      "xy": [
+        -451.5028,
+        -730.5753
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "عارف نسب"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643458,
+      "way": 418900159,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2156.2843,
+        -1155.7095
+      ],
+      "class": "residential",
+      "names": [
+        "Ofogh Street",
+        "فرهاد فخرالدینی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 9891054209,
+      "way": 424472850,
+      "joins": [
+        1078964953,
+        1078964951
+      ],
+      "xy": [
+        -1833.1793,
+        -1097.6566
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "نوری"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4338087283,
+      "way": 435914900,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2322.5687,
+        -1185.484
+      ],
+      "class": "service",
+      "names": [
+        null,
+        null
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643295,
+      "way": 441795446,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2562.1259,
+        -1227.6106
+      ],
+      "class": "residential",
+      "names": [
+        "Khorsand",
+        "خرسند"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643599,
+      "way": 462903593,
+      "joins": [
+        153259307,
+        1078964956
+      ],
+      "xy": [
+        -1794.1975,
+        -1124.2569
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        "کنارگذر شهید چمران"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643636,
+      "way": 462903595,
+      "joins": [
+        4295360,
+        153259307
+      ],
+      "xy": [
+        -1740.7643,
+        -1102.1291
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2087493439,
+      "way": 465116700,
+      "joins": [
+        783749663,
+        1436386463
+      ],
+      "xy": [
+        -5522.7445,
+        -1685.1279
+      ],
+      "class": "busway",
+      "names": [
+        "BRT 7",
+        "تندرو میدان راه‌آهن - میدان تجریش"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 717496870,
+      "way": 469065941,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4823.3185,
+        -1635.9265
+      ],
+      "class": "primary_link",
+      "names": [
+        "Mirdamad Boulevard",
+        "بلوار میرداماد"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 11499499543,
+      "way": 472309167,
+      "joins": [
+        1237992210,
+        330434498
+      ],
+      "xy": [
+        -5449.3571,
+        -1302.9931
+      ],
+      "class": "primary",
+      "names": [
+        "Haghani Expressway",
+        "بزرگراه حقانی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4692173132,
+      "way": 475478443,
+      "joins": [
+        1243212526
+      ],
+      "xy": [
+        -5077.5067,
+        -1682.4388
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "بیمارستان"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378592,
+      "way": 475478445,
+      "joins": [
+        1243212526
+      ],
+      "xy": [
+        -5018.714,
+        -1671.6569
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "عقیل خلیل زاده"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4710065301,
+      "way": 477701024,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4485.0399,
+        -1575.6296
+      ],
+      "class": "tertiary",
+      "names": [
+        null,
+        "هرمز ستاری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378599,
+      "way": 477701025,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4606.9697,
+        -826.8009
+      ],
+      "class": "tertiary",
+      "names": [
+        "Sattari Boulevard",
+        "بلوار هرمز ستاری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4710162862,
+      "way": 477711633,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2707.5953,
+        -1253.5062
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "مرتضی حنانه"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4811606644,
+      "way": 488874730,
+      "joins": [
+        469770775
+      ],
+      "xy": [
+        -1504.1489,
+        -1039.2638
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "سعید"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4811625882,
+      "way": 488877206,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -15.9877,
+        -131.0735
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "بهمن"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4811625892,
+      "way": 488877211,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -19.946,
+        -258.1613
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "سرشار"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4220239417,
+      "way": 488892758,
+      "joins": [
+        209018585
+      ],
+      "xy": [
+        -106.8919,
+        -491.6077
+      ],
+      "class": "tertiary",
+      "names": [
+        "Yekta",
+        "یکتا"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4811756029,
+      "way": 488892767,
+      "joins": [
+        209018585
+      ],
+      "xy": [
+        -2.6942,
+        -187.1469
+      ],
+      "class": "residential",
+      "names": [
+        "Saedi",
+        "سعدی"
+      ],
+      "direction": "no",
+      "access": "no",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4812007187,
+      "way": 488918245,
+      "joins": [
+        209018585
+      ],
+      "xy": [
+        -217.8955,
+        -608.3101
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "حریر"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4812007328,
+      "way": 488918265,
+      "joins": [
+        824679358
+      ],
+      "xy": [
+        -1610.6628,
+        -1065.3203
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "توتیا"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 14068724594,
+      "way": 507108271,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4621.2049,
+        -829.479
+      ],
+      "class": "tertiary",
+      "names": [
+        "Sattari Boulevard",
+        "بلوار هرمز ستاری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643130,
+      "way": 509885586,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3324.4299,
+        -583.5956
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "نیلوفر"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927670,
+      "way": 618586780,
+      "joins": [
+        618586784,
+        618586779
+      ],
+      "xy": [
+        -4860.3318,
+        -1642.3902
+      ],
+      "class": "service",
+      "names": [
+        null,
+        "پمپ بنزین"
+      ],
+      "direction": "yes",
+      "access": "destination",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25940774,
+      "way": 618586782,
+      "joins": [
+        618586779,
+        618586781
+      ],
+      "xy": [
+        -4856.5262,
+        -1641.5666
+      ],
+      "class": "residential",
+      "names": [
+        "Akbar Najafi Street",
+        "اکبر نجفی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 6153430944,
+      "way": 656955546,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4467.5762,
+        -1572.5157
+      ],
+      "class": "tertiary",
+      "names": [
+        "Sattari Boulevard",
+        "بلوار هرمز ستاری"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643599,
+      "way": 684653706,
+      "joins": [
+        153259307,
+        1078964956
+      ],
+      "xy": [
+        -1794.1975,
+        -1124.2569
+      ],
+      "class": "busway",
+      "names": [
+        "BRT 7",
+        "مسیر تندرو میدان راه‌آهن - میدان تجریش"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": "yes",
+      "turn:lanes": null
+    },
+    {
+      "node": 6482535132,
+      "way": 690911337,
+      "joins": [
+        57018908
+      ],
+      "xy": [
+        -1845.8436,
+        -965.9338
+      ],
+      "class": "service",
+      "names": [
+        "Lotfi",
+        "لطفی"
+      ],
+      "direction": "yes",
+      "access": "private",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 12433112617,
+      "way": 748914370,
+      "joins": [
+        475246993
+      ],
+      "xy": [
+        -2911.4919,
+        -1290.5862
+      ],
+      "class": "service",
+      "names": [
+        null,
+        "جام جم"
+      ],
+      "direction": "yes",
+      "access": "private",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 26817301,
+      "way": 783749661,
+      "joins": [
+        1172084494
+      ],
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "class": "primary",
+      "names": [
+        "Tajrish Square",
+        "میدان تجریش"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643591,
+      "way": 783749662,
+      "joins": [
+        1078964956,
+        884898981,
+        1078964951,
+        879182328
+      ],
+      "xy": [
+        -1803.4216,
+        -1094.1363
+      ],
+      "class": "busway",
+      "names": [
+        "BRT 7",
+        "مسیر تندرو میدان راه‌آهن - میدان تجریش"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": "no",
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643628,
+      "way": 783765878,
+      "joins": [
+        1078964952,
+        469770775
+      ],
+      "xy": [
+        -1762.0363,
+        -1086.4019
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        "کنارگذر شهید مدرس"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25942580,
+      "way": 784380057,
+      "joins": [
+        469770775
+      ],
+      "xy": [
+        -1710.2991,
+        -1076.9216
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2087493447,
+      "way": 785420726,
+      "joins": [
+        1436386457,
+        1544601365
+      ],
+      "xy": [
+        -5529.2191,
+        -1653.4483
+      ],
+      "class": "busway",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2087493450,
+      "way": 785420727,
+      "joins": [
+        1436386456,
+        1436386464
+      ],
+      "xy": [
+        -5436.7581,
+        -1667.3857
+      ],
+      "class": "busway",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927685,
+      "way": 824679357,
+      "joins": [
+        1017768955,
+        824679358
+      ],
+      "xy": [
+        -986.7089,
+        -943.6486
+      ],
+      "class": "residential",
+      "names": [
+        "Mirsharifi",
+        "میرشریفی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 7725951515,
+      "way": 827553691,
+      "joins": [
+        209018585
+      ],
+      "xy": [
+        -320.7912,
+        -668.433
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "دوم"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643628,
+      "way": 879182329,
+      "joins": [
+        1078964952,
+        469770775
+      ],
+      "xy": [
+        -1762.0363,
+        -1086.4019
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        "کنارگذر شهید چمران"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643631,
+      "way": 879182329,
+      "joins": [
+        153259307
+      ],
+      "xy": [
+        -1754.9645,
+        -1117.9329
+      ],
+      "class": "trunk_link",
+      "names": [
+        null,
+        "کنارگذر شهید چمران"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25942330,
+      "way": 884898984,
+      "joins": [
+        57018908,
+        58532887
+      ],
+      "xy": [
+        -1913.3728,
+        -837.877
+      ],
+      "class": "trunk",
+      "names": [
+        "Shahid Modarres Expressway",
+        "بزرگراه آیت الله مدرس"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 11499499539,
+      "way": 885616927,
+      "joins": [
+        903399198,
+        1237992210
+      ],
+      "xy": [
+        -5425.1065,
+        -1274.9899
+      ],
+      "class": "secondary",
+      "names": [
+        "Nelson Mandela Boulevard",
+        "بلوار نلسون ماندلا"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927691,
+      "way": 914683064,
+      "joins": [
+        209018585
+      ],
+      "xy": [
+        -32.126,
+        -345.3453
+      ],
+      "class": "residential",
+      "names": [
+        "Salmak",
+        "سلمک"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927670,
+      "way": 915408219,
+      "joins": [
+        618586784,
+        618586779
+      ],
+      "xy": [
+        -4860.3318,
+        -1642.3902
+      ],
+      "class": "service",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": "destination",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 27184621,
+      "way": 916707032,
+      "joins": [
+        1017768956,
+        1017768954
+      ],
+      "xy": [
+        -439.5985,
+        -715.2446
+      ],
+      "class": "secondary",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927696,
+      "way": 916707032,
+      "joins": [
+        209018585,
+        916707031
+      ],
+      "xy": [
+        -434.2388,
+        -722.8548
+      ],
+      "class": "secondary",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 4690164884,
+      "way": 929877756,
+      "joins": [
+        1017768955
+      ],
+      "xy": [
+        -776.4904,
+        -859.9514
+      ],
+      "class": "living_street",
+      "names": [
+        null,
+        "ولی پورگودرزی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 6853472423,
+      "way": 952573213,
+      "joins": [
+        378353413,
+        1319222921
+      ],
+      "xy": [
+        -4006.8589,
+        -714.6194
+      ],
+      "class": "secondary",
+      "names": [
+        "Esfandiar",
+        "اسفندیار"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3854683544,
+      "way": 1017768957,
+      "joins": [
+        1546574440,
+        1017768956
+      ],
+      "xy": [
+        -460.3132,
+        -723.815
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        "عارف نسب"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 5498848525,
+      "way": 1037489658,
+      "joins": [
+        783749671,
+        783749658
+      ],
+      "xy": [
+        -23.2895,
+        -7.9356
+      ],
+      "class": "tertiary",
+      "names": [
+        "Amir Ebrahim Darbandi St.",
+        "امیر ابراهیم دربندی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 7085615430,
+      "way": 1193924176,
+      "joins": [
+        1017768954
+      ],
+      "xy": [
+        -13.9119,
+        -182.9263
+      ],
+      "class": "residential",
+      "names": [
+        null,
+        null
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 11094562263,
+      "way": 1195399290,
+      "joins": [
+        618586781
+      ],
+      "xy": [
+        -4355.8151,
+        -1552.6019
+      ],
+      "class": "service",
+      "names": [
+        null,
+        null
+      ],
+      "direction": null,
+      "access": "destination",
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 28479980,
+      "way": 1236782601,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -2641.8207,
+        -452.5467
+      ],
+      "class": "residential",
+      "names": [
+        "Shahnavaz",
+        "همایون شهنواز"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659643244,
+      "way": 1236782604,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -2662.8687,
+        -456.5891
+      ],
+      "class": "residential",
+      "names": [
+        "Shahnavaz",
+        "همایون شهنواز"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378607,
+      "way": 1237989175,
+      "joins": [
+        903399198
+      ],
+      "xy": [
+        -5243.2869,
+        -1264.048
+      ],
+      "class": "residential",
+      "names": [
+        "Sharifi",
+        "برادران شریفی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 1659642477,
+      "way": 1237989177,
+      "joins": [
+        903399198
+      ],
+      "xy": [
+        -5085.4521,
+        -920.1019
+      ],
+      "class": "residential",
+      "names": [
+        "Daman Afshar Street",
+        "علیرضا دامن افشار"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25940794,
+      "way": 1237989846,
+      "joins": [
+        1544601365,
+        1544601366
+      ],
+      "xy": [
+        -5516.5972,
+        -1627.7793
+      ],
+      "class": "primary",
+      "names": [
+        "Valiasr Street",
+        "ولی عصر"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 11554282791,
+      "way": 1243220228,
+      "joins": [
+        1243212526
+      ],
+      "xy": [
+        -5083.4981,
+        -1683.498
+      ],
+      "class": "tertiary",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 2087493439,
+      "way": 1262247708,
+      "joins": [
+        783749663,
+        1436386463
+      ],
+      "xy": [
+        -5522.7445,
+        -1685.1279
+      ],
+      "class": "tertiary",
+      "names": [
+        "East Brezil Street",
+        "برزیل شرقی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 431378585,
+      "way": 1360877083,
+      "joins": [
+        618586781,
+        1203878965
+      ],
+      "xy": [
+        -4287.5134,
+        -1540.961
+      ],
+      "class": "service",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 7651136077,
+      "way": 1436386465,
+      "joins": [
+        783749658
+      ],
+      "xy": [
+        -22.3464,
+        34.0744
+      ],
+      "class": "primary",
+      "names": [
+        "Tajrish Square",
+        "میدان تجریش"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 26817301,
+      "way": 1436386466,
+      "joins": [
+        1172084494
+      ],
+      "xy": [
+        0.0,
+        0.0
+      ],
+      "class": "primary",
+      "names": [
+        "Tajrish Square",
+        "میدان تجریش"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 7651136077,
+      "way": 1436386466,
+      "joins": [
+        783749658
+      ],
+      "xy": [
+        -22.3464,
+        34.0744
+      ],
+      "class": "primary",
+      "names": [
+        "Tajrish Square",
+        "میدان تجریش"
+      ],
+      "direction": null,
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 13289335227,
+      "way": 1448445303,
+      "joins": [
+        875420302
+      ],
+      "xy": [
+        -4996.8127,
+        -899.6818
+      ],
+      "class": "secondary_link",
+      "names": [
+        null,
+        null
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 3429927696,
+      "way": 1546396425,
+      "joins": [
+        209018585,
+        916707031
+      ],
+      "xy": [
+        -434.2388,
+        -722.8548
+      ],
+      "class": "secondary",
+      "names": [
+        "Fallahi",
+        "ولی‌ الله فلاحی"
+      ],
+      "direction": "no",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 6150856948,
+      "way": 1546574441,
+      "joins": [
+        1017768954,
+        783749671
+      ],
+      "xy": [
+        -21.9137,
+        -26.2382
+      ],
+      "class": "tertiary",
+      "names": [
+        "Amir Ebrahim Darbandi St.",
+        "امیر ابراهیم دربندی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 26150904,
+      "way": 1547321247,
+      "joins": [
+        1294575367,
+        1243212523
+      ],
+      "xy": [
+        -3919.7765,
+        -1473.9208
+      ],
+      "class": "trunk",
+      "names": [
+        "Hashemi Rafsanjani Expressway",
+        "بزرگراه آیت الله هاشمی رفسنجانی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 25972153,
+      "way": 1547321251,
+      "joins": [
+        1203878965,
+        1294575367
+      ],
+      "xy": [
+        -3927.0549,
+        -1475.2422
+      ],
+      "class": "trunk",
+      "names": [
+        "Hashemi Rafsanjani Expressway",
+        "بزرگراه آیت الله هاشمی رفسنجانی"
+      ],
+      "direction": "yes",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    },
+    {
+      "node": 717497027,
+      "way": 1583161838,
+      "joins": [
+        378353413
+      ],
+      "xy": [
+        -3014.5477,
+        -524.101
+      ],
+      "class": "residential",
+      "names": [
+        "Taheri Street",
+        "حمید طاهری"
+      ],
+      "direction": "no",
+      "access": null,
+      "motor_vehicle": null,
+      "turn:lanes": null
+    }
+  ],
+  "gradeSeparation": [
+    {
+      "way": 57832176,
+      "key": "east",
+      "edgeStationM": 3508.311,
+      "atXY": [
+        -4982.1947,
+        -896.9464
+      ],
+      "kind": "bridge",
+      "layer": 1,
+      "name": "Mirdamad Boulevard",
+      "surfaceZ": -188.2563,
+      "designOffsetM": 7.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 57832187,
+      "key": "east",
+      "edgeStationM": 3500.019,
+      "atXY": [
+        -4974.0441,
+        -895.4225
+      ],
+      "kind": "bridge",
+      "layer": 1,
+      "name": "Mirdamad Boulevard",
+      "surfaceZ": -187.991,
+      "designOffsetM": 7.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 58765442,
+      "key": "east",
+      "edgeStationM": 3682.717,
+      "atXY": [
+        -5143.1084,
+        -954.4723
+      ],
+      "kind": "footbridge",
+      "layer": 1,
+      "name": null,
+      "surfaceZ": -191.7756,
+      "designOffsetM": 6.1,
+      "crossingPortal": false
+    },
+    {
+      "way": 153259299,
+      "key": "down",
+      "edgeStationM": 808.067,
+      "atXY": [
+        -1779.0813,
+        -1124.8659
+      ],
+      "kind": "bridge",
+      "layer": 1,
+      "name": "Parkway Bridge",
+      "surfaceZ": -37.8431,
+      "designOffsetM": 7.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 153259299,
+      "key": "up",
+      "edgeStationM": 3.507,
+      "atXY": [
+        -1787.2123,
+        -1091.1069
+      ],
+      "kind": "bridge",
+      "layer": 1,
+      "name": "Parkway Bridge",
+      "surfaceZ": -39.0278,
+      "designOffsetM": 7.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 153259442,
+      "key": "east",
+      "edgeStationM": 986.952,
+      "atXY": [
+        -2513.8606,
+        -480.6183
+      ],
+      "kind": "footbridge",
+      "layer": 1,
+      "name": null,
+      "surfaceZ": -60.2981,
+      "designOffsetM": 6.1,
+      "crossingPortal": false
+    },
+    {
+      "way": 206516059,
+      "key": "east",
+      "edgeStationM": 1598.957,
+      "atXY": [
+        -3106.1882,
+        -541.6924
+      ],
+      "kind": "tunnel",
+      "layer": -2,
+      "name": "Niayesh Tunnel",
+      "surfaceZ": -85.3617,
+      "designOffsetM": -8.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 206516059,
+      "key": "north",
+      "edgeStationM": 2534.011,
+      "atXY": [
+        -2962.9034,
+        -1299.7461
+      ],
+      "kind": "tunnel",
+      "layer": -2,
+      "name": "Niayesh Tunnel",
+      "surfaceZ": -92.365,
+      "designOffsetM": -8.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 206517478,
+      "key": "east",
+      "edgeStationM": 1733.791,
+      "atXY": [
+        -3238.6033,
+        -567.1186
+      ],
+      "kind": "tunnel",
+      "layer": -1,
+      "name": "Niayesh Tunnel",
+      "surfaceZ": -93.845,
+      "designOffsetM": -8.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 206517478,
+      "key": "north",
+      "edgeStationM": 2400.031,
+      "atXY": [
+        -3094.7261,
+        -1323.6731
+      ],
+      "kind": "tunnel",
+      "layer": -1,
+      "name": "Niayesh Tunnel",
+      "surfaceZ": -98.1777,
+      "designOffsetM": -8.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 379524709,
+      "key": "north",
+      "edgeStationM": 949.304,
+      "atXY": [
+        -4522.1877,
+        -1582.2501
+      ],
+      "kind": "footbridge",
+      "layer": 1,
+      "name": null,
+      "surfaceZ": -152.296,
+      "designOffsetM": 6.1,
+      "crossingPortal": false
+    },
+    {
+      "way": 640925523,
+      "key": "east",
+      "edgeStationM": 2543.066,
+      "atXY": [
+        -4033.3354,
+        -719.8521
+      ],
+      "kind": "tunnel",
+      "layer": -1,
+      "name": "Arash Tunnel",
+      "surfaceZ": -150.5968,
+      "designOffsetM": -8.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 640925523,
+      "key": "north",
+      "edgeStationM": 1558.12,
+      "atXY": [
+        -3922.9857,
+        -1474.5067
+      ],
+      "kind": "tunnel",
+      "layer": -1,
+      "name": "Arash Tunnel",
+      "surfaceZ": -127.1052,
+      "designOffsetM": -8.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 816546285,
+      "key": "down",
+      "edgeStationM": 795.253,
+      "atXY": [
+        -1766.6,
+        -1122.1608
+      ],
+      "kind": "bridge",
+      "layer": 1,
+      "name": "Parkway Bridge",
+      "surfaceZ": -37.328,
+      "designOffsetM": 7.2,
+      "crossingPortal": false
+    },
+    {
+      "way": 816546285,
+      "key": "up",
+      "edgeStationM": 15.86,
+      "atXY": [
+        -1775.069,
+        -1088.8364
+      ],
+      "kind": "bridge",
+      "layer": 1,
+      "name": "Parkway Bridge",
+      "surfaceZ": -38.523,
+      "designOffsetM": 7.2,
+      "crossingPortal": false
+    }
+  ],
+  "busStops": [
+    {
+      "node": 3819132886,
+      "names": [
+        null,
+        "سوپر جردن"
+      ],
+      "atXY": [
+        -3044.3399,
+        -510.1248
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 1532.266,
+      "offsetM": 19.34
+    },
+    {
+      "node": 3819132892,
+      "names": [
+        null,
+        "انتهای آفریقا"
+      ],
+      "atXY": [
+        -2671.5127,
+        -443.9412
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 1153.647,
+      "offsetM": 14.05
+    },
+    {
+      "node": 3823077376,
+      "names": [
+        "Zafar",
+        "ظفر"
+      ],
+      "atXY": [
+        -4467.5927,
+        -780.5156
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 2981.078,
+      "offsetM": 19.89
+    },
+    {
+      "node": 3828324142,
+      "names": [
+        null,
+        "ارمغان"
+      ],
+      "atXY": [
+        -3579.4782,
+        -635.1153
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 2081.372,
+      "offsetM": 2.51
+    },
+    {
+      "node": 3828324145,
+      "names": [
+        "Mirdamad",
+        "میرداماد"
+      ],
+      "atXY": [
+        -4850.2354,
+        -850.3993
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 3370.045,
+      "offsetM": 21.51
+    },
+    {
+      "node": 3831683657,
+      "names": [
+        "Saba Boulevard",
+        "صبا"
+      ],
+      "atXY": [
+        -3958.5514,
+        -686.4939
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 2463.333,
+      "offsetM": 18.51
+    },
+    {
+      "node": 3831683659,
+      "names": [
+        "Armaghan",
+        "ارمغان"
+      ],
+      "atXY": [
+        -3558.9421,
+        -611.6139
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 2056.774,
+      "offsetM": 16.7
+    },
+    {
+      "node": 3831683661,
+      "names": [
+        "Nahid",
+        "ناهید"
+      ],
+      "atXY": [
+        -3267.9446,
+        -555.4905
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 1760.413,
+      "offsetM": 16.95
+    },
+    {
+      "node": 3860986603,
+      "names": [
+        "Daman Afshar",
+        "دامن افشار"
+      ],
+      "atXY": [
+        -5137.7972,
+        -951.398
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 3676.912,
+      "offsetM": 2.21
+    },
+    {
+      "node": 3876061398,
+      "names": [
+        "Homayuni, South To North - BRT 7",
+        "همایونی، جنوب به شمال - سامانه ۷ تندرو"
+      ],
+      "atXY": [
+        -1012.7283,
+        -939.7102
+      ],
+      "kind": "platform",
+      "edge": "up",
+      "atM": 792.896,
+      "offsetM": 0.83
+    },
+    {
+      "node": 3876061399,
+      "names": [
+        "Homayuni",
+        "همایونی"
+      ],
+      "atXY": [
+        -1028.2715,
+        -955.1692
+      ],
+      "kind": "platform",
+      "edge": "down",
+      "atM": 32.95,
+      "offsetM": 0.49
+    },
+    {
+      "node": 3876061400,
+      "names": [
+        "Mahmudiye, North To South - BRT 7",
+        "محمودیه، شمال به جنوب - سامانه ۷ تندرو"
+      ],
+      "atXY": [
+        -1454.3077,
+        -1040.632
+      ],
+      "kind": "platform",
+      "edge": "down",
+      "atM": 467.542,
+      "offsetM": 2.63
+    },
+    {
+      "node": 3876061401,
+      "names": [
+        "Mahmudiye, South To North - BRT 7",
+        "محمودیه، جنوب به شمال - سامانه ۷ تندرو"
+      ],
+      "atXY": [
+        -1358.1691,
+        -1005.5377
+      ],
+      "kind": "platform",
+      "edge": "up",
+      "atM": 441.024,
+      "offsetM": 4.44
+    },
+    {
+      "node": 3876061407,
+      "names": [
+        "Amaniye",
+        "امانیه"
+      ],
+      "atXY": [
+        -2356.6192,
+        -1196.8166
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 3148.988,
+      "offsetM": 5.56
+    },
+    {
+      "node": 3890470254,
+      "names": [
+        "Parkway",
+        "پارک وی"
+      ],
+      "atXY": [
+        -1882.4966,
+        -1115.6347
+      ],
+      "kind": "stop_position",
+      "edge": "north",
+      "atM": 3629.944,
+      "offsetM": 9.28
+    },
+    {
+      "node": 3890470255,
+      "names": [
+        "Parkway",
+        "پارک وی"
+      ],
+      "atXY": [
+        -1869.2384,
+        -1108.2472
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 3644.369,
+      "offsetM": 4.26
+    },
+    {
+      "node": 3903975270,
+      "names": [
+        "Nahid",
+        "ناهید"
+      ],
+      "atXY": [
+        -3301.8061,
+        -584.5435
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 1799.145,
+      "offsetM": 5.2
+    },
+    {
+      "node": 3965553605,
+      "names": [
+        "Zafar",
+        "ظفر"
+      ],
+      "atXY": [
+        -4451.613,
+        -804.8214
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 2969.835,
+      "offsetM": 6.94
+    },
+    {
+      "node": 4069479407,
+      "names": [
+        null,
+        "ونک"
+      ],
+      "atXY": [
+        -5460.683,
+        -1461.2353
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 4395.713,
+      "offsetM": 5.45
+    },
+    {
+      "node": 4333281574,
+      "names": [
+        "Elahiyeh",
+        "الهیه"
+      ],
+      "atXY": [
+        -2500.8964,
+        -459.302
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 988.953,
+      "offsetM": 24.85
+    },
+    {
+      "node": 4576757792,
+      "names": [
+        null,
+        "ایستگاه کلانتری"
+      ],
+      "atXY": [
+        -5209.4763,
+        -1120.0328
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 3859.092,
+      "offsetM": 23.69
+    },
+    {
+      "node": 5819471956,
+      "names": [
+        null,
+        "صبا"
+      ],
+      "atXY": [
+        -3979.6307,
+        -712.6912
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 2488.975,
+      "offsetM": 3.24
+    },
+    {
+      "node": 8228903438,
+      "names": [
+        null,
+        "ایستگاه آفریقا"
+      ],
+      "atXY": [
+        -2518.0593,
+        -494.1103
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 981.891,
+      "offsetM": 13.25
+    },
+    {
+      "node": 11876702486,
+      "names": [
+        "Amaniye",
+        "امانیه"
+      ],
+      "atXY": [
+        -2058.3219,
+        -1156.8358
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 3449.696,
+      "offsetM": 18.58
+    },
+    {
+      "node": 11986026870,
+      "names": [
+        null,
+        "پایانه شهید افشار"
+      ],
+      "atXY": [
+        -1857.0055,
+        -859.6947
+      ],
+      "kind": "platform",
+      "edge": "east",
+      "atM": 232.599,
+      "offsetM": 38.15
+    },
+    {
+      "node": 13204622033,
+      "names": [
+        "Mahmudiye",
+        "محمودیه"
+      ],
+      "atXY": [
+        -1454.9629,
+        -1035.5065
+      ],
+      "kind": "stop_position",
+      "edge": "down",
+      "atM": 467.229,
+      "offsetM": 2.53
+    },
+    {
+      "node": 13204622034,
+      "names": [
+        "Amaniye",
+        "امانیه"
+      ],
+      "atXY": [
+        -2061.1749,
+        -1145.4815
+      ],
+      "kind": "stop_position",
+      "edge": "north",
+      "atM": 3448.843,
+      "offsetM": 6.9
+    },
+    {
+      "node": 14017483784,
+      "names": [
+        "North Vanak Square",
+        "میدان ونک شمالی"
+      ],
+      "atXY": [
+        -5367.6408,
+        -1687.0791
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 92.578,
+      "offsetM": 4.98
+    },
+    {
+      "node": 14017483785,
+      "names": [
+        "North Vanak Square",
+        "میدان ونک شمالی"
+      ],
+      "atXY": [
+        -5307.5221,
+        -1705.9599
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 155.071,
+      "offsetM": 11.69
+    },
+    {
+      "node": 14017483787,
+      "names": [
+        "Khabarnegaran",
+        "خبرنگاران"
+      ],
+      "atXY": [
+        -2634.8642,
+        -1254.4543
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 2864.914,
+      "offsetM": 14.05
+    },
+    {
+      "node": 14017483788,
+      "names": [
+        "Khabarnegaran",
+        "خبرنگاران"
+      ],
+      "atXY": [
+        -2742.5333,
+        -1265.8613
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 2756.865,
+      "offsetM": 5.82
+    },
+    {
+      "node": 14017483789,
+      "names": [
+        "Mellat Park",
+        "پارک ملت"
+      ],
+      "atXY": [
+        -3394.5534,
+        -1382.9005
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 2094.385,
+      "offsetM": 5.45
+    },
+    {
+      "node": 14017483790,
+      "names": [
+        "Mellat Park",
+        "پارک ملت"
+      ],
+      "atXY": [
+        -3202.9606,
+        -1356.5959
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 2287.749,
+      "offsetM": 13.47
+    },
+    {
+      "node": 14017483791,
+      "names": [
+        "Niayesh",
+        "نیایش"
+      ],
+      "atXY": [
+        -3863.8443,
+        -1473.36
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 1616.536,
+      "offsetM": 9.31
+    },
+    {
+      "node": 14017483792,
+      "names": [
+        "Niayesh",
+        "نیایش"
+      ],
+      "atXY": [
+        -3983.2398,
+        -1490.8406
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 1495.921,
+      "offsetM": 5.36
+    },
+    {
+      "node": 14017483793,
+      "names": [
+        "Zafar",
+        "ظفر"
+      ],
+      "atXY": [
+        -4234.1663,
+        -1541.431
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 1239.935,
+      "offsetM": 10.27
+    },
+    {
+      "node": 14017483794,
+      "names": [
+        "Zafar",
+        "ظفر"
+      ],
+      "atXY": [
+        -4390.2201,
+        -1563.9204
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 1082.441,
+      "offsetM": 5.11
+    },
+    {
+      "node": 14017483795,
+      "names": [
+        "Mirdamad",
+        "میرداماد"
+      ],
+      "atXY": [
+        -4809.9136,
+        -1644.913
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 655.054,
+      "offsetM": 11.2
+    },
+    {
+      "node": 14017483796,
+      "names": [
+        "Mirdamad",
+        "میرداماد"
+      ],
+      "atXY": [
+        -4890.11,
+        -1653.2296
+      ],
+      "kind": "platform",
+      "edge": "north",
+      "atM": 574.62,
+      "offsetM": 5.25
+    },
+    {
+      "node": 14049446160,
+      "names": [
+        null,
+        "ونک"
+      ],
+      "atXY": [
+        -5503.3427,
+        -1602.7976
+      ],
+      "kind": "platform",
+      "edge": "orbit",
+      "atM": 229.668,
+      "offsetM": 14.43
+    }
+  ],
+  "assumptions": [
+    "Lane counts, widths, speed limits and permitted turn details may be missing.",
+    "Null means no usable source tag. Route choices and modelled widths are design decisions.",
+    "Bridge heights and tunnel offsets are illustrative. The level of the source way is retained.",
+    "A mapped street intersection does not introduce a playable side road.",
+    "BRT stops mark observations, not a verified current timetable."
+  ]
+}

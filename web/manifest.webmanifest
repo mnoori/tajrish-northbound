@@ -1,0 +1,25 @@
+{
+  "name": "Tajrish · Northbound",
+  "short_name": "Tajrish",
+  "description": "A driving mystery in Tehran 1405",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0b2023",
+  "background_color": "#0b2023",
+  "icons": [
+    {
+      "src": "atlas/icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "atlas/icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

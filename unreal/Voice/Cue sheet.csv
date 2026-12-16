@@ -1,0 +1,212 @@
+﻿File,شخصیت,Speaker,Role,متن فارسی,English subtitle or guide,Guide seconds
+hello.wav,لاله,LALEH,L,ببخشین، اون تاکسی زرده رو می‌بینین؟,Excuse me. See that yellow taxi?,2.277
+brother.wav,لاله,LALEH,L,داداشم هشت دقیقه پیش سوارش شد.,My brother got in eight minutes ago.,1.957
+follow.wav,لاله,LALEH,L,می‌شه برین دنبالش؟ کرایه‌ش با من.,Can you follow it? I’ll pay.,2.173
+wait.wav,راننده,YOU,P,همین‌جا منتظرم باشین.,Wait here for me.,1.477
+radio.wav,لاله,LALEH,L,اسمم لاله‌ست. اینم شماره‌م. گمم نکنین‌ها!,I’m Laleh. Here’s my number. Don’t lose me too!,3.473
+ticket.wav,تاکسی‌متر,METER,T,پایان سفر. مسافر، رهام.,"Trip complete. Passenger, Roham.",1.847
+future.wav,راننده,YOU,P,هشت و بیست و پنج؟ هنوز که هشت و هفده‌ست!,Eight twenty-five? It’s only eight seventeen!,2.75
+meter.wav,راننده,YOU,P,من که مسافر ندارم!,But I don’t have a passenger!,1.217
+sun.wav,لاله,LALEH,L,وای، تو هم دوتا خورشید می‌بینی؟,Whoa! Can you see two suns too?,2.363
+incoming.wav,روز,ROOZ,D,برای شما یک پیام دارم. از طرف خودتون.,One message for you. From yourself.,2.807
+mirror.wav,صدای ضبط‌شده,RECORDING,X,این دفعه تاکسی رو دنبال نکن. تو آینه نگاه کن.,"This time, don’t follow the taxi. Look in the mirror.",2.807
+hi.wav,رهام,ROHAM,R,سلام! می‌شه به لاله بگی من خوبم؟,Hi! Could you tell Laleh I’m fine?,2.443
+what.wav,راننده,YOU,P,تو از کجا پیدات شد؟,Where did you come from?,1.527
+back.wav,رهام,ROHAM,R,یه لحظه چشمامو بستم، دیدم اینجام!,I closed my eyes for a second and here I was!,2.58
+fake.wav,رهام,ROHAM,R,واسه یه سفر، دو بار ازم پول گرفتن.,They charged me twice for one ride.,2.26
+clone.wav,رهام,ROHAM,R,یه باند، پلاک راننده‌ها رو کپی می‌کنه. مال تو رو هم دیدم.,A crew is copying drivers’ plates. I saw yours too.,3.407
+choice.wav,رهام,ROHAM,R,مدرک جمع کنیم یا بریم دنبال تاکسی؟,Do we get proof here or follow the taxi?,2.617
+pull.wav,رهام,ROHAM,R,جلوی کتاب‌فروشی نگه دار. روز اونجاست.,Pull over by the bookshop. Rooz is there.,2.767
+rooz.wav,روز,ROOZ,D,من روزم، ربات خدمات شهری. عاشق پرنده‌هام.,I’m Rooz. Municipal service bot. Bird enthusiast.,3.797
+birds.wav,روز,ROOZ,D,هر کدوم از اون پرنده‌ها، یه رسید اصلی داره.,Each of those birds carries an original receipt.,2.86
+focus.wav,رهام,ROHAM,R,با دوربین بگیرشون. سه تا رسید کافیه.,Get them on camera. Three receipts should do it.,2.137
+bird1.wav,روز,ROOZ,D,اولی، مال یه معلم.,The first one belongs to a teacher.,1.56
+bird2.wav,روز,ROOZ,D,دومی، مال گلفروش میدون.,"The second is the florist’s, by the square.",1.88
+bird3.wav,روز,ROOZ,D,و آخری، مال خود رهام!,And the last one is Roham’s!,2.2
+ledger.wav,رهام,ROHAM,R,دیدی؟ هر سه نفر دوبار پول دادن.,See? All three paid twice.,2.293
+refund.wav,روز,ROOZ,D,کنار فواره باشم، می‌تونم پول همه رو برگردونم.,I can refund everyone from the fountain.,3.51
+tail.wav,رهام,ROHAM,R,فاصله‌تو حفظ کن. سه تا چراغ جلوتر می‌پیچه.,Keep your distance. It turns after three lights.,3.02
+repeat.wav,رهام,ROHAM,R,گوش کن! این همون آهنگ تاکسی‌متر توئه.,Listen! That’s the tune your meter plays.,2.42
+wrong.wav,رهام,ROHAM,R,فقط نُت آخرش فرق داره.,Only the last note is different.,1.7
+found.wav,رهام,ROHAM,R,نگه دار، رسیدیم. اینجا پلاک‌ها رو کپی می‌کنن.,Stop here. This is where they copy the plates.,3.157
+kiosk.wav,روز,ROOZ,D,سلام، روز هستم. سرپرست این ایستگاه.,"Hello, I’m Rooz. I look after this stop.",2.88
+puzzle.wav,روز,ROOZ,D,چهار تا نت رو به ترتیب بزن تا پرونده باز بشه.,Play the four notes in order to open the file.,3.31
+again.wav,روز,ROOZ,D,بیا یه بار دیگه گوش کنیم.,Let’s hear that again.,1.527
+crack.wav,روز,ROOZ,D,پیداش کردم! هزار و دویست پلاک تکراری.,Found it! Twelve hundred duplicate plates.,3.02
+halt.wav,رهام,ROHAM,R,بریم میدون، از اونجا می‌شه جلوشونو گرفت.,From the square we can stop the fake rides.,2.317
+call.wav,لاله,LALEH,L,رهام؟ صدات میاد. خودتی؟,Roham? I can hear you. Is that you?,2.5
+melon.wav,رهام,ROHAM,R,نه، آب‌طالبی با بستنی. تو چی می‌خوری؟,"No, it’s a cantaloupe float. What are you having?",2.639
+two.wav,لاله,LALEH,L,همون همیشگی. دوتا بگیر.,The usual. Get two.,1.647
+three.wav,رهام,ROHAM,R,سه تا لاله، سه تا!,"Three, Laleh. Three!",1.517
+swifts.wav,لاله,LALEH,L,این گنجشکا رو ببین، همه دارن می‌رن سمت تجریش!,Look at those sparrows! They’re all heading for Tajrish!,2.983
+waiting.wav,لاله,LALEH,L,من کنار فواره‌م، دارم دست تکون می‌دم.,I’m by the fountain. I’m waving.,2.477
+reunion.wav,لاله,LALEH,L,هشت دقیقه نبینمت، دوتا خورشید سبز می‌شه؟,I lose you for eight minutes and we get two suns?,3.503
+suns.wav,رهام,ROHAM,R,یکیش مال تو. تولدت مبارک!,One’s for you. Happy birthday!,2.147
+readyA.wav,روز,ROOZ,D,رسیدها آماده‌ن. تأیید می‌کنی؟,Receipts ready. Issue the refunds?,2.14
+readyB.wav,روز,ROOZ,D,پلاک‌های تکراری پیدا شدن. حذفشون کنم؟,Duplicate plates found. Delete them?,3.21
+money.wav,روز,ROOZ,D,پول به حساب مسافرها برگشت.,The riders have their money back.,2.06
+stopped.wav,روز,ROOZ,D,همهٔ پلاک‌های جعلی از کار افتادن.,All counterfeit plates are offline.,2.55
+both.wav,روز,ROOZ,D,هر دو پرونده بسته شد. دیگه کسی دوبار پول نمی‌ده.,Both files complete. Nobody pays twice again.,3.49
+message.wav,روز,ROOZ,D,هشت و بیست و پنج شد. واسه هشت دقیقه پیش پیامی داری؟,It’s eight twenty-five. A message for eight minutes ago?,3.79
+leave.wav,راننده,YOU,P,این دفعه تاکسی رو دنبال نکن. تو آینه نگاه کن.,"This time, don’t follow the taxi. Look in the mirror.",2.807
+sky.wav,لاله,LALEH,L,سرتو بگیر بالا! سیمرغه!,Look up! It’s the Simorgh!,1.707
+birthday.wav,لاله,LALEH,L,فوتش کنم؟,Should I blow it out?,1.047
+wish.wav,رهام,ROHAM,R,اول یه آرزو کن!,Make a wish first!,1.237
+return.wav,لاله,LALEH,L,من تو رو قبلاً ندیدم؟,Have we met before?,1.537
+knowA.wav,راننده,YOU,P,این دفعه می‌دونم کِی باید بپیچم.,This time I know when to turn.,1.947
+knowB.wav,راننده,YOU,P,می‌دونم دنبال کدوم پرنده‌ها بگردم.,I know which birds to look for.,2.327
+local0.wav,مسعود,MASOUD,B,بازار هنوز بازه. از اون طرف برو.,The bazaar’s still open. That way.,2.46
+glow0.wav,مسعود,MASOUD,B,دو تا آفتاب، یه دونه عینک!,"Two suns, one pair of shades!",1.58
+local1.wav,نرگس,NARGES,A,بستنی زعفرونی اینجا حرف نداره.,Try the saffron ice cream here.,2.41
+glow1.wav,نرگس,NARGES,A,بستنی‌مو باید دو برابر تند بخورم!,I have to eat my ice cream twice as fast!,2.447
+local2.wav,آرمان,ARMAN,C,تهرونو از این بالا دیدی؟,Ever seen Tehran from up here?,1.763
+glow2.wav,آرمان,ARMAN,C,سایه‌هامو ببین، دوتا شدن.,"Look, I’ve got two shadows.",2.04
+local3.wav,آوا,AVA,E,بوی نون میاد، نه؟,"Smells like fresh bread, doesn’t it?",1.54
+glow3.wav,آوا,AVA,E,نونوایی رو بگو. تنور رو خاموش کرد!,The baker just turned off the oven!,2.737
+local4.wav,فرهاد,FARHAD,F,عصر به خیر، دنبال جایی می‌گردی؟,Evening. Looking for somewhere?,2.46
+glow4.wav,فرهاد,FARHAD,F,پرنده‌های طلایی رو دیدی؟,Have you seen those golden birds?,1.767
+local5.wav,نوشین,NOUSHIN,G,هوای شمیرون یه چیز دیگه‌ست.,Nothing like the air in Shemiran.,1.577
+glow5.wav,نوشین,NOUSHIN,G,الان وقت عکس گرفتنه.,Now’s the time to take a picture.,1.527
+local6.wav,کاوه,KAVEH,H,تا میدون قدم می‌زنم.,I’m walking to the square.,1.65
+glow6.wav,کاوه,KAVEH,H,روی آب رو نگاه کن، دو تا خورشید.,Look at the water. Two suns.,2.06
+local7.wav,سارا,SARA,I,یه شاخه یاس ببر، مهمون من.,Have a sprig of jasmine. On me.,2.017
+glow7.wav,سارا,SARA,I,یاس‌ها دوباره باز شدن!,The jasmine’s blooming again!,1.59
+local8.wav,صادق,SADEGH,J,اون چنار رو می‌بینی؟ از من بزرگتره.,That plane tree’s older than I am.,2.167
+glow8.wav,صادق,SADEGH,J,چنار به این بزرگی، دو تا سایه!,"One big plane tree, two shadows!",2.067
+local9.wav,مینا,MINA,K,امشب میدون برنامه داره.,There’s a show on the square tonight.,1.727
+glow9.wav,مینا,MINA,K,اینم جزو برنامه بود؟,Was this part of the show?,1.54
+local10.wav,وحید,VAHID,M,عجله نکن، خیابون قشنگه.,Take your time. It’s a beautiful street.,1.937
+glow10.wav,وحید,VAHID,M,بالای میدون یه پرنده‌ست قد یه خونه!,A bird the size of a house over the square!,2.317
+local11.wav,لیلی,LEYLI,N,چه خوب که بارون بند اومد.,Glad the rain stopped.,1.647
+glow11.wav,لیلی,LEYLI,N,مامانم می‌گه یه آرزو بکن.,Mum says to make a wish.,2.057
+memory0.wav,مسعود,MASOUD,B,بابام اینجا ساعت تعمیر می‌کرد. منم شاگردش بودم.,Dad fixed watches here. I was his apprentice.,3.04
+memory1.wav,نرگس,NARGES,A,وقتی دلم می‌گیره، از ونک تا اینجا پیاده میام.,"When I’m down, I walk all the way from Vanak.",3.207
+memory2.wav,آرمان,ARMAN,C,یه بار از برفِ تیرماه عکس گرفتم. هنوز کسی باور نمی‌کنه.,I shot snow in July once. Nobody believes me.,3.77
+memory3.wav,آوا,AVA,E,بچه که بودم می‌خواستم رانندهٔ اتوبوس شم.,I wanted to drive a bus when I was little.,3.007
+memory4.wav,فرهاد,FARHAD,F,عروسی‌مون بارون اومد. همه تا خونه رقصیدیم.,It rained on our wedding day. We danced all the way home.,2.653
+memory5.wav,نوشین,NOUSHIN,G,اولین فیلممو با گوشیِ مامانم ساختم.,I shot my first film on Mum’s phone.,2.5
+memory6.wav,کاوه,KAVEH,H,یه عمره هر پنجشنبه با رفیقام اینجا قرار داریم.,My friends and I have met here on Thursdays for years.,2.577
+memory7.wav,سارا,SARA,I,من و خواهرم سر رنگ گل‌ها دعوامون می‌شه.,My sister and I always argue about the flower colors.,3.023
+memory8.wav,صادق,SADEGH,J,حتی تو مرداد هم، زیر چنارای ولیعصر خنکه.,Even in August it’s cool under the plane trees on Valiasr.,3.59
+memory9.wav,مینا,MINA,K,تو این شلوغی، صدای بابامو از اون سر میدون می‌شناسم.,I can pick out Dad’s voice across that whole crowd.,3.307
+memory10.wav,وحید,VAHID,M,یه آهنگ ساختم که اولش صدای همین خیابونه.,One of my songs opens with the sound of this street.,2.43
+memory11.wav,لیلی,LEYLI,N,من از بچگی فکر می‌کردم اون کوه دنبال ماشینمون میاد.,As a kid I thought the mountain was following our car.,3.89
+great0.wav,مسعود,MASOUD,B,از تو بازار برو تا تکیه. میوه‌ها اونجاست.,Go through the bazaar to the Tekiyeh. That’s where the fruit is.,2.583
+great1.wav,نرگس,NARGES,A,تهِ بازار، همون‌جا که سقفش می‌ره بالا.,"At the far end of the bazaar, where the roof opens up.",2.64
+great2.wav,آرمان,ARMAN,C,برو تو بازار، تا برسی به اون سقف چوبی.,Head into the bazaar till you see the timber roof.,2.49
+great3.wav,آوا,AVA,E,تو بازار بوی ادویه رو بگیر برو، می‌رسی به تکیه.,"In the bazaar, follow the spices to the Tekiyeh.",4.29
+great4.wav,فرهاد,FARHAD,F,تکیه رو می‌گی؟ از همین بازار راه داره.,The Tekiyeh? You can get there through the bazaar.,2.3
+great5.wav,نوشین,NOUSHIN,G,یه کم تو بازار بری جلو، سر از تکیه درمیاری.,Keep going through the bazaar. You’ll reach the Tekiyeh.,2.73
+great6.wav,کاوه,KAVEH,H,تو بازار، هر جا نور از سقف می‌ریزه پایین. همون‌جاست.,Look for light pouring through the bazaar roof. That’s it.,3.11
+great7.wav,سارا,SARA,I,اون سر بازار، کنار بساط میوه‌فروشا.,At the end of the bazaar by the fruit stands.,2.683
+great8.wav,صادق,SADEGH,J,تکیه پشت بازاره. از تو بازار نزدیک‌تره.,The Tekiyeh’s behind the bazaar. Cut through the stalls.,3.077
+great9.wav,مینا,MINA,K,برو تا جایی که بازار یهو باز می‌شه.,Keep going until the bazaar suddenly opens out.,2.347
+great10.wav,وحید,VAHID,M,برو سمت سر و صدای میوه‌فروشا، توی بازار.,Follow the fruit sellers’ voices into the bazaar.,2.49
+great11.wav,لیلی,LEYLI,N,تکیه؟ از تو بازار برو. سر راهتم کلی خوراکیه!,The Tekiyeh? Go through the bazaar. Lots of snacks on the way!,4.007
+pool0.wav,مسعود,MASOUD,B,برگرد سمت میدون، آب‌نما رو که دیدی وایسا.,Head back to the square. Stop at the fountain.,2.557
+pool1.wav,نرگس,NARGES,A,من می‌گم برو وسط میدون، پیش گل‌ها.,"I’d go right into the square, by the flowers.",2.507
+pool2.wav,آرمان,ARMAN,C,از کنار فواره، کوه کامل می‌افته توی عکس.,By the fountain you can fit the whole mountain in the frame.,2.92
+pool3.wav,آوا,AVA,E,برو وسط میدون، همون دور و بر فواره.,"Go to the square, right by the fountain.",3.32
+pool4.wav,فرهاد,FARHAD,F,برو تا میدون، کنار آب بشین یه نفس بگیر.,Go sit by the fountain in the square for a breather.,2.7
+pool5.wav,نوشین,NOUSHIN,G,میدون تجریش. یه دور، دورِ حوض بزن.,Tajrish Square. Take a lap around the pool.,2.217
+pool6.wav,کاوه,KAVEH,H,اینجا همه قرارامون پای فواره‌ست.,We always meet right at the fountain.,2.637
+pool7.wav,سارا,SARA,I,گل‌های وسط میدون رو دیدی؟ اونجا رو از دست نده.,Seen the flower beds in the square? Don’t miss them.,3.4
+pool8.wav,صادق,SADEGH,J,می‌دونی کجا خوبه؟ کنار حوض، وسط میدون.,Know a good spot? By the pool in the square.,3.27
+pool9.wav,مینا,MINA,K,وسط میدون، پیش فواره. از اونجا همه‌جا پیداست.,The fountain in the square. You can see everything from there.,3.357
+pool10.wav,وحید,VAHID,M,برو سمت میدون، صدای آب رو می‌شنوی.,Head for the square. You’ll hear the fountain.,2.457
+pool11.wav,لیلی,LEYLI,N,وسط میدون، کنار فواره. شاید رنگین‌کمون دیدی.,Look low in the spray. You might see a rainbow.,3.82
+deck0.wav,مسعود,MASOUD,B,از پل عابرِ شهرداری برو بالا، میدون زیر پاته.,Climb the Shahrdari footbridge. The square’s at your feet.,3.14
+deck1.wav,نرگس,NARGES,A,برو روی پل، همون که رو خیابون شهرداریه.,Go up on the bridge over Shahrdari Street.,2.87
+deck2.wav,آرمان,ARMAN,C,از پل عابرِ شهرداری عکس بگیر. رو به کوه.,"Shoot from the Shahrdari footbridge, facing the mountains.",2.757
+deck3.wav,آوا,AVA,E,بالای پل عابر، یه لحظه وایسا. می‌فهمی چی می‌گم.,Stop at the top of the footbridge. You’ll see what I mean.,3.95
+deck4.wav,فرهاد,FARHAD,F,پله‌ها رو می‌بینی؟ از همون‌جا برو بالا روی پل.,See those stairs? Take them up to the footbridge.,3.037
+deck5.wav,نوشین,NOUSHIN,G,پل عابرِ شهرداری. از بالا از ماشینا فیلم بگیر.,Shahrdari footbridge. Film the cars from above.,3.35
+deck6.wav,کاوه,KAVEH,H,تا بالای پل عابر بیشتر از چند تا پله نیست.,Just take the stairs up to the footbridge.,2.467
+deck7.wav,سارا,SARA,I,تا سرِ پُل برو، اون بالا رو به میدون وایسا.,Up on the bridge. Stand facing the square.,2.617
+deck8.wav,صادق,SADEGH,J,پل عابرو می‌بینی؟ برو بالا، رو به غرب نگاه کن.,See the footbridge? Go up and look west.,3.14
+deck9.wav,مینا,MINA,K,من جات بودم می‌رفتم رو پل عابرِ شهرداری.,I’d go up on the Shahrdari footbridge.,2.867
+deck10.wav,وحید,VAHID,M,روی پُل وایسا. صدا از هر دو طرف میاد.,Stand on the bridge. You’ll hear traffic on both sides.,2.377
+deck11.wav,لیلی,LEYLI,N,اون بالا، روی پل. فقط گوشیتو سفت بگیر!,Up on the footbridge. Just hold on to your phone!,2.99
+water0.wav,مسعود,MASOUD,B,اون طرف میدون، لبِ رودخونهٔ دربند.,Past the square. Down by the Darband River.,2.48
+water1.wav,نرگس,NARGES,A,لب رودخونه برو، اونجا هوا خنک‌تره.,Walk by the river. It’s cooler there.,2.557
+water2.wav,آرمان,ARMAN,C,برو کنار رودخونه. دوربینو نزدیک آب بگیر.,Go to the river. Get your camera low by the water.,2.98
+water3.wav,آوا,AVA,E,کنار رودخونهٔ دربند یه کم خلوت‌تره.,The Darband riverside is a little quieter.,3.367
+water4.wav,فرهاد,FARHAD,F,راهِ کنار رودخونهٔ دربندو برو، پشیمون نمی‌شی.,Try the path by the Darband River. You’ll be glad you did.,3.257
+water5.wav,نوشین,NOUSHIN,G,دربند، لب آب. دوربین رو بگیر سمت کوه.,The Darband River. Point your camera at the mountains.,2.577
+water6.wav,کاوه,KAVEH,H,من همیشه کنار رودخونه قدم می‌زنم.,I always walk along the river.,2.4
+water7.wav,سارا,SARA,I,برو لب رودخونه، بوی خاک نم‌خورده میاد.,Down by the river you can smell the wet earth.,3.03
+water8.wav,صادق,SADEGH,J,اون سمت که می‌ره به دربند، لب رودخونه.,"Toward Darband, right by the river.",2.897
+water9.wav,مینا,MINA,K,تا کنار رودخونه راهی نیست. این‌وری برو.,The river’s close. Go this way.,2.717
+water10.wav,وحید,VAHID,M,صدای آبو دنبال کن تا برسی به رودخونه.,Follow the sound of water to the river.,2.307
+water11.wav,لیلی,LEYLI,N,یه قدمی تا رودخونه بزن. اونجا قشنگه.,Take a walk to the river. It’s lovely there.,2.827
+upstairs0.wav,مسعود,MASOUD,B,پله‌های عمارتو بگیر برو بالا، برس به ایوون.,Climb the stairs of the mansion to the balcony.,2.827
+upstairs1.wav,نرگس,NARGES,A,تا ته باغ برو، بعد از پله‌ها برو بالا.,"Go to the end of the garden, then up the steps.",2.43
+upstairs2.wav,آرمان,ARMAN,C,بالای پله‌ها، پشت به عمارت وایسا. یه قاب عالیه.,"Top of the stairs, back to the mansion. That’s your shot.",3.13
+upstairs3.wav,آوا,AVA,E,ایوونِ موزه رو دیدی؟ از پله‌ها برو بالا.,Seen the museum balcony? Take the stairs up.,2.9
+upstairs4.wav,فرهاد,FARHAD,F,از بغل عمارت پله می‌خوره، برو بالا.,There are stairs by the side of the mansion. Head up.,2.22
+upstairs5.wav,نوشین,NOUSHIN,G,همهٔ باغ از ایوون موزه تو یه قاب جا می‌شه.,The whole garden fits in one shot from the museum balcony.,2.97
+upstairs6.wav,کاوه,KAVEH,H,برو روی ایوون، از اون بالا باغ دیدن داره.,Try the balcony. The garden’s worth seeing from up there.,2.437
+upstairs7.wav,سارا,SARA,I,پله‌ها رو که رفتی بالا، برگرد سمت حوض.,"Once you’re up the stairs, turn back toward the pool.",2.65
+upstairs8.wav,صادق,SADEGH,J,آخرِ باغ، بالای پله‌های عمارت.,End of the garden. Top of the mansion stairs.,2.197
+upstairs9.wav,مینا,MINA,K,از روی ایوون موزه، به باغ نگاه کن.,Look out at the garden from the museum balcony.,2.64
+upstairs10.wav,وحید,VAHID,M,پله‌ها می‌ره به ایوون، اون بالا آرومه.,The stairs lead to the balcony. It’s peaceful up there.,2.357
+upstairs11.wav,لیلی,LEYLI,N,برو بالای پله‌ها. اون بالا همه‌چی شبیه فیلمه.,Go up the stairs. Everything looks like a film up there.,3.3
+gate0.wav,مسعود,MASOUD,B,راهِ کنار آب رو تا درِ باغ برو.,Follow the water to the garden gate.,2.327
+gate1.wav,نرگس,NARGES,A,از جلوی درِ باغ، عمارت خیلی قشنگه.,The mansion looks beautiful from the garden gate.,2.79
+gate2.wav,آرمان,ARMAN,C,از ورودی، وسطِ دو ردیف درخت عکس بگیر.,"At the entrance, shoot between the two rows of trees.",3.257
+gate3.wav,آوا,AVA,E,برگرد سمت درِ باغ. از اونجا شروع کن.,Go back to the gate. Start there.,3.107
+gate4.wav,فرهاد,FARHAD,F,همین راهو بگیر تا برسی به درِ باغ.,Follow the path all the way to the gate.,2.317
+gate5.wav,نوشین,NOUSHIN,G,جلوی درِ باغ وایسا، عمارت درست وسط می‌افته.,Stand at the gate. The mansion will be dead centre.,3.527
+gate6.wav,کاوه,KAVEH,H,درختا رو دنبال کن تا ورودی باغ.,Follow the trees to the garden entrance.,2.05
+gate7.wav,سارا,SARA,I,از دمِ در نگاه کن، انگار باغ تموم نمی‌شه.,Look in from the gate. The garden goes on forever.,3.087
+gate8.wav,صادق,SADEGH,J,بیا پایین، کنار آب تا دمِ در برو.,Come down and walk along the water to the gate.,2.307
+gate9.wav,مینا,MINA,K,برگرد تا ورودی باغ، طرفِ ولیعصر.,Back to the garden entrance on the Valiasr side.,2.677
+gate10.wav,وحید,VAHID,M,همین مسیر کنار آب می‌ره تا در باغ.,This path by the water leads to the gate.,2.48
+gate11.wav,لیلی,LEYLI,N,دمِ درِ باغ یه عکس بگیر، رو به عمارت.,"Take a picture from the gate, facing the mansion.",2.737
+evening0.wav,مسعود,MASOUD,B,بارون که بند میاد، میدون می‌شه آینه.,"When the rain stops, the square’s a mirror.",2.147
+evening1.wav,نرگس,NARGES,A,چراغا افتادن توی آب. دیدی؟,See those lights reflected in the water?,2.073
+evening2.wav,آرمان,ARMAN,C,باور می‌کنی این رنگِ آبی ده دقیقه دیگه نیست؟,Can you believe this blue will be gone in ten minutes?,2.6
+evening3.wav,آوا,AVA,E,بوی آسفالتِ خیسو دوست دارم.,I love the smell of wet asphalt.,2.127
+evening4.wav,فرهاد,FARHAD,F,هوا تاریک شد، ما هنوز اینجاییم!,Night’s falling and we’re still here!,2.26
+evening5.wav,نوشین,NOUSHIN,G,چراغا رو نگاه کن. یکی یکی روشن شدن.,Look at those lights. One by one.,2.7
+evening6.wav,کاوه,KAVEH,H,خدا رو شکر، دیگه چتر لازم نداریم.,Thank goodness we can put the umbrellas away.,2.513
+evening7.wav,سارا,SARA,I,گل‌ها رو دیدی بعد بارون چه رنگی شدن؟,See what the rain’s done to the flowers?,2.557
+evening8.wav,صادق,SADEGH,J,به‌به، چه هوایی شده بعد بارون!,"Ah, this air after the rain!",2.2
+evening9.wav,مینا,MINA,K,امشب چراغای میدون یه رنگ دیگه دارن.,The lights in the square are a different color tonight.,2.41
+evening10.wav,وحید,VAHID,M,بارون تموم شد، صدای لاستیکا موند.,The rain’s gone. You can still hear it under the tyres.,2.307
+evening11.wav,لیلی,LEYLI,N,انقدر عکس گرفتم باتریم تموم شد!,I took so many pictures my battery died!,2.94
+early0.wav,مسعود,MASOUD,B,صبح به این زودی، شما هم بیداری؟,You’re up this early too?,1.97
+early1.wav,نرگس,NARGES,A,صبح به خیر! نونِ تازه گرفتی؟,Morning! Did you get fresh bread?,2.363
+early2.wav,آرمان,ARMAN,C,نورِ این ساعتو با هیچی عوض نمی‌کنم.,I wouldn’t trade this light for anything.,1.93
+early3.wav,آوا,AVA,E,امروز با بوی نون تازه از خواب بیدار شدم.,I woke up to the smell of fresh bread.,3.337
+early4.wav,فرهاد,FARHAD,F,صبح به خیر. دنبال آدرس می‌گردی؟,Good morning. Are you looking for an address?,2.42
+early5.wav,نوشین,NOUSHIN,G,عاشق این نورِ اول صبحم.,I love the light this early.,1.947
+early6.wav,کاوه,KAVEH,H,هنوز یه استکان چایی هم نخوردم.,I haven’t even had my first glass of tea.,1.907
+early7.wav,سارا,SARA,I,صبح به خیر. چه بوی خوبی میاد، نه؟,"Morning. Smells lovely, doesn’t it?",2.213
+early8.wav,صادق,SADEGH,J,این وقت صبح، هوا مثل قدیماست.,At this hour the air feels like the old days.,2.317
+early9.wav,مینا,MINA,K,من تازه شیفتم تموم شده. صبح شما به خیر!,My shift just ended. Good morning to you!,3.127
+early10.wav,وحید,VAHID,M,یه لحظه گوش کن، صدای گنجشکا رو می‌شنوی؟,Listen. Can you hear the sparrows?,2.607
+early11.wav,لیلی,LEYLI,N,از صدای پرنده‌ها زودتر از ساعتم بیدار شدم.,The birds woke me up before my alarm.,3.67
+pastry0.wav,مسعود,MASOUD,B,سرِ ولیعصر یه قنادی هست. اسمش نسترنه.,There’s a pastry shop at the top of Valiasr. Nastaran.,3.337
+pastry1.wav,نرگس,NARGES,A,نسترن رو می‌گین؟ همون سرِ نبشه، با گلدونای زرد.,Nastaran? On the corner with the yellow flowers.,3.747
+pastry2.wav,آرمان,ARMAN,C,نون خامه‌ای دوست دارین؟ نسترن حرف نداره.,Like cream puffs? Try Nastaran. They’re incredible.,3.14
+pastry3.wav,آوا,AVA,E,اون قنادیه که دو تا پله می‌خوره. چاییشم خوبه.,"The one with two steps up to the door. Great tea, too.",3.95
+pastry4.wav,فرهاد,FARHAD,F,من باقلوا رو از نسترن می‌گیرم. دمِ میدونه.,I buy my baklava at Nastaran. Right by the square.,2.847
+pastry5.wav,نوشین,NOUSHIN,G,نسترن یه شیرینی مربایی داره، محشره!,Nastaran makes the most amazing jam cookies.,2.597
+pastry6.wav,کاوه,KAVEH,H,نسترن هنوزم با همون جعبه‌های قدیمی می‌ده.,Nastaran still uses those old-fashioned boxes.,2.99
+pastry7.wav,سارا,SARA,I,قنادیِ نسترن رو دیدین؟ کنار پنجره‌ش بشینین.,Have you seen Nastaran? Get the seat by the window.,3.56
+pastry8.wav,صادق,SADEGH,J,نه بابا، دور نیست! همین سرِ میدونه.,It’s close! Just by the square.,2.32
+pastry9.wav,مینا,MINA,K,ما شیرینی عروسی‌مونو از نسترن گرفتیم.,We got our wedding pastries at Nastaran.,2.93
+pastry10.wav,وحید,VAHID,M,تازه از نسترن اومدم. هنوز بازه.,I just came from Nastaran. It’s still open.,2.52
+pastry11.wav,لیلی,LEYLI,N,اون سرِ میدون، نسترن. واسه منم یکی بگیرین!,"Nastaran, across the square. Get one for me too!",3.703
+counter.wav,مسعود,MASOUD,B,سلام، خوش اومدین. چی میل دارین؟,Welcome in. What can I get you?,1.727
+puffs.wav,مسعود,MASOUD,B,نون خامه‌ای؟ الان پُرشون کردم. بفرمایین، کنار پنجره.,Cream puffs? Just filled them. Have a seat by the window.,3.583
+walnuts.wav,مسعود,MASOUD,B,پسته‌ش مال رفسنجونه. چایی هم رو میزه.,We get the pistachios from Rafsanjan. Tea’s on the table.,2.597
+roses.wav,مسعود,MASOUD,B,وسطش مربای آلبالوئه. با چایی بخورین، می‌چسبه.,Sour cherry jam in the middle. They’re lovely with tea.,3.45
+PA0.wav,بلندگوی اتوبوس,SHUTTLE,PA,ایستگاه بعدی، کاظمی.,"Next stop, Kazemi.",3.417
+PA1.wav,بلندگوی اتوبوس,SHUTTLE,PA,ایستگاه بعدی، باغ فردوس.,"Next stop, Bagh-e Ferdows.",3.601
+PA2.wav,بلندگوی اتوبوس,SHUTTLE,PA,ایستگاه بعد، پسیان.,"Next stop, Pesyan.",3.29
+PA3.wav,بلندگوی اتوبوس,SHUTTLE,PA,ایستگاه بعد، همایونی.,"Next stop, Homayouni.",3.094
+PA4.wav,بلندگوی اتوبوس,SHUTTLE,PA,ایستگاه بعدی، پایانه‌ی تجریش. روز خوبی داشته باشین.,"Next stop, Tajrish Terminal. Have a good day.",5.512
+PA5.wav,بلندگوی اتوبوس,SHUTTLE,PA,به خط هفت خوش اومدین.,Welcome to Line 7.,3.217
+PA6.wav,بلندگوی اتوبوس,SHUTTLE,PA,داریم می‌رسیم باغ فردوس، روبه‌روی موزه‌ی سینما.,"We’re getting to Bagh-e Ferdows, opposite the Cinema Museum.",5.231

@@ -1,0 +1,14 @@
+{
+  "name": "tajrish-northbound",
+  "description": "Drive from Tajrish to Vanak in Tehran 1405. A bilingual driving mystery with a local radio station.",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node tools/play.mjs",
+    "test": "node tools/test.mjs",
+    "test:full": "node tools/test.mjs --full",
+    "verify": "node tools/verify.mjs"
+  }
+}

@@ -1,0 +1,48 @@
+// Small scale, camera independent radius in centimetres. Operates on the
+// visible halfspace only. TAA in the main view accumulates rotated slices.
+float3 src = BaseRGB.rgb;
+float z = DepthIn.x;
+float3 normal = FaceNormal.xyz;
+float range = 1.0 - smoothstep(575.0,1420.0,z);
+// Preserve the backscatter in skin and protect highlights on the cornea.
+uint model = (uint)SurfaceTag.x;
+range *= model == SHADINGMODELID_SUBSURFACE_PROFILE ? .481 : 1.;
+range *= model == SHADINGMODELID_UNLIT ? 0. : lerp(.501,1.,smoothstep(.173,.358,Grain.x));
+[branch] if(range<=0.0 || z<=3.0 || PowerK<=0.0 || dot(normal,normal)<0.5) return src;
+float2 uv = GetDefaultSceneTextureUV(Parameters,1);
+float2 px = ResolvedView.BufferSizeAndInvSize.zw;
+float2 scale = ResolvedView.ScreenPositionScaleBias.xy;
+float2 screen = (uv-ResolvedView.ScreenPositionScaleBias.wz)/scale;
+float3x3 inv = (float3x3)PrimaryView.ScreenToTranslatedWorld;
+float3 viewRay = mul(float3(screen,1),inv);
+float3 dx = inv[0]*(px.x/scale.x);
+float3 dy = inv[1]*(px.y/scale.y);
+float cm = z*length(dx);
+float radius = min(20.0,3.25+.043*z);
+float sampleRadius = clamp(radius/max(cm,.0001),5.,53.);
+float2 pixel = floor(uv / px);
+float spin = frac(52.982*frac(dot(pixel,float2(.06711056,.00583715))) + ResolvedView.StateFrameIndexMod8*.618034);
+float a=spin*1.04719755;
+float2 r;
+sincos(a,r.y,r.x);
+float occ=0.0;
+float falloff=1.0/(radius*radius);
+float zBias = .016+.234*cm;
+[unroll] for (int j=0;j<6;j++){
+    float sector=0.0;
+    float shift=frac(.421+spin*7.0+float(j)*.316);
+    [unroll] for (int k=0;k<4;k++){
+        float t = (float(k)+.33+.64*shift)*.25;
+        float2 tap = round(r*(1.27+t*t*sampleRadius));
+        float2 suv = ClampSceneTextureUV(uv+tap*px,1);
+        float other = SceneTextureLookup(suv,1,false).x;
+        float3 d = viewRay*(other-z)+(dx*tap.x+dy*tap.y)*other;
+        float len2=dot(d,d);
+        float horizon = saturate((dot(d,normal)-zBias)*rsqrt(len2+.000001)-.097);
+        float valid = saturate(1.-len2*falloff);
+        sector=max(sector,horizon*valid);
+    }
+    occ+=sector;
+    r = float2(.5*r.x-.8660254*r.y,.8660254*r.x+.5*r.y);
+}
+return src * exp2( -min(1.9,PowerK*range*occ*.16666667) * float3(.896,1.,1.064) );

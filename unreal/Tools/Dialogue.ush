@@ -1,0 +1,48 @@
+// Inserted in the packed-expression path on head, dentition and beard materials.
+// Only the one or two visible speaking faces get nonzero DialogueFrame values.
+// All values index unfiltered data texels, stable through cuts and TAA.
+if (Marker.x < -.5) {
+    float idx=floor((-Marker.x-1.)*.5);
+    neck=saturate(-Marker.x-1.-2.*idx);
+    float SeatGain=1.;
+    if (idx>=32768.){idx-=32768.;SeatGain=1.02452;}
+    [branch] if (RecordAt>1.f) {
+        uint row=(uint)floor(RecordAt);
+        uint address=row*16u;
+        if(idx>=24576.){idx-=24576.;address+=8u;}
+        float stepTime=frac(RecordAt);
+        uint4 tag=(uint4)round(255.*Cadence.Load(int3(address&4095u,address>>12u,0)));
+        uint word=(tag.x<<16u)|(tag.y<<8u)|tag.z;
+        uint start=word+(uint)idx*24u;
+        float3 result=0.;
+        [branch] if (idx>.5 && word>=262144u) {
+            [unroll] for(uint group=0u;group<6u;group++){
+                uint coord=address+1u+group;
+                float4 leftValue=Cadence.Load(int3(coord&4095u,coord>>12u,0));
+                uint nextCoord=coord+16u;
+                float4 rightValue=Cadence.Load(int3(nextCoord&4095u,nextCoord>>12u,0));
+                float4 weights=(lerp(leftValue,rightValue,stepTime)*255.-128.)/127.;
+                [unroll] for(uint j=0u;j<4u;j++){
+                    uint loc=start+group*4u+j;
+                    float4 node=Cadence.Load(int3(loc&4095u,loc>>12u,0));
+                    result+=(node.xyz*255.-128.)*((8./127.)*weights[j]*node.w*node.w);
+                }
+            }
+        }
+        uint phaseSlot=address+7u;
+        uint nextSlot=phaseSlot+16u;
+        float4 brow=lerp(Cadence.Load(int3(phaseSlot&4095u,phaseSlot>>12u,0)),Cadence.Load(int3(nextSlot&4095u,nextSlot>>12u,0)),stepTime);
+        float archFrame=(lerp(brow.x,brow.y,saturate(side*.83+.5))*255.-128.)/127.;
+        float weight=lerp(float(tag.w)/255.,Cadence.Load(int3((address+16u)&4095u,(address+16u)>>12u,0)).w,stepTime);
+        float calmBlink=saturate(blink-.072*brow.z);
+        float lyrical=saturate(smile*(.497-.181*brow.w-.103*opening));
+        float3 live=result*SeatGain
+                   +Rx.unpackMotion(Jaw.y,2.403)*calmBlink
+                   +Rx.unpackMotion(Lids.x,1.283)*lyrical
+                   +Rx.unpackMotion(Lips.x,.918)*saturate(.71*wonder+.587*max(0.,archFrame))
+                   +Rx.unpackMotion(Lips.y,.44)*saturate(.71*furrow+.599*max(.0,-archFrame))
+                   +Rx.unpackMotion(Cheek.y,.283)*(opening*lyrical)
+                   +Rx.unpackMotion(Arch.y,.531)*(lyrical*calmBlink);
+        m=lerp(m,live,weight);
+    }
+}

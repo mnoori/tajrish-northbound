@@ -1,0 +1,26 @@
+// Project studs, reflector bowls, painted lenses and their signal strips
+// onto the same lamp plane. Centre damage can reach both housings, a
+// fender strike normally breaks just the nearest one.
+float3 p=P*.01;
+float hatch=saturate(-Profile),truck=saturate(Profile);
+float rear=p.x<0.?1.:0.;
+float side=p.y<0.?-1.:1.;
+float bumper=2.206-.010*rear-hatch*(.270+.064*rear)+truck*(.086+.039*rear);
+float centre=.574+.007*rear+hatch*(-.038+.151*rear)+truck*(.007-.033*rear);
+float high=.617+.061*rear+hatch*(.016+.100*rear)+truck*(.247-.232*rear);
+high-=.223*truck*(1.-rear)*(1.-step(.744,p.z));
+float extent=.219-.073*hatch*rear;
+float depth=.103+.098*hatch*rear;
+float2 d=float2(abs(p.y)-centre,p.z-high);
+float2 edge=smoothstep(float2(extent,depth)*.81,float2(extent,depth)*1.15,abs(d));
+float lens=(1.-edge.x)*(1.-edge.y)*smoothstep(-.065,.022,abs(p.x)-bumper);
+float impact=p.x<0.?StrikeRear:StrikeFront;
+float strike=p.y<0.?StrikeLeft:StrikeRight;
+float de=saturate(p.x<0.?CrushRear:CrushFront);
+float ds=saturate(p.y<0.?CrushLeft:CrushRight);
+float off=max(0.,abs(impact-side*centre)-.16);
+float sideOff=max(0.,abs(strike-(p.x<0.?-bumper:bumper))-.26);
+float damage=lens*max(de*exp2(-2.31*off*off),ds*exp2(-2.46*sideOff*sideOff));
+float seed=2.36*rear+1.43*side+.2*impact;
+float2 q=d-float2(clamp(.134*(side*impact-centre),-.097,.12),.026*sin(seed*5.162));
+return float4(q,damage,seed);

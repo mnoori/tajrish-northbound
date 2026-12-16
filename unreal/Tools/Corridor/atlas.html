@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c2329">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230c2329' rx='6'/%3E%3Cpath d='M3 20h26M7 24h18M6 20a10 10 0 1 1 20 0M10 20a6 6 0 1 1 12 0' fill='none' stroke='%23ffc14c' stroke-width='2'/%3E%3C/svg%3E">
+<title>Second Sun · The Valiasr atlas | اطلس ولیعصر</title>
+<style>
+@font-face{font-family:M;src:url(data:font/ttf;base64,__MANROPE__);font-weight:200 800}
+@font-face{font-family:B;src:url(data:font/ttf;base64,__BARLOW__);font-weight:900}
+@font-face{font-family:V;src:url(data:font/ttf;base64,__VAZIR__);font-weight:100 900}
+:root{--paper:#f8f5ea;--ink:#14292a;--mute:#536161;--cyan:#58eac4;--amber:#ffc14c;--teal:#086555;--rose:#ed7b5b;--dark:#0c2329}
+*{box-sizing:border-box}html,body{margin:0;background:var(--dark);color:var(--paper);font:600 14px/1.45 M,V,sans-serif}
+body{display:flex;flex-direction:column;height:100dvh;min-height:550px}button,a{font:inherit;color:inherit;cursor:pointer}button{background:none;border:0;padding:0;min-width:36px;min-height:36px;touch-action:manipulation}
+button:hover,a:hover{filter:brightness(1.16);text-decoration:underline}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ed8655;outline-offset:3px}button:disabled{cursor:default;opacity:.46}
+svg{display:block;stroke-width:1.8;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
+h1,h2,p{margin:0}strong{font-weight:800}header,nav,.brand,.flex,.row,.tools,.status{display:flex;align-items:center}
+header{height:71px;flex-shrink:0;padding:0 clamp(18px,2.4vw,42px);border-bottom:1px solid #ffffff23;justify-content:space-between}
+.brand{gap:13px;letter-spacing:.03em;direction:ltr}.brand svg{color:var(--amber);width:48px}.brand b{font:900 26px/.9 B,sans-serif}.brand span{font-size:10px;text-transform:uppercase;letter-spacing:.22em;font-weight:800;display:block;color:#afd0c6;margin-bottom:2px}
+nav{gap:24px;font-size:13px}nav .flex{gap:8px}#lang{border:1px solid #a0c5b680;padding:4px 13px;border-radius:19px;color:#e2f3ee}
+main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) clamp(365px,32vw,510px);min-height:0}
+article{min-height:0;display:grid;grid-template-rows:minmax(0,1fr) 146px;direction:ltr}
+section{position:relative;overflow:hidden;isolation:isolate}
+#map{width:100%;height:100%;position:absolute;inset:0;cursor:grab;touch-action:none;outline-offset:-3px}
+#map:active{cursor:grabbing}.north,.tools,.scale,.copy,.legend{position:absolute;z-index:1}.copy{bottom:12px;right:16px;color:#bad1cc;font-size:11px;background:#0c2329de;padding:3px 5px;border-radius:3px}
+.north{left:21px;top:20px;text-align:center;font-size:11px;font-weight:800;color:#eee9dc}.north svg{margin-top:5px}
+.tools{right:18px;top:22px;flex-direction:column;background:#0c2329ed;box-shadow:0 2px 9px #06111452;border:1px solid #82aca473;border-radius:9px}
+.tools button{width:39px;height:40px;display:grid;place-items:center}.tools button+button{border-top:1px solid #82aca437}
+.legend{display:flex;gap:17px;align-items:center;left:18px;bottom:48px;flex-wrap:wrap;padding:9px 13px;border-radius:6px;background:#0c2329ec;font-size:12px;box-shadow:0 1px 8px #06111420}
+.legend span{display:flex;align-items:center;gap:6px}.legend i{width:19px;border-top:3px solid var(--amber)}.legend span:nth-child(2) i{border-color:var(--cyan)}.legend span:nth-child(3) i{border-color:var(--rose);border-top-style:dashed}
+.scale{left:25px;bottom:17px;font-size:11px;font-weight:700;color:#dee7e2;text-align:center;background:#0c232966}.scale div{height:6px;border:1.5px solid;border-top:0}
+footer{background:#102e33;border-top:1px solid #ffffff24;padding:16px 28px 19px;position:relative;overflow:hidden}
+.row{justify-content:space-between;gap:10px}.flex{gap:12px}
+footer .row{font-size:13px;font-weight:700}.tag{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+footer .tag{color:#acceca}#readout{color:var(--amber);font-size:14px;font-weight:800;font-variant-numeric:tabular-nums}
+#play{height:36px;border-radius:50%;display:grid;place-items:center;color:var(--dark);background:var(--amber)}
+#play svg{stroke:none;fill:currentColor}#profile{margin-top:4px;width:100%;height:72px;display:block}
+#seek{position:absolute;inset:auto 25px 14px 25px;width:calc(100% - 50px);height:76px;opacity:0;cursor:ew-resize;margin:0}
+#seek:focus-visible{opacity:.35}
+aside{min-height:0;overflow-y:auto;background:var(--paper);color:var(--ink);scrollbar-width:thin;padding:clamp(20px,2.25vw,39px);scrollbar-color:#abb5aa transparent}
+aside .tag,dialog .tag{color:var(--teal)}.eyebrow{display:flex;gap:8px;align-items:center}.eyebrow:before{content:'';width:25px;height:3px;background:var(--teal)}
+h1{font:900 clamp(42px,4.4vw,70px)/.95 B,V,sans-serif;letter-spacing:-.01em;text-transform:uppercase;margin:10px 0 22px}
+#routes{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:19px}
+.route{border:1px solid #bfc8be;display:flex;align-items:center;justify-content:space-between;gap:5px;border-radius:7px;padding:10px 12px;min-height:49px;font-size:13px;font-weight:800;white-space:nowrap}
+.route small{font-size:11px;font-weight:600;color:var(--mute)}
+.route[aria-pressed=true]{background:var(--teal);color:white;border-color:var(--teal)}
+.route[aria-pressed=true] small{color:#c9eee2}.status{color:var(--teal);gap:7px;font-size:12px;font-weight:800}.status:before{content:'';width:8px;height:8px;background:currentColor;border-radius:50%}.status[data-state=parkway]{color:#a64329}
+#desc{font-size:14px;line-height:1.65;color:#374948;margin-top:5px}
+.metrics{display:grid;grid-template-columns:1fr 1fr 1fr;margin:22px 0 29px;border-top:1px solid #b9c4b9;border-bottom:1px solid #b9c4b9;padding:13px 0}
+.metrics>div+div{padding-inline-start:14px;border-inline-start:1px solid #cbd1c7}.metrics small{color:var(--mute);font-size:11px;font-weight:700}.metrics b{display:block;font-size:clamp(22px,2vw,31px);font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.4}
+.metrics i{font-size:12px;font-style:normal;letter-spacing:0}
+h2{font-size:19px;font-weight:800}.hint{color:var(--mute);font-size:11px}
+#stations{margin-top:12px;position:relative}#stations:before{content:'';position:absolute;inset:19px auto 19px 8px;border-inline-start:2px solid #bdccc1}
+.stop{width:100%;text-align:start;display:flex;gap:12px;align-items:center;height:43px;font-size:14px;font-weight:700;position:relative}
+.stop:before{content:'';width:8px;height:8px;border:2px solid var(--teal);border-radius:50%;background:var(--paper);margin-inline:3px}
+.stop[data-here=true]:before{background:var(--teal);box-shadow:0 0 0 4px #08655522}.stop[data-here=true]{color:var(--teal)}.stop small{margin-inline-start:auto;font-size:12px;font-variant-numeric:tabular-nums;color:var(--mute)}
+dialog{background:var(--paper);color:var(--ink);max-width:min(91vw,570px);max-height:85dvh;border:0;border-radius:16px;padding:27px 30px;line-height:1.7;font-size:14px}
+dialog::backdrop{background:#05171bba;backdrop-filter:blur(5px)}dialog .row{margin-bottom:12px}dialog h2{margin-top:15px;margin-bottom:5px}dialog p+p{margin-top:10px}dialog a{color:var(--teal)}#close{font-size:23px}.download{display:inline-flex;gap:10px;align-items:center;padding:11px 17px;background:var(--teal);color:white;border-radius:6px;margin:20px 0 12px;text-decoration:none}
+[lang=fa] body{font-family:V,M,sans-serif}[lang=fa] .tag{letter-spacing:0;font-size:13px}[lang=fa] h1{font-family:V,sans-serif;font-size:clamp(36px,3.1vw,52px);line-height:1.28;margin-bottom:16px}[lang=fa] #stations:before{left:auto;right:8px}[lang=fa] #desc{line-height:1.8;font-size:15px}
+@media(max-width:960px){header{height:62px}nav{gap:13px}aside{padding:21px}footer{padding-inline:18px}#seek{left:16px;width:calc(100% - 32px)}.legend{font-size:11px;gap:12px;bottom:45px}.copy{font-size:10px}.tools{right:12px}.route{padding:9px}.brand svg{width:40px}.brand b{font-size:23px}.brand span{font-size:9px}}
+@media(max-width:765px){body{display:block;height:auto;min-height:100dvh}main{display:flex;flex-direction:column}article{grid-template-rows:clamp(390px,60dvh,650px) 121px}aside{overflow:visible;padding:24px clamp(20px,6vw,50px)}footer{padding:12px 18px}#profile{height:58px}#seek{height:65px;bottom:8px}.tools{top:14px}.tools button{width:36px;height:36px}.north{top:16px;left:14px}.legend{left:10px;gap:10px;bottom:36px;padding:7px 9px}.copy{right:10px;bottom:8px}.scale{left:15px;bottom:12px}.metrics b{font-size:26px}.metrics small{font-size:12px}aside h1{font-size:50px;margin-bottom:16px}.route{font-size:14px;padding:11px 13px}#desc{font-size:15px}}
+@media(max-width:450px){nav .flex span,.hint{display:none}nav .flex{justify-content:center}nav{gap:4px}header{padding-inline:15px}.tag{letter-spacing:.11em}footer .row{gap:3px}footer .flex{gap:8px}footer .tag{font-size:10px}#readout{font-size:12px}.legend{font-size:10px}.route{font-size:13px;padding:9px}.scale{font-size:10px}.metrics>div+div{padding-inline-start:9px}.metrics small{font-size:10px}dialog{padding:18px 22px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+@media(max-width:520px){[lang=fa] .metrics b{font-size:22px;white-space:nowrap}[lang=fa] .metrics i{font-size:10px}}
+</style>
+<body>
+<header>
+<div class="brand"><svg viewBox="0 0 53 40"><path d="M2 25h49M8 31h37M19 37h15M7 25a19.5 19.5 0 1 1 39 0M13 25a13.5 13.5 0 1 1 27 0M19 25a7.5 7.5 0 1 1 15 0" stroke-width="3"/></svg><div><span>Tajrish</span><b>SECOND SUN</b></div></div>
+<nav><button class="flex" id="notes"><svg width="20" height="20" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.6"/><path d="M12 11v5m0-9v.5"/></svg><span></span></button><button id="lang">فارسی</button></nav>
+</header>
+<main>
+<article>
+<section>
+<canvas id="map" tabindex="0"></canvas>
+<div class="north">N<svg viewBox="0 0 24 31" width="24" height="31"><path d="m12 2 10 26-10-7-10 7z"/><path d="M12 2v19l10 7z" fill="currentColor"/></svg></div>
+<div class="tools"><button id="fit"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 9V4h5m8 0h5v5M3 15v5h5m8 0h5v-5"/></svg></button><button id="in"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12h14m-7-7v14"/></svg></button><button id="out"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 12h14"/></svg></button></div>
+<div class="legend"><span><i></i><b></b></span><span><i></i><b></b></span><span><i></i><b></b></span></div>
+<div class="scale"><span></span><div></div></div><a class="copy" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>
+</section>
+<footer>
+<div class="row"><div class="flex"><button id="play"><svg width="20" height="20" viewBox="0 0 24 24"><path id="icon" d="M6 3 21 12 6 21z"/></svg></button><div class="tag" id="pTitle"></div></div><div id="readout"></div></div>
+<canvas id="profile"></canvas>
+<input id="seek" type="range" min="0" max="10000" value="0">
+</footer>
+</article>
+<aside>
+<div class="tag eyebrow"></div><h1></h1>
+<div id="routes"></div>
+<div class="status"></div><p id="desc"></p>
+<div class="metrics"><div><small></small><b></b></div><div><small></small><b></b></div><div><small></small><b></b></div></div>
+<div class="row"><h2></h2><span class="hint"></span></div><div id="stations"></div>
+</aside>
+</main>
+<dialog><div class="row"><span class="tag"></span><button id="close">×</button></div><div id="content"></div></dialog>
+<script>
+'use strict';
+const D=__ATLAS__, $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s)), map=$('#map'), graph=$('#profile'), ctx=map.getContext('2d'), g=graph.getContext('2d'), base=document.createElement('canvas'), b=base.getContext('2d');
+let fa=false, current='vanak', path=[], labels=[], length=1, zmin=0,zmax=0, progress=0, played=false,last=0,W=0,H=0,G=0,F=0,dpr=1,x=-2400,y=-1000,k=.08,K=.08,selected=[],features=[],dirty=true,scheduled=false,fitMode=true;
+const dir=()=>fa?'rtl':'ltr', t=(en,ir)=>fa?ir:en, number=(n,p=0)=>Number(n).toLocaleString(fa?'fa-IR':'en-US',{minimumFractionDigits:p,maximumFractionDigits:p,useGrouping:false}), km=a=>number(a/1000,2)+' '+t('km','ک‌م'), unit=()=>t('m','متر'), lo=(v,min,max)=>Math.max(min,Math.min(max,v));
+const names={opening:['U-turn','دوربرگردان'],avenue:['Ferdows','فردوس'],parkway:['Parkway','پارک‌وی'],vanak:['Vanak','ونک']};
+const copy={
+opening:[['Game route · Median opening','مسیر بازی · دوربرگردان'],['Leave Tajrish and turn through the median at 729 m. This two-way opening was designed for the game.','از تجریش حرکت کنید و در ۷۲۹ متری از میان بلوار دور بزنید. این دوربرگردان دوطرفه برای بازی طراحی شده است.']],
+avenue:[['Game route · Original loop','مسیر بازی · دور اصلی'],['Follow Valiasr past Ferdows Garden and return via the Crescent, the original game turnaround.','در خیابان ولیعصر از کنار باغ فردوس بگذرید و از دوربرگردان هلالی بازی به تجریش برگردید.']],
+parkway:[['Proposed connection · Map only','اتصال پیشنهادی · فقط روی نقشه'],['A short loop with a proposed return at Parkway. This turn is a design study and has no confirmed real-world permission.','مسیر کوتاه با دوربرگردان پیشنهادی در پارک‌وی. مجاز بودن این دوربرگردان در دنیای واقعی تأیید نشده است.']],
+vanak:[['Survey route · Desktop preview','مسیر آزمایشی · نسخهٔ رایانه'],['Head east under Parkway Bridge and take Jordan to Haghani. From Vanak, return north on Valiasr beside the express bus lanes.','از زیر پل پارک‌وی به سمت شرق و سپس از جردن به حقانی بروید. از ونک در امتداد خیابان ولیعصر و کنار مسیر اتوبوس تندرو به شمال برگردید.']]
+};
+function controls(){
+ document.documentElement.lang=fa?'fa':'en';
+ for(const el of $$('header,aside,dialog,.legend,footer .row')) el.dir=dir();
+ $('#lang').textContent=t('فارسی','English');
+ $('#notes span').textContent=t('Map notes','راهنمای نقشه');
+ $('.eyebrow').textContent=t('Tehran · Route atlas','تهران · اطلس مسیرها');
+ $('h1').textContent=t('Valiasr','ولیعصر');
+ $('#pTitle').textContent=t('Elevation','ارتفاع');
+ $('aside h2').textContent=t('Along the way','در طول مسیر');
+ $('.hint').textContent=t('Choose a stop to locate it','برای نمایش، یک نقطه را برگزینید');
+ $$('.legend b').forEach((a,i)=>a.textContent=[t('Game road','مسیر بازی'),t('Survey','آزمایشی'),t('Proposed','پیشنهادی')][i]);
+ $$('.metrics small').forEach((a,i)=>a.textContent=[t('Distance','مسافت'),t('Ascent','صعود'),t('Peak grade','بیشترین شیب')][i]);
+ $('#routes').replaceChildren();
+ for(const key of Object.keys(names)){
+  let a=document.createElement('button');a.className='route';a.setAttribute('aria-pressed',key===current);
+  a.innerHTML='<span>'+t(...names[key])+'</span><small>'+km(D.routes[key].lengthM)+'</small>';
+  a.onclick=()=>{if(key!==current){current=key;build();$('#routes').children[Object.keys(names).indexOf(key)].focus({preventScroll:true})}else{fit();draw()}};
+  $('#routes').appendChild(a);
+ }
+ $('.status').textContent=t(...copy[current][0]);$('.status').dataset.state=current;
+ $('#desc').textContent=t(...copy[current][1]);
+ for(const [id,en,ir] of [['notes','Map notes','راهنمای نقشه'],['map','Map. Drag to pan, scroll to zoom.','نقشه، برای جابجایی بکشید و برای بزرگ‌نمایی پیمایش کنید'],['seek','Distance along route','مسافت در طول مسیر'],['fit','Fit route','نمایش کل مسیر'],['in','Zoom in','بزرگ‌نمایی'],['out','Zoom out','کوچک‌نمایی'],['close','Close','بستن']]){
+  const a=$('#'+id);a.title=t(en,ir);a.setAttribute('aria-label',a.title);
+ }
+ playUI();
+}
+function build(reset=true){
+ pause();controls();let s=0;
+ selected=D.routes[current].path.slice();path=[];labels=[];
+ for(const key of selected){
+  const r=D.roads[key];
+  r.p.forEach(([a,b,c,d],i)=>{if(!path.length||i>0)path.push([s+a,b,c,d,key])});
+  for(const [id,e,a,en,ir,rank,side] of D.stops)if(key===e)labels.push({id,s:s+a,name:t(en,ir),rank,side});
+  s+=r.len;
+ }
+ length=s;labels.sort((a,b)=>a.s-b.s);labels.push({id:'end',name:t('Tajrish Square','میدان تجریش'),s:length,rank:100,side:1});
+ if(reset)progress=0;
+ let rise=0,maxGrade=0;zmin=Infinity;zmax=-Infinity;
+ path.forEach(([s,x,y,z],i)=>{zmin=Math.min(zmin,z);zmax=Math.max(zmax,z);if(i){let d=z-path[i-1][3],run=s-path[i-1][0];rise+=Math.max(d,0);if(run>2)maxGrade=Math.max(maxGrade,Math.abs(d/run))}});
+ rise=selected.reduce((sum,e)=>sum+D.roads[e].ascent,0);maxGrade=Math.max(...selected.map(e=>D.roads[e].peak));
+ zmin-=3;zmax+=3;
+ $$('.metrics b').forEach((a,i)=>a.innerHTML=[number(length/1000,2)+' <i>'+t('km','کیلومتر')+'</i>',number(rise)+' <i>'+unit()+'</i>',number(100*maxGrade,1)+'<i>'+t('%','٪')+'</i>'][i]);
+ $('#stations').replaceChildren();
+ for(const a of labels){
+  let el=document.createElement('button');el.className='stop';el.innerHTML='<span>'+a.name+'</span><small>'+km(a.s)+'</small>';el.onclick=()=>focusStop(a);
+  a.el=el;$('#stations').appendChild(el);
+ }
+ dirty=true;resize(reset||fitMode);
+}
+function project(a,b){return [(b-y)*k+W*.5,(x-a)*k+H*.5]}
+function locate(s){let a=0,b=path.length-1;while(b-a>1){let m=(a+b)>>1;if(path[m][0]<s)a=m;else b=m}let f=lo((s-path[a][0])/(path[b][0]-path[a][0]),0,1);let p=path[a],q=path[b];return [s,p[1]+f*(q[1]-p[1]),p[2]+f*(q[2]-p[2]),p[3]+f*(q[3]-p[3]),Math.atan2(p[1]-q[1],q[2]-p[2])]}
+function focusStop(a){pause();progress=a.s;let q=locate(progress);x=q[1];y=q[2];k=['idea','turn','cross'].includes(a.id)?Math.min(9,W/47):Math.max(K*2.7,.65);fitMode=false;dirty=true;draw();if(innerWidth<=765)map.scrollIntoView({block:'center'})}
+function fit(){
+ let n=path.map(p=>p[1]),e=path.map(p=>p[2]),a=Math.min(...n),z=Math.max(...n),c=Math.min(...e),d=Math.max(...e);
+ K=Math.min((W-128)/(d-c),(H-133)/(z-a));K=Math.max(K,.02);x=(z+a)*.5-22/K;y=(c+d)*.5;k=K;dirty=fitMode=true;
+}
+function resize(reset){
+ dpr=Math.min(window.devicePixelRatio||1,2);W=map.clientWidth;H=map.clientHeight;G=graph.clientWidth;F=graph.clientHeight;
+ for(let c of [map,base,graph]){c.width=(c===graph?G:W)*dpr;c.height=(c===graph?F:H)*dpr;c.getContext('2d').setTransform(dpr,0,0,dpr,0,0)}
+ if(reset)fit();dirty=true;draw();
+}
+function stroke(c,col,w){c.strokeStyle=col;c.lineWidth=w;c.stroke()}
+function road(c,edge){c.beginPath();for(let p of D.roads[edge].p)c.lineTo(...project(p[1],p[2]))}
+function dot(c,u,v,r,col){c.beginPath();c.arc(u,v,r,0,2*Math.PI);c.fillStyle=col;c.fill()}
+function arrow(c,u,v,d,col,size){c.save();c.translate(u,v);c.rotate(d);c.beginPath();c.moveTo(size,0);c.lineTo(-size*.72,size*.76);c.lineTo(-size*.37,0);c.lineTo(-size*.72,-size*.76);c.closePath();c.fillStyle=col;c.fill();c.restore()}
+const color=e=>e==='return'?'#ed7b5b':D.roads[e].status==='study'?'#58eac4':'#ffc14c';
+function background(){
+ b.fillStyle='#0c2329';b.fillRect(0,0,W,H);b.lineJoin=b.lineCap='round';features=[];
+ function trace(p){b.beginPath();for(let i=0;i<p.length;i+=2)b.lineTo(...project(p[i],p[i+1]))}
+ const band=lo(k,.035,1),styles={contour:['#294148',.65],park:['#1c4540',1],water:['#245364',1.2],local:['#28454b',.94+band],foot:['#294c4d',.7],secondary:['#37565a',1.3+band],major:['#415d60',1.9+2*band],bus:['#4e746d',1+band]};
+ for(const [name,[col,w]] of Object.entries(styles)){
+  if(k<.15&&name==='foot')continue;
+  b.beginPath();for(const p of D.map[name]){
+   let u=(p[1]-y)*k+W*.5,v=(x-p[0])*k+H*.5;
+   if(name!=='contour'&&p.length<10&&Math.hypot(u-W/2,v-H/2)>Math.hypot(W,H)*1.45)continue;
+   b.moveTo(u,v);for(let i=2;i<p.length;i+=2)b.lineTo((p[i+1]-y)*k+W*.5,(x-p[i])*k+H*.5);
+  }
+  if(name==='park'){b.fillStyle=col;b.fill()}
+  stroke(b,col,w);
+ }
+ if(k<.25){
+  let m=lo(W*.22,40,260),grad=b.createLinearGradient(0,0,W,0);
+  grad.addColorStop(0,'#0c232988');grad.addColorStop(m/W,'#0c232900');grad.addColorStop(1-m/W,'#0c232900');grad.addColorStop(1,'#0c232988');
+  b.fillStyle=grad;b.fillRect(0,0,W,H);
+ }
+ if(k>.52&&(current==='vanak'||current==='opening'||x>-930)){
+  for(const p of D.model.curbs){trace(p);stroke(b,'#7faaa8',lo(.21*k,1.,3.6))}
+  for(const [p,width] of D.model.decks){
+   trace(p);stroke(b,'#b7cfbee0',width*k+1.15);stroke(b,'#405e5e',width*k);
+   b.setLineDash([.97*k,.78*k]);stroke(b,'#99b2ab',lo(.11*k,.63,1.6));b.setLineDash([]);
+  }
+ }
+ for(const key of Object.keys(D.roads)){
+  if(!selected.includes(key)){road(b,key);b.setLineDash(key==='return'?[4,4]:[]);stroke(b,key==='return'?'#d4735f':'#9bbcb580',2.4);}
+ }
+ b.setLineDash([]);
+ let w=lo(3.35+k,3.7,6);
+ for(const key of selected){road(b,key);stroke(b,'#082028',w+4)}
+ for(const key of selected){
+  if(key==='return')b.setLineDash([4,5]);
+  road(b,key);stroke(b,color(key),w);b.setLineDash([]);
+ }
+ let next=63;
+ for(const [a,n,e,z,key] of path){if(a*k<next)continue;let [u,v]=project(n,e);arrow(b,u,v,locate(a)[4],color(key),7);arrow(b,u,v,locate(a)[4],'#0f3533',4.7);next=a*k+103}
+ const placed=[[W-65,0,W,158],[0,0,50,68],[0,H-77,W,H]];
+ b.direction=dir();
+ for(const a of [...labels].sort((a,b)=>a.rank-b.rank)){
+  if(a.id==='end'||(a.rank>5&&k<.19)||(a.rank>3&&k<.071))continue;
+  let q=locate(a.s),[u,v]=project(q[1],q[2]);
+  if(u<0||v<0||u>W||v>H)continue;
+  let big=a.rank===0,size=(big?(W>550?17:14):W>550?13:12)+(fa?1:0);
+  b.font='800 '+size+'px '+t('M','V');b.textAlign='center';b.textBaseline='middle';
+  let width=Math.ceil(b.measureText(a.name).width)+15,height=size+12,box=null;
+  for(const h of [0,-19,19,-34,34])for(const side of [a.side,-a.side]){
+   if(box)break;
+   let cx=u+side*(width*.5+11),cy=v+h,r=[cx-width/2,cy-height/2,cx+width/2,cy+height/2];
+   if(r[0]<5||r[2]>W-5||r[1]<4||placed.some(o=>o[0]<r[2]+4&&o[2]>r[0]-4&&o[1]<r[3]+2&&o[3]>r[1]-2))continue;
+   box=r;
+  }
+  if(!box)continue;
+  placed.push(box);features.push([box,a]);
+  let [left,top,right,bottom]=box;
+  b.beginPath();b.moveTo(u,v);b.lineTo(lo(u,left,right),top+height*.5);stroke(b,'#d7e9deaa',1);
+  dot(b,u,v,big?6:4.5,'#0c2329');dot(b,u,v,big?4.3:3.2,a.id==='idea'?'#ed7b5b':big?'#f9f6e7':'#bed5c9');
+  b.beginPath();b.roundRect(left,top,width,height,big?5:4);b.fillStyle=big?'#f6f3e7':'#0c2329ed';b.fill();
+  b.fillStyle=big?'#0a2829':'#e8f2e9';b.fillText(a.name,(left+right)*.5,(top+bottom)*.5+(fa?1:0))
+ }
+ let size=[1,2,5,10,20,50,100,200,500,1000,2000,5000].filter(i=>i*k<102).at(-1)||1;
+ $('.scale span').textContent=size>=1000?number(size/1000)+' '+t('km','کیلومتر'):number(size)+' '+unit();$('.scale div').style.width=(size*k)+'px';
+ dirty=false;
+}
+function draw(){
+ if(!scheduled){scheduled=true;requestAnimationFrame(paint)}
+}
+function paint(){
+ scheduled=false;if(dirty)background();
+ ctx.drawImage(base,0,0,W,H);
+ let q=locate(progress),[u,v]=project(q[1],q[2]);
+ dot(ctx,u,v,16,'#ffeabd35');dot(ctx,u,v,10,'#0a2425');dot(ctx,u,v,8.2,'#ffcc63');arrow(ctx,u,v,q[4],'#173532',5.6);
+ const gy=a=>F-7-(F-13)*(a-zmin)/(zmax-zmin),gx=a=>4+(G-8)*(a/length);
+ g.clearRect(0,0,G,F);g.lineJoin='round';g.lineCap='round';g.beginPath();
+ for(const p of path)g.lineTo(gx(p[0]),gy(p[3]));
+ g.lineTo(G-4,F);g.lineTo(4,F);g.closePath();
+ const grad=g.createLinearGradient(0,0,0,F);grad.addColorStop(0,'#63dfc657');grad.addColorStop(1,'#63dfc604');g.fillStyle=grad;g.fill();
+ let prev='';for(const p of path){
+  let col=color(p[4]);if(col!==prev){if(prev)stroke(g,prev,2);g.beginPath();prev=col}
+  g.lineTo(gx(p[0]),gy(p[3]));
+ }stroke(g,prev,2);
+ let idx=0;labels.forEach((a,i)=>{if(a.s<=progress+.01)idx=i;if(a.rank<=2)dot(g,gx(a.s),gy(locate(a.s)[3]),2.6,'#eff5ea')});
+ labels.forEach((a,i)=>a.el.dataset.here=(i===idx));
+ u=gx(progress);v=gy(q[3]);g.beginPath();g.moveTo(u,0);g.lineTo(u,F);stroke(g,'#ecf7e974',1.2);
+ dot(g,u,v,5,'#142f32');dot(g,u,v,3.5,'#fff8e5');
+ $('#seek').value=Math.round(progress/length*10000);
+ $('#readout').textContent=km(progress)+'  ·  '+number(D.datum+q[3])+' '+unit();
+ $('#seek').setAttribute('aria-valuetext',$('#readout').textContent);
+}
+function zoom(f,u=W/2,v=H/2){
+ let prev=k;k=lo(k*f,K*.62,18);fitMode=false;
+ x+=(v-H/2)*(1/k-1/prev);y+=(u-W/2)*(1/prev-1/k);
+ dirty=true;draw();
+}
+let touch=new Map(),drag=0;
+map.onpointerdown=e=>{map.setPointerCapture(e.pointerId);touch.set(e.pointerId,[e.offsetX,e.offsetY]);drag=0};
+map.onpointermove=e=>{
+ if(!touch.has(e.pointerId))return;
+ let old=touch.get(e.pointerId),p=[e.offsetX,e.offsetY],dx=p[0]-old[0],dy=p[1]-old[1];drag+=Math.abs(dx)+Math.abs(dy);
+ if(touch.size===1){x+=dy/k;y-=dx/k;fitMode=false;dirty=true;draw()}
+ else {let other=[...touch].find(a=>a[0]!==e.pointerId)[1];zoom(Math.hypot(other[0]-p[0],other[1]-p[1])/Math.max(1,Math.hypot(other[0]-old[0],other[1]-old[1])),(p[0]+other[0])/2,(p[1]+other[1])/2)}
+ touch.set(e.pointerId,p);
+};
+map.onpointerup=e=>{
+ if(drag<6&&touch.size===1){let u=e.offsetX,v=e.offsetY,hit=features.find(([[a,b,c,d]])=>u>=a&&u<c&&v>=b&&v<d);
+ if(hit)focusStop(hit[1]);else{let best=24;for(const p of path){let [i,j]=project(p[1],p[2]),dd=Math.hypot(u-i,v-j);if(dd<best){best=dd;progress=p[0];pause();draw()}}}}
+ touch.delete(e.pointerId);
+};
+map.onpointercancel=e=>touch.delete(e.pointerId);
+map.addEventListener('wheel',e=>{e.preventDefault();zoom(Math.exp(lo(-e.deltaY*.0018,-.75,.75)),e.offsetX,e.offsetY)},{passive:false});
+map.onkeydown=e=>{const f={'ArrowUp':[1,0],'ArrowDown':[-1,0],'ArrowRight':[0,1],'ArrowLeft':[0,-1]}[e.key];if(f){e.preventDefault();x+=f[0]*52/k;y+=f[1]*52/k;fitMode=false;dirty=true;draw()}else if(e.key==='+')zoom(1.5);else if(e.key==='-')zoom(.66);else if(e.key==='Home'){fit();draw()}};
+$('#fit').onclick=()=>{fit();draw()};$('#in').onclick=()=>zoom(1.5);$('#out').onclick=()=>zoom(2/3);
+$('#lang').onclick=()=>{fa=!fa;build(false)};
+function playUI(){
+ $('#icon').setAttribute('d',played?'M5 3h5v18H5z M14 3h5v18h-5z':'M6 3 21 12 6 21z');
+ let text=played?t('Pause','مکث'):t('Trace route','نمایش مسیر');$('#play').setAttribute('aria-label',text);$('#play').title=text;
+}
+function pause(){played=false;playUI()}
+function frame(now){
+ if(!played)return;progress+=length*lo(now-last,0,60)/45000;last=now;
+ if(progress>=length){progress=length;pause()}draw();if(played)requestAnimationFrame(frame);
+}
+$('#play').onclick=()=>{if(played){pause();return}if(!fitMode)fit();if(progress>=length)progress=0;last=performance.now();played=true;playUI();requestAnimationFrame(frame)};
+$('#seek').oninput=e=>{pause();progress=length*e.target.value/10000;if(!fitMode){let p=locate(progress);x=p[1];y=p[2];dirty=true}draw()};
+$('#notes').onclick=()=>{
+ pause();$('dialog .tag').textContent=t('Second Sun · Map notes','خورشید دوم · راهنمای نقشه');
+ let c=D.checks,m=D.model;
+ $('#content').innerHTML='<h2>'+t('How to read this atlas','راهنمای اطلس')+'</h2><p>'+
+ t('Choose a route, then drag the elevation chart or select a landmark. The amber line follows the game road, mint the optional survey and coral the proposed transfer. Distances describe one full game lap.','مسیر را انتخاب کنید و نمودار ارتفاع را بکشید یا یکی از مکان‌ها را برگزینید. رنگ زرد نشانگر مسیر بازی، سبز مسیر آزمایشی و مرجانی اتصال پیشنهادی است. مسافت‌ها مربوط به یک دور کامل بازی هستند.')+'</p><p>'+
+ t('For route design only. Grades use a smoothed surface model. Turns, widths and deck clearances are estimates. The west-side express bus lanes are excluded from the return drive.','این نقشه برای طراحی بازی است و برای مسیریابی واقعی مناسب نیست. ارتفاع‌ها از مدل هموارشدهٔ سطح زمین به دست آمده‌اند. عرض خیابان، دوربرگردان‌ها و ارتفاع پل‌ها تخمینی‌اند. مسیر بازگشت از خط ویژهٔ اتوبوس عبور نمی‌کند.')+'</p><h2>'+
+ t('Geometry checks','کنترل هندسه')+'</h2><p>'+
+ t(c.directedEdges+' directed sections join at '+c.ports+' points. Of '+c.sourceWays+' mapped street segments, '+c.laneCountKnownWays+' specify lane counts. The link model includes '+c.mappedGradeCrossings+' crossings on separate levels.','این مدل شامل '+number(c.directedEdges)+' بخش جهت‌دار و '+number(c.ports)+' نقطهٔ اتصال است. از میان '+number(c.sourceWays)+' بخش خیابان، '+number(c.laneCountKnownWays)+' بخش تعداد خط مشخص دارند. مدل شامل '+number(c.mappedGradeCrossings)+' تقاطع غیرهمسطح است.')+'</p><p>'+
+ t('The alignment fit uses '+c.fittedSourceNodes+' source nodes. The root mean square offset is '+number(c.rmsInputOffsetM,2)+' m. Field accuracy remains unverified.','راستای مسیر بر اساس '+number(c.fittedSourceNodes)+' نقطهٔ نقشه تنظیم شده است. میانگین مربعی اختلاف مدل با نقشه '+number(c.rmsInputOffsetM,2)+' متر است. این عدد بیانگر دقت میدانی نیست.')+'</p>'+
+ '<h2>'+t('Survey drive','رانندگی آزمایشی')+'</h2><p>'+
+ t('The exported road supported all '+m.wheels.toLocaleString('en-US')+' wheel samples on the two through lanes. The closest sampled car body clearance was '+number(m.clearance,2)+' m. Minimum rear axle turning radius was '+number(m.radius,2)+' m on the extension. These are geometry tests. Driver speed and steering affect actual clearance.',
+ 'در بررسی هندسهٔ جاده، هر '+m.wheels.toLocaleString('fa-IR')+' نمونهٔ چرخ در دو خط عبوری روی سطح جاده قرار گرفتند. کمترین فاصلهٔ نمونه‌برداری‌شده میان بدنه و جدول '+number(m.clearance,2)+' متر و کمترین شعاع گردش محور عقب در مسیر افزوده '+number(m.radius,2)+' متر بود. سرعت و فرمان‌گیری بر فاصلهٔ واقعی اثر می‌گذارند.')+'</p><p>'+
+ t('The scene uses '+m.buildings+' mapped building outlines. Only '+m.observedHeights+' supplied a height or floor count. The façades, shop tenants, park entrance and Vanak sculpture are original designs for the game.',
+ 'این صحنه از محدودهٔ '+number(m.buildings)+' ساختمان روی نقشه استفاده می‌کند. تنها '+number(m.observedHeights)+' ساختمان ارتفاع یا تعداد طبقات ثبت‌شده داشتند. نماها، مغازه‌ها، ورودی بوستان و اثر هنری میدان ونک برای بازی طراحی شده‌اند.')+'</p>'+
+ '<a class="download" download href="Map-data.zip">'+t('Download map data','دریافت داده‌های نقشه')+' ↓</a><p dir="ltr">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> · <a href="https://download.geofabrik.de/asia/iran.html">Geofabrik</a> · '+D.date+'</p><p dir="ltr"><small>'+D.dem+'<br>Manrope, Barlow Condensed &amp; Vazirmatn · SIL Open Font License 1.1</small></p>';
+ $('dialog').showModal()
+};
+$('#close').onclick=()=>$('dialog').close();
+window.addEventListener('resize',()=>resize(fitMode));
+build();document.fonts.ready.then(()=>resize(fitMode));
+</script>
+</body>
+</html>

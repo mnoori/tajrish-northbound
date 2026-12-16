@@ -1,0 +1,43 @@
+diff --git a/asphalt.js b/asphalt.js
+index 83562aa..8cd4784 100644
+--- a/asphalt.js
++++ b/asphalt.js
+@@ -158,16 +158,22 @@ export function setup(game){
+  const entry=abs(game.s-712.5)<.3
+  newCar(game,game.s,entry?-2.82:0,0)
+  if(entry)game.lesson='ready'
++ const red={phase:[0,0]}
+  for(const c of game.traffic){
+-  if(survey)c.v=governed({phase:[0,0]},c.s,0,c.v)
++  if(survey)c.v=governed(red,c.s,0,c.v)
+   createCar(r,c)
+  }
+  // A hand-picked sequence of local vehicles leaves room for the opening
+  // turn. These are physical cars and can be nudged out of their bays.
+  let id=500
+  const add=(s,d,v,model,parked=false)=>{
++  s=wrap(s)
+   if(reserve(s)||abs(delta(game.s,s))<7||game.traffic.some(c=>abs(delta(c.s,s))<12&&abs(c.d-d)<2.1))return
+-  game.traffic.push(createCar(r,{s,d,v,speed:v,id:id++,model,parked,passed:false}))
++  // Keep the intended cruising speed, but let a waiting driver start safely.
++  const speed=v,near=delta(s,game.s)
++  if(survey)v=governed(red,s,0,v)
++  if(near>0&&near<34&&abs(d-game.d)<1.96)v=Math.min(v,Math.max(0,(near-7.13)*.8))
++  game.traffic.push(createCar(r,{s,d,v,speed,id:id++,model,parked,passed:false}))
+  }
+  add(31,-.1,8.2,'Aftab');add(24,-2.87,11.8,'Pearl');add(54,-2.87,12.6,'SkyBlue')
+  for(const c of game.traffic)if(c.s===31)c.speed=11.22
+@@ -201,7 +207,12 @@ export function recover(game,opening=false){
+   if(reserve(s))continue
+   for(const d of opening?[-2.82]:[0,-2.78]){
+    const q=r.at(s,d)
+-   if(game.traffic.some(c=>abs(c.body.x-q.x)<8&&abs(c.body.y-q.y)<8&&hyp(c.body.x-q.x,c.body.y-q.y)<(opening?7.4:5.7)&&(abs(c.d-d)<2.18||abs(delta(c.s,s))>80)))continue
++   if(game.traffic.some(c=>{
++    const rear=delta(c.s,s),lane=abs(c.d-d)<2.18+1.4*abs(sin(c.yaw))
++    // Leave a full reaction tick and braking distance behind the reset point.
++    if(lane&&rear>0&&c.v>0&&rear<7.35+.12*c.v+c.v*c.v/11.6)return true
++    return (lane||abs(rear)>80)&&abs(c.body.x-q.x)<8&&abs(c.body.y-q.y)<8&&hyp(c.body.x-q.x,c.body.y-q.y)<(opening?7.4:5.7)
++   }))continue
+    newCar(game,s,d,0)
+    if(opening)game.lesson='ready'
+    game.cruise=false;game.target=d;game.input={};game.updateNearest()

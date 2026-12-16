@@ -1,0 +1,20 @@
+{
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "terms": "https://www.openstreetmap.org/copyright",
+  "source": "https://download.geofabrik.de/asia/iran.html",
+  "replicationUTC": "2026-12-13T21:20:59Z",
+  "extractMD5": "de3f59f0748173895038ab3fccd83af0",
+  "extentS_W_N_E": [
+    35.749,
+    51.393,
+    35.8145,
+    51.438
+  ],
+  "coordinateOrder": "latitude,longitude",
+  "filters": "Selected street, terrain, footprint, landmark, signal, access and turn fields. Whole ways retained.",
+  "sourceSHA256": "c5be8f9c57caefe9975eaa88338f83a7d09b3eb6bc693606fd995d3c28df6fc8",
+  "ways": 12473,
+  "nodes": 842,
+  "restrictions": 80
+}

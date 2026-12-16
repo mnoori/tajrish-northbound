@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tajrish • Second Sun</title><link rel="icon" href="/sun.svg">
+<style>
+@font-face{font-family:A;src:url('/En.ttf')}
+@font-face{font-family:F;src:url('/Fa.ttf')}
+*{box-sizing:border-box}body{margin:0;background:#071215;color:#fff6da;font:600 16px A,system-ui;overflow:hidden}
+main,video,#curtain,#back{position:fixed;inset:0;width:100%;height:100%}video{object-fit:contain;outline:0}
+#back{background:linear-gradient(0deg,#08161cd9,#08111923 58%,#092e2e09),linear-gradient(90deg,#061824ed,#0716219e 36%,transparent 68%),url('/cover.png') 1% 46%/max(126vw,178vh) auto no-repeat;z-index:-1}
+#curtain{isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:6vh 6vw 10vh}
+#curtain[hidden],button[hidden],#dock[hidden],[hidden]{display:none!important}
+#locale{position:absolute;top:6vh;right:6vw;color:#fff6da;background:#081d24cc;border:1px solid #fff5;border-radius:24px;font:750 15px A,F,system-ui;padding:6px 20px;cursor:pointer}
+#curtain[lang=fa]{direction:rtl}
+#curtain[lang=fa] #back{transform:scaleX(1);background-image:linear-gradient(0deg,#08161cd9,#08111923 58%,#092e2e09),linear-gradient(-90deg,#061824ed,#0716219e 36%,transparent 68%),url('/cover.png')}
+#curtain[lang=fa] .fa{font:760 clamp(13px,1.6vw,22px) A;letter-spacing:.08em}
+#curtain[lang=fa] h1{font:900 clamp(54px,min(12vw,18vh),142px)/1.34 F;letter-spacing:0;margin:0 0 5px}
+#curtain[lang=fa] .tag{font:800 clamp(22px,2.3vw,38px)/1.4 F;letter-spacing:0;margin:0 0 4vh}
+#curtain[lang=fa] #message{font-family:F,A;line-height:1.75}
+#curtain[lang=fa] #go,#dock[lang=fa] button{font-family:F,A}
+#tipsFa{margin:18px 0 0;font:570 clamp(13px,1.14vw,19px)/1.85 F,A;text-shadow:0 2px 5px #000;color:#fff8ea}
+@media(max-height:570px){#curtain[lang=fa] h1{font-size:56px}#curtain[lang=fa] .tag{margin-bottom:8px}#locale{top:18px}}
+.fa{font:690 clamp(16px,2vw,29px) F,system-ui;color:#ffcf79}
+#curtain h1{font-weight:830;font-size:clamp(55px,min(12vw,21vh),154px);letter-spacing:-.074em;line-height:1.04;margin:13px 0 6px}
+#curtain .tag{font:750 clamp(10px,1.3vw,18px) A;letter-spacing:.47em;margin:0 0 6vh .4vw;text-transform:uppercase}
+#message{color:#f5f0db;font-size:clamp(14px,1.56vw,22px);text-shadow:0 2px 8px #000;max-width:680px;margin:0 0 18px}
+#go{font:820 17px A,system-ui;border:none;padding:17px 35px;background:#ffbf38;color:#0b1c22;cursor:pointer;border-radius:5px}
+#go:hover,#go:focus{background:#ffdc7e}#go:disabled{background:#133437;color:#fef4cd;cursor:progress}
+#dock{position:fixed;top:12px;right:15px;display:flex;gap:5px;opacity:0;transition:opacity .2s;z-index:4}
+#dock:hover,#dock:focus-within,#dock.peek{opacity:1}
+#dock button{color:#fffbec;background:#091d23dc;border:1px solid #fff4;padding:9px 14px;border-radius:5px;font:700 13px A;cursor:pointer}
+#dock button:hover{border-color:#ffd977}
+#dock #stop{background:#5c2124ee}
+b{color:#ffca5b}
+#tips{margin:23px 0 0;font-size:clamp(11px,1.06vw,15px);color:#fbf5e9;max-width:800px;line-height:1.63}
+small{position:absolute;top:6vh;left:6vw;display:flex;gap:14px;align-items:center;letter-spacing:.16em;font-size:12px;font-weight:760}
+small img{width:39px;height:39px}
+#wait{position:absolute;bottom:0;left:0;width:100vw;height:4px;background:#ffffff1c;overflow:hidden}
+#wait:before{content:"";display:block;width:25%;height:4px;background:linear-gradient(90deg,transparent,#fbc130);animation:sweep 2s linear infinite}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(400%)}}
+@media(max-height:510px){small{display:none}#curtain{padding-bottom:4vh}}
+</style></head>
+<body><main><video id="game" muted playsinline autoplay tabindex="0"></video>
+<div id="curtain"><div id="back"></div><small><img alt="" src="/sun.svg">TEHRAN &nbsp; / &nbsp; 1405</small>
+<button id="locale" type="button" lang="fa">فارسی</button><div id="altTitle" class="fa" lang="fa" dir="rtl">تجریش ‌ • ‌ آفتاب دوم</div>
+<h1 id="title">TAJRISH</h1><div class="tag" id="subtitle">Second Sun</div>
+<p id="message" role="status" aria-live="polite">Starting Unreal Engine on this PC…</p>
+<button id="go" disabled>Getting ready</button>
+<div id="tips">Use <b>↑ ↓</b> and <b>Enter</b> to start. Press <b>L</b> for فارسی. <b>M</b> opens the map.<br>
+<b>J</b> locks or releases the mouse. <b>Esc</b> pauses. Move to the top right for sound and fullscreen.</div>
+<div id="tipsFa" hidden>با <b dir="ltr">↑ ↓</b> انتخاب کن و <b dir="ltr">Enter</b> رو بزن. توی بازی با <b>L</b> زبان رو عوض کن و با <b>M</b> نقشه رو باز کن.<br>
+<b>J</b> ماوس رو قفل یا آزاد می‌کنه. <b dir="ltr">Esc</b> بازی رو نگه می‌داره. صدا و حالت تمام‌صفحه بالا سمت راستن.</div>
+<div id="wait"></div></div>
+<div id="dock" hidden><button id="pause">Pause</button><button id="lock">Mouse lock</button><button id="sound">Mute</button><button id="full">Fullscreen</button><button id="stop">End session</button></div>
+</main><script src="/play.js"></script></body></html>

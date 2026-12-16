@@ -1,0 +1,126 @@
+{
+  "attribution": "© OpenStreetMap contributors",
+  "license": "ODbL 1.0",
+  "url": "https://www.openstreetmap.org/copyright",
+  "source": "https://download.geofabrik.de/asia/iran.html",
+  "extractMD5": "de3f59f0748173895038ab3fccd83af0",
+  "stops": [
+    {
+      "node": 3956551441,
+      "place": "کاظمی",
+      "lat": 35.8063748,
+      "lon": 51.4236233,
+      "station": 437.04,
+      "lateral": 3.61,
+      "kind": "platform"
+    },
+    {
+      "node": 3429927692,
+      "place": "کاظمی",
+      "lat": 35.8063492,
+      "lon": 51.4236396,
+      "station": 437.05,
+      "lateral": 0.41,
+      "kind": "stop_position"
+    },
+    {
+      "node": 3876061396,
+      "place": "باغ فردوس",
+      "lat": 35.8021923,
+      "lon": 51.4198052,
+      "station": 1027.8,
+      "lateral": 7.5,
+      "kind": "platform"
+    },
+    {
+      "node": 3876061397,
+      "place": "پسیان، شمال به جنوب - سامانه ۷ تندرو",
+      "lat": 35.8008489,
+      "lon": 51.4191458,
+      "station": 1188.31,
+      "lateral": 7.4,
+      "kind": "platform"
+    },
+    {
+      "node": 3876061399,
+      "place": "همایونی",
+      "lat": 35.7976869,
+      "lon": 51.4177574,
+      "station": 1560.97,
+      "lateral": 0.81,
+      "kind": "platform"
+    },
+    {
+      "node": 3876061398,
+      "place": "همایونی، جنوب به شمال - سامانه ۷ تندرو",
+      "lat": 35.797827,
+      "lon": 51.4179284,
+      "station": 1781.18,
+      "lateral": 0.63,
+      "kind": "platform"
+    },
+    {
+      "node": 3876061390,
+      "place": "پسیان، جنوب به شمال - سامانه ۷ تندرو",
+      "lat": 35.8000008,
+      "lon": 51.4189915,
+      "station": 2041.08,
+      "lateral": 4.5,
+      "kind": "platform"
+    },
+    {
+      "node": 3876061388,
+      "place": "باغ فردوس، جنوب به شمال - سامانه ۷ تندرو",
+      "lat": 35.8040037,
+      "lon": 51.4210724,
+      "station": 2524.09,
+      "lateral": 5.24,
+      "kind": "platform"
+    },
+    {
+      "node": 3956551439,
+      "place": "کاظمی",
+      "lat": 35.8059047,
+      "lon": 51.4230162,
+      "station": 2804.4,
+      "lateral": 3.92,
+      "kind": "platform"
+    },
+    {
+      "node": 5663069069,
+      "place": "کاظمی",
+      "lat": 35.805934,
+      "lon": 51.4229938,
+      "station": 2804.56,
+      "lateral": 0.09,
+      "kind": "stop_position"
+    },
+    {
+      "node": 14064882933,
+      "place": "میدان تجریش",
+      "lat": 35.8064093,
+      "lon": 51.4283319,
+      "station": 3308.29,
+      "lateral": 37.46,
+      "kind": "platform"
+    },
+    {
+      "node": 9170868426,
+      "place": "پایانه تجریش",
+      "lat": 35.8066315,
+      "lon": 51.4286359,
+      "station": 3335.7,
+      "lateral": 12.58,
+      "kind": "platform"
+    },
+    {
+      "node": 11594072584,
+      "place": "پایانه تجریش",
+      "lat": 35.8067411,
+      "lon": 51.4288271,
+      "station": 3352.77,
+      "lateral": -0.0,
+      "kind": "stop_position"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+// Courier skinning, local coordinates in centimetres. The ankle follows a
+// swept path out past the frame while both leg segment lengths stay fixed.
+if (Tag<.002) return 0.;
+if (Tag<.18) {
+    float2 pivot=float2(lerp(64.7,61.,Small),0.);
+    float2 r=P.xy-pivot;
+    float s,c;
+    sincos(Bar,s,c);
+    return float3((float2(c*r.x-s*r.y,s*r.x+c*r.y)-r)*smoothstep(.0,.119,Tag),0.);
+}
+if (P.y>=0. || Plant<=.0001) return 0.;
+float3 lift=float3(0.,0.,2.2*Small);
+float3 hip=float3(-22.4,-10.8,89.1)+lift;
+float3 knee=lerp(float3(17.1,-22.6,65.3),float3(18.1,-15.9,67.2),Small)+lift;
+float3 boot=lerp(float3(-10.5,-22.1,34.1),float3(-3.6,-13.7,31.1),Small)+lift;
+float3 target=lerp(boot,float3(-24.6,-29.7,9.74),Plant)+float3(-1.9,-9.6,3.2)*sin(Plant*3.14159265);
+if (Tag>.94) return target-boot;
+
+float3 a=knee-hip;
+float3 b=boot-knee;
+float3 rest=normalize(boot-hip);
+float3 outlet=normalize(a-rest*dot(rest,a));
+float3 axis=normalize(target-hip);
+float3 pole=normalize(outlet-axis*dot(axis,outlet));
+float d=length(target-hip);
+float run=(dot(a,a)-dot(b,b)+d*d)/max(.0001,2.*d);
+float rise=sqrt(max(0.,dot(a,a)-run*run));
+float3 bend=hip+axis*run+pole*rise;
+struct Bone {
+    float3 position(float3 rel,float3 u,float3 v) {
+        u=normalize(u);
+        v=normalize(v);
+        float3 ax=cross(u,v);
+        float3 turn=cross(ax,rel);
+        return rel+turn+cross(ax,turn)/max(.001,1.+dot(u,v));
+    }
+};
+Bone joint;
+float3 upper=hip+joint.position(P-hip,a,bend-hip);
+float3 lower=bend+joint.position(P-knee,b,target-bend);
+float3 result=lerp(P,upper,smoothstep(.211,.231,Tag));
+result=lerp(result,lower,smoothstep(.246,.766,Tag));
+result=lerp(result,P+target-boot,smoothstep(.782,.822,Tag));
+return result-P;

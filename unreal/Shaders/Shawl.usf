@@ -1,0 +1,70 @@
+// All distances in the groom's local centimetres. UE hair control points
+// use a floating origin. Keep the original longitudinal coordinate, radius
+// and curve ends when updating these positions.
+#include "/Engine/Private/Common.ush"
+#include "/Engine/Private/HairStrands/HairStrandsPack.ush"
+
+ByteAddressBuffer SourcePoints;
+RWByteAddressBuffer TargetPoints;
+float4 RestOrigin;
+float4 Head;
+uint PointCount;
+
+float2 RollXY(float2 p,float a)
+{
+    float s,c;
+    sincos(a,s,c);
+    return float2(c*p.x-s*p.y,c*p.y+s*p.x);
+}
+float SoftAbove(float a,float b,float knee)
+{
+    float d=a-b;
+    return .5*(a+b+sqrt(d*d+knee*knee));
+}
+[numthreads(128,1,1)]
+void Comb(uint3 ID:SV_DispatchThreadID)
+{
+    uint i=ID.x;
+    if(i>=PointCount)return;
+    FPackedHairPosition bits=ReadPackedHairPosition(SourcePoints,i);
+    float3 P=float3(UnpackFloat2FromUInt(bits.x),f16tof32(bits.y&65535u))+RestOrigin.xyz;
+    float drop=-P.z;
+    if(drop<-5.){
+        WritePackedHairPosition(TargetPoints,i,bits);
+        return;
+    }
+    float seconds=RestOrigin.w;
+    float follow=smoothstep(-4.3,17.1,drop);
+    float loose=smoothstep(-2.4,33.,drop);
+    float lengthWeight=UnpackHairControlPointCoordU(bits);
+    float f=smoothstep(-4.,3.9,P.x);
+    float side=sign(P.y);
+    // Rotate into the body frame. The skull owns the roots. The free
+    // lengths lag behind the turn and settle down the front and back.
+    float mixPitch=(1.-.928*follow)*Head.y+Head.w*(.416*follow+.241*loose);
+    float mixYaw=(1.-.891*follow)*Head.x+Head.z*(.281*follow+.791*loose);
+    float3 Q=P;
+    Q.xz=RollXY(Q.xz,mixPitch);
+    Q.xy=RollXY(Q.xy,mixYaw);
+    // Air moving left to right through the courtyard. The response
+    // increases along the stalk and the phase changes down the wave.
+    float wind=.79*sin(1.762*seconds+.081*P.z)+.31*sin(2.523*seconds+.23*side+.122*P.z);
+    float ripple=.31*sin(seconds*2.141+P.z*.261+side*1.73);
+    Q.y+=loose*(wind+ripple)*(.51+.63*lengthWeight);
+    Q.x+=loose*f*(.481+.37*sin(seconds*1.59+.486*side+.103*P.z));
+    // Contact envelope derived from shoulder and lapel cuts in local cm.
+    // Use soft projection to prevent sharp creases at a contact boundary.
+    float d=-Q.z;
+    float y=abs(Q.y);
+    float collar=4.86+6.63*smoothstep(6.75,18.52,d)+4.037*smoothstep(16.1,28.93,d);
+    collar-=5.47*smoothstep(8.62,16.8,y)+1.16*(1.-smoothstep(1.9,5.77,y));
+    float rear=9.13+5.81*smoothstep(3.47,18.53,d)-2.23*smoothstep(28.54,40.1,d)-2.93*smoothstep(4.1,17.3,y);
+    float fade=smoothstep(2.8,11.85,d);
+    Q.x=lerp(Q.x,SoftAbove(Q.x,collar+.53,.833),fade*f);
+    Q.x=lerp(Q.x,-SoftAbove(-Q.x,rear+.72,1.698),fade*(1.-f));
+    // Return to the component frame. The engine applies the unattenuated
+    // head pose later when projecting the strands into view space.
+    Q.xy=RollXY(Q.xy,-Head.x);
+    Q.xz=RollXY(Q.xz,-Head.y);
+    WritePackedHairControlPointPosition(TargetPoints,i,bits,Q,RestOrigin.xyz);
+}

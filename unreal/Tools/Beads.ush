@@ -1,0 +1,74 @@
+// Planar slope coordinates in metres. Each sweep is a half cosine with a
+// short quiet period at park. Invert that curve for the last pass time.
+struct TPane {
+    float wipe(float2 p,float t,float base) {
+        float2 d=float2(base-p.x,p.y);
+        float r=length(d);
+        float a=atan2(d.y,d.x);
+        float u=(a-.06981317)/1.40499005;
+        float contact=acos(clamp(1.-2.*u,-1.,1.))*.17825354;
+        float leave=1.12-contact;
+        float age= t>=leave ? t-leave : t>=contact ? t-contact : t+1.62-leave;
+        float inside=smoothstep(.103,.107,r)*(1.-smoothstep(.651,.655,r))*smoothstep(-.005,.0,u)*(1.-smoothstep(1.,1.006,u));
+        return lerp(4.,age,inside);
+    }
+    float3 noise(float2 id) {
+        float3 p=frac(float3(id.xyx)*float3(.1073,.1099,.0971));
+        p+=dot(p,p.yxz+33.33);
+        return frac((p.xxy+p.yxx)*p.zyx);
+    }
+    float4 scatter(float2 st,float pitch,float time,float dt,float stretch,float scale,float speed) {
+        float2 cell=st*float2(1.,stretch)/pitch;
+        float2 index=floor(cell);
+        float3 n=noise(index);
+        float rate=.817+2.69*n.r;
+        float t=time/rate+n.b;
+        float3 h=noise(index+floor(t)*.472);
+        float born=frac(t)*rate;
+        float still=1.-smoothstep(dt-.018,dt+.018,born);
+        float edge=smoothstep(.0,.024,born)*(1.-smoothstep(rate*.823,rate,born));
+        float size=(.041+.152*h.b*h.b)*scale;
+        size*=.59+.41*smoothstep(.0,.07,born);
+        float slide=smoothstep(.64,.92,h.b)*stretch*smoothstep(.13,1.21,born);
+        float2 dx=frac(cell)-.227-.539*h.rg;
+        dx.y+=.088*slide;
+        dx.y*=1.-slide*.416;
+        float2 p=dx/max(.005,size);
+        p.x+=.012*slide*sin(7.1*p.y);
+        p.y*=(.853+.228*h.r);
+        float r=length(p);
+        float width=clamp(.00095/pitch/size,.052,1.35);
+        float opacity=(1.-smoothstep(1.-width,1.+width,r))*still*edge;
+        float cap=exp2(-14.*dot(p-float2(-.21,.369),p-float2(-.21,.369)));
+        float under=exp2(-79.*pow(abs(r-.831),2.))*smoothstep(.0,.772,-p.y);
+        float shadow=lerp(.054,.012,saturate(p.y*2.+.813));
+        return float4(p*.86,1.,shadow+cap*1.48+under*.372)*opacity;
+    }
+    float4 runnel(float2 st,float time,float dt) {
+        float2 grid=st*float2(31.,4.7);
+        float columnId=floor(grid.x);
+        float3 n=noise(float2(columnId,13.79));
+        grid.y+=time*(.134+.318*n.g)+n.r*36.;
+        float3 h=noise(floor(grid)+.818);
+        float y=frac(grid.y)-.31;
+        float x=frac(grid.x)-.28-.41*h.x;
+        x+=.018*sin(st.y*148.+columnId)+.036*sin(st.y*51.+n.z*7.);
+        float2 p=float2(x/.124,y/.031);
+        float bead=saturate((1.-dot(p,p))*.89);
+        float tail=(1.-smoothstep(.009,.079,abs(x)))*smoothstep(-.026,.017,y)*(1.-smoothstep(.01,.471,y));
+        float fall=smoothstep(.4,1.25,dt)*smoothstep(.27,.78,h.b);
+        float glint=smoothstep(.041,.203,p.y)*bead;
+        return float4(float2(p.x*.92,p.y)*bead+float2(4.*x,0.)*tail,bead+tail*.291,.112*tail+.551*glint)*fall;
+    }
+};
+TPane film;
+float wet=min(film.wipe(ST,Phase,-.061),film.wipe(ST,Phase,.657));
+float time=Seconds;
+float aperture=smoothstep(.012,.032,ST.y)*(1.-smoothstep(.711,.771,ST.y));
+float4 src=film.scatter(ST,.01871,time,wet,.824,.946,Flow);
+src+=film.scatter(ST+float2(11.1,.271),.00928,time,wet,.891,.957,Flow)*.79;
+src+=film.scatter(ST+float2(.362,1.46),.00551,time,wet,.893,.776,Flow)*.436;
+src+=film.runnel(ST,time,wet);
+float radial=length(float2(-.061-ST.x,ST.y));
+float veil=exp2(-wet*9.4)*(.184+.069*sin(388.22*radial));
+return float4(clamp(src.xy,-1.,1.),Amount*aperture*(src.z+veil),src.w+.104*veil);

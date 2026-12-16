@@ -1,0 +1,22 @@
+// A single support solution for the ankle and the contact shadow, units cm.
+// The world advances 124 cm each full stride. During single support the
+// local contact patch moves in the opposite direction at identical speed.
+struct TStride {
+    float3 stepAt(float t,float walk){
+        float u=saturate((t-.55)/.45);
+        float x=34.1-124.*t+124.*u*u*(3.-2.*u);
+        float roll=.139*(1.-smoothstep(0.,.118,t)+smoothstep(.596,1.,u))
+                   -.213*smoothstep(.395,.553,t)*(1.-smoothstep(.17,.763,u));
+        float dir=3.141592654*u;
+        float lift=pow(saturate(sin(dir)),1.088)*(7.63+3.251*cos(dir));
+        float push=sin(2.*dir);
+        lift+=push*push*1.875*u;
+        return float3(x,roll,lift)*walk;
+    }
+    float floorHeight(float roll){
+        // Lower envelope of the fitted outsoles. Rear and front contact
+        // patches roll around different radii near heel strike and push-off.
+        return sin(roll)*(roll<0.?-10.438+roll*16.313:min(4.58,21.3*roll));
+    }
+};
+TStride Step;

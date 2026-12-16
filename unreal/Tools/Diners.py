@@ -1,0 +1,26 @@
+"""Measure sightlines to each reader, each heel and both sides of the bar."""
+from Barg import *
+def shots():
+    lines=(data/'Barg.cameras').read_text().splitlines()
+    def view(p,q,field):
+        x,y,z=arr(q)-arr(p)
+        lines.append(fmt([*p,degrees(atan2(y,x)),degrees(atan2(z,dist([x,y]))),field,0,'XYZ']))
+    view((-55.43,80.25,1.623),(-57.778,80.124,1.331),61)
+    view((-57.235,78.911,1.566),(-57.954,80.838,1.316),47)
+    view((-56.972,81.552,1.437),(-57.519,79.412,1.385),46)
+    view((-56.957,79.97,.52),(-57.711,80.11,.49),77)
+    view((-61.952,72.731,1.53),(-63.57,72.66,1.29),56)
+    view((-62.883,71.018,.413),(-63.57,72.66,.41),59)
+    view((-61.014,76.,1.73),(-63.51,77.158,1.718),63)
+    view((-56.60,79.76,1.50),(-57.954,80.838,1.316),40)
+    view(world(2.38,-1.415,1.863),world(.353,-1.421,1.76),35)
+    view(world(1.39,-.371,1.72),world(.353,-1.421,1.72),51)
+    view(world(1.145,-.86,1.777),world(-.036,-1.4,1.656),54)
+    view(world(2.571,-2.342,1.798),world(1.168,-2.143,1.321),58)
+    view(world(.278,-2.756,1.421),world(-.311,-2.493,1.57),69)
+    chair=garden(3.221,-4.611)
+    spot=chair+rot(yaw+32.)@vec(-.071,-.115,.784)
+    view(spot+rot(yaw+29.)@vec(-.292,0.,.407),spot,46)
+    view(spot+rot(yaw+29.)@vec(.721,.167,.777),spot+rot(yaw+29.)@vec(-.191,0.,.169),61)
+    (data/'Diner.cameras').write_text('\n'.join(lines)+'\n')
+if __name__=='__main__':shots()

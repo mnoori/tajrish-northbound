@@ -1,0 +1,51 @@
+diff --git a/asphalt.js b/asphalt.js
+index 8cd4784..c05be44 100644
+--- a/asphalt.js
++++ b/asphalt.js
+@@ -132,10 +132,23 @@ export function contact(a,b){
+  return j
+ }
+ 
++// The short route's centre kerb steps in by 1.05 m around the old return.
++// Ease the inner lane out of its way on both straights.
++function innerLine(s,d){
++ if(survey||d> -2.4)return d
++ const u=clamp((86-abs(s-1662))/42,0,1)
++ return d+.455*u*u*(3-2*u)
++}
++function fitReturn(c){
++ c.d=innerLine(c.s,c.home)
++ c.yaw=innerLine(c.s+.5,c.home)-innerLine(c.s-.5,c.home)
++}
+ function createCar(r,c){
++ c.home=c.d;c.yaw=0
++ if(!survey&&c.home< -2.4)fitReturn(c)
+  const q=r.at(c.s,c.d),compact=c.model==='Pearl'||c.model==='SkyBlue'||c.model==='Oxblood'
+- const b=body(q.x,q.y,q.a,compact?3.91:4.46,compact?1.724:1.808,compact?1095:1370)
+- c.body=b;c.home=c.d;c.loose=false;c.yaw=0;c.quiet=0
++ const b=body(q.x,q.y,q.a+c.yaw,compact?3.91:4.46,compact?1.724:1.808,compact?1095:1370)
++ c.body=b;c.loose=false;c.quiet=0
+  b.vx=b.c*c.v;b.vy=b.s*c.v
+  return c
+ }
+@@ -205,7 +218,8 @@ export function recover(game,opening=false){
+  for(let i=0;i<28;i++){
+   const s=wrap(origin+(opening?-i:Math.ceil(i/2)*(i%2?-1:1))*5.4)
+   if(reserve(s))continue
+-  for(const d of opening?[-2.82]:[0,-2.78]){
++  for(const lane of opening?[-2.82]:[0,-2.78]){
++   const d=innerLine(s,lane)
+    const q=r.at(s,d)
+    if(game.traffic.some(c=>{
+     const rear=delta(c.s,s),lane=abs(c.d-d)<2.18+1.4*abs(sin(c.yaw))
+@@ -274,8 +288,9 @@ function driveTraffic(g,h){
+   }
+   c.v=approach(c.v,c.cap,h*(c.v>c.cap?6.5:2.25))
+   c.s=wrap(c.s+c.v*h/clamp(1-r.curve(c.s)*c.d,.55,1.55))
++  if(!survey&&c.home< -2.4)fitReturn(c)
+   const q=r.at(c.s,c.d,0,c.location||(c.location={}))
+-  pose(o,q.a);o.x=q.x;o.y=q.y;o.w=q.k*c.v;o.vx=c.v*o.c;o.vy=c.v*o.s
++  pose(o,q.a+c.yaw);o.x=q.x;o.y=q.y;o.w=q.k*c.v;o.vx=c.v*o.c;o.vy=c.v*o.s
+   const rel=delta(g.s,c.s)
+   if(rel>7&&rel<35){c.inFront=true;c.passed=false}
+   if(rel<-5&&rel>-20&&!c.passed&&c.inFront&&g.v>c.v+1.2){

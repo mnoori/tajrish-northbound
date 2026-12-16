@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Tajrish · Northbound</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b2023">
+<meta name="description" content="Drive Valiasr through a double sunset in Tehran 1405. A touch-controlled driving mystery in English and Persian.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="atlas/icon192.png">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" href="atlas/title.webp" as="image" fetchpriority="high">
+<link rel="modulepreload" href="game/main.js">
+<link rel="modulepreload" href="game/route.js">
+<link rel="modulepreload" href="game/render.js">
+<link rel="modulepreload" href="game/asphalt.js">
+<link rel="modulepreload" href="game/shader.js">
+<link rel="modulepreload" href="game/mesh.js">
+<link rel="modulepreload" href="game/layout.js">
+<link rel="preload" href="fonts/BarlowCondensed-Black.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="stage">
+ <div id="painting" aria-hidden="true"></div>
+ <canvas id="world" hidden></canvas><canvas id="light" hidden></canvas>
+ <canvas id="flares" hidden aria-hidden="true"></canvas>
+ <main id="ui">
+  <div class="first-light">
+   <p role="status">Loading Tajrish <span dir="rtl" lang="fa">در حال بارگذاری تجریش</span></p>
+   <a href="">Try again <span dir="rtl" lang="fa">تلاش دوباره</span></a>
+  </div>
+ </main>
+ <p id="announce" aria-live="polite"></p>
+</div>
+<noscript>To play Tajrish, enable JavaScript in your browser.</noscript>
+<script type="module" src="game/main.js"></script>
+</body>
+</html>

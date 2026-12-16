@@ -1,0 +1,19 @@
+// The top of the liquid remains perpendicular to gravity when tilted.
+// Solve for the radius where the plane strikes the flared inner wall.
+// All quantities are in cm in the glass pivot frame, above its foot.
+if(Gain<-.1)return float3(0.,0.,H-P.z);
+if(Gain<.0001)return 0.;
+float2 az=normalize(P.xy);
+struct Wall {
+    float radius(float z) {
+        float a=2.20+.26*saturate((z-1.07)/1.62);
+        a+=.41*saturate((z-2.69)/1.28);
+        a+=.10*saturate((z-3.97)/.48);
+        return a+.04*saturate((z-4.45)/.23)-.127;
+    }
+};
+Wall glass;
+float z=H-Slope*az.x*2.51;
+[unroll] for(int i=0;i<5;++i)z=H-Slope*az.x*glass.radius(z);
+z=lerp(1.07,z,Gain);
+return float3(az*glass.radius(z),z)-P;

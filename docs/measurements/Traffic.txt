@@ -1,0 +1,11 @@
+survey 14011.837 m, crossings 360 peak wait 27.492
+short- 3845.272 m, crossings 0 peak wait 0
+starts 47
+turns 168
+wrecks 190
+stationary resets 384
+player remains at crash 63
+signals 38 crossings 1257 waiting 421 max release 44.625
+short return 260 clearance 0.127 0.122
+stationary obstructions 630
+OK

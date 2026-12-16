@@ -1,0 +1,16 @@
+diff --git a/asphalt.js b/asphalt.js
+index 4a420da..806b1e8 100644
+--- a/asphalt.js
++++ b/asphalt.js
+@@ -408,7 +408,10 @@ export function advance(g,h){
+   let goal=governed(g,g.s,v,r.limit(g.s,13.48,3.03))
+   for(const c of g.traffic){
+    const rel=delta(g.s,c.s)
+-   if(rel<=0||rel>=34||abs(c.d-g.d)>(c.loose?wreckWidth(r,c):1.93))continue
++   if(rel<=0||rel>=34)continue
++   // Cruise tracks the centreline and cuts slightly inside a bend.
++   const side=abs(c.d-g.d)
++   if(c.loose?Math.min(abs(c.d),side)>wreckWidth(r,c)+.18:side>1.93)continue
+    const speed=c.loose?Math.max(0,c.v*cos(c.yaw)):c.v
+    goal=Math.min(goal,Math.max(0,speed+(rel-8)*.72))
+   }

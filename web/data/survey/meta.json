@@ -1,0 +1,182 @@
+{
+  "format": "tajrish.mobile.survey.v1",
+  "length": 13227.770293,
+  "samples": 28571,
+  "periodicSegments": 28570,
+  "stepM": 0.46299511001050053,
+  "returnShift": 9697.482981,
+  "south": 729.08,
+  "north": 12288.77940382815,
+  "openingHalfLength": 9.0,
+  "crossingEast": 2380.49637,
+  "crossingNorth": 10672.799492,
+  "vanakEntry": 6945.735955,
+  "centerNE": [
+    -2721.80305,
+    -807.07942
+  ],
+  "spanNE": [
+    5507.37242,
+    1790.86313
+  ],
+  "mapLayers": [
+    1411,
+    35,
+    288,
+    1030,
+    480,
+    168
+  ],
+  "aiLanes": [
+    -2.94,
+    0.13
+  ],
+  "positions": [
+    [
+      17.0,
+      "Tajrish Square",
+      "میدان تجریش"
+    ],
+    [
+      159.0,
+      "Valiasr Street",
+      "خیابان ولیعصر"
+    ],
+    [
+      581.0,
+      "The plane trees",
+      "چنارهای ولیعصر"
+    ],
+    [
+      729.08,
+      "U-turn",
+      "دوربرگردان"
+    ],
+    [
+      1030.0,
+      "Ferdows Garden",
+      "باغ فردوس"
+    ],
+    [
+      1996.0,
+      "Mahmoudiyeh",
+      "محمودیه"
+    ],
+    [
+      2330.0,
+      "Parkway Bridge",
+      "پل پارک‌وی"
+    ],
+    [
+      3031.0,
+      "Modarres",
+      "مدرس"
+    ],
+    [
+      3472.0,
+      "Jordan",
+      "جردن"
+    ],
+    [
+      5884.0,
+      "Mirdamad Bridge",
+      "پل میرداماد"
+    ],
+    [
+      6708.0,
+      "Haghani",
+      "حقانی"
+    ],
+    [
+      6945.735955,
+      "Vanak Square",
+      "میدان ونک"
+    ],
+    [
+      7571.0,
+      "Mirdamad",
+      "میرداماد"
+    ],
+    [
+      8149.0,
+      "Zafar",
+      "ظفر"
+    ],
+    [
+      8457.0,
+      "Niayesh",
+      "نیایش"
+    ],
+    [
+      9142.0,
+      "Mellat Park",
+      "بوستان ملت"
+    ],
+    [
+      10110.0,
+      "Amaniyeh",
+      "امانیه"
+    ],
+    [
+      10672.799492,
+      "Parkway",
+      "پارک‌وی"
+    ],
+    [
+      12107.482981,
+      "Ferdows Garden",
+      "باغ فردوس"
+    ],
+    [
+      12217.482981,
+      "Cinema Museum",
+      "موزهٔ سینما"
+    ],
+    [
+      12947.482981,
+      "Shahrdari",
+      "شهرداری"
+    ],
+    [
+      13035.482981,
+      "Tajrish Bazaar",
+      "بازار تجریش"
+    ],
+    [
+      13097.482981,
+      "Emamzadeh Saleh",
+      "امامزاده صالح"
+    ],
+    [
+      13153.482981,
+      "The fountain",
+      "حوض میدان"
+    ]
+  ],
+  "contactWalls": 20954,
+  "apertureCapSegments": 24,
+  "tables": {
+    "route.bin": "Float32 x 6. north, east, raised center Z, signed curvature, tangent north, tangent east",
+    "edges.bin": "Uint16 x 2. outside, inside in millimetres",
+    "walk.bin": "Float32 x 1. right footway height relative to center Z",
+    "cross.bin": "Int16 x 2. rightward lateral slope x 100000, camber scale x 10000",
+    "curbs.bin": "Float32 x 5. center X, center Y, yaw radians, full length, full width"
+  },
+  "archive": "geography.zip",
+  "attribution": {
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0",
+    "terms": "https://www.openstreetmap.org/copyright",
+    "source": "https://download.geofabrik.de/asia/iran.html"
+  },
+  "terrain": "produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.",
+  "assumptions": "Gameplay survey. Grade, widths, platform positions and street details are approximate. No real-world navigation.",
+  "sha256": {
+    "route.bin": "fed07297aac8e625cbfef8bf0d999e8e1a750f32676048be1dcc4e3bbdfcb647",
+    "edges.bin": "1f064f06c1d014c2c845663490c2c7221691cb13ea55bc55604390a809ea5a25",
+    "walk.bin": "0ec71c6d0224a681e48be2ef550b91daa1190d7384d673572d3cdf3edf206581",
+    "cross.bin": "758fdb7cea6e905110794ac2306ab4c5e5ff613507522e803380d031c2636528",
+    "curbs.bin": "132b6c72a2b8c9278b7ea616a34d01b7ff85773874474585421c12f58dcfcce8",
+    "plan.json": "ff15645a3740977dc4a17f033dda986b87746de6ebf65fb9367de176e52d6f39"
+  }
+}

@@ -1,0 +1,2406 @@
+[
+ {
+  "row": {
+   "k": 0,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 1,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 2,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 3,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 4,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 5,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 6,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 7,
+   "direct": true,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 0,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 1,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 2,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 3,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 4,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 5,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 6,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 7,
+   "direct": false,
+   "success": true,
+   "start": 680.1,
+   "delay": 3,
+   "finished": 22.35,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.65,
+   "d": 0.79,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 8,
+   "direct": false,
+   "success": true,
+   "start": 696.3,
+   "delay": 0,
+   "finished": 14.392,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.387,
+   "d": 0.79,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 9,
+   "direct": false,
+   "success": true,
+   "start": 707.1,
+   "delay": 1,
+   "finished": 12.5,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.635,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 10,
+   "direct": false,
+   "success": true,
+   "start": 707.1,
+   "delay": 2,
+   "finished": 13.267,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.368,
+   "d": 0.794,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 11,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 12,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 13,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 14,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 15,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 16,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 17,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 18,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 19,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 20,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 21,
+   "direct": false,
+   "success": true,
+   "start": 674.7,
+   "delay": 1,
+   "finished": 21.975,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.651,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 22,
+   "direct": false,
+   "success": true,
+   "start": 696.3,
+   "delay": 2,
+   "finished": 16.417,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.794,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 23,
+   "direct": false,
+   "success": true,
+   "start": 707.1,
+   "delay": 3,
+   "finished": 14.433,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.672,
+   "d": 0.786,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 24,
+   "direct": false,
+   "success": true,
+   "start": 707.1,
+   "delay": 0,
+   "finished": 11.308,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.35,
+   "d": 0.799,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 25,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 26,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 27,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 28,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 29,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 30,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 31,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 32,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 33,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 34,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 35,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 36,
+   "direct": false,
+   "success": true,
+   "start": 685.5,
+   "delay": 0,
+   "finished": 17.625,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.364,
+   "d": 0.799,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 37,
+   "direct": false,
+   "success": true,
+   "start": 690.9,
+   "delay": 1,
+   "finished": 17.183,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.666,
+   "d": 0.79,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 38,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 39,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 40,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 41,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 42,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 43,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 44,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 45,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 46,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 47,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 48,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 49,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 50,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 51,
+   "direct": false,
+   "success": true,
+   "start": 690.9,
+   "delay": 3,
+   "finished": 19.233,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.631,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 52,
+   "direct": false,
+   "success": true,
+   "start": 690.9,
+   "delay": 0,
+   "finished": 16,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.368,
+   "d": 0.794,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 53,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 54,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 55,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 56,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 57,
+   "direct": false,
+   "success": true,
+   "start": 690.9,
+   "delay": 1,
+   "finished": 17.233,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.631,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 58,
+   "direct": false,
+   "success": true,
+   "start": 701.7,
+   "delay": 2,
+   "finished": 14.842,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.366,
+   "d": 0.794,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 59,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 60,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 61,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 62,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 63,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 64,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 65,
+   "direct": false,
+   "success": true,
+   "start": 685.5,
+   "delay": 1,
+   "finished": 18.742,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.663,
+   "d": 0.786,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 66,
+   "direct": false,
+   "success": true,
+   "start": 701.7,
+   "delay": 2,
+   "finished": 14.883,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.35,
+   "d": 0.799,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 67,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 68,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 69,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 70,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.692,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.375,
+   "d": 0.795,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 71,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.867,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.659,
+   "d": 0.787,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 72,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 0,
+   "finished": 9.733,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.354,
+   "d": 0.8,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 73,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 1,
+   "finished": 10.892,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.638,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 74,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 2,
+   "finished": 11.667,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.394,
+   "d": 0.791,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ },
+ {
+  "row": {
+   "k": 75,
+   "direct": false,
+   "success": true,
+   "start": 712.5,
+   "delay": 3,
+   "finished": 12.925,
+   "turns": 1,
+   "crashes": 0,
+   "lesson": "",
+   "offset": 7.645,
+   "d": 0.796,
+   "stats": {},
+   "loose": 0
+  },
+  "bad": false,
+  "events": [
+   [
+    "discover",
+    0
+   ],
+   [
+    "uturn",
+    true
+   ]
+  ],
+  "examples": []
+ }
+]
