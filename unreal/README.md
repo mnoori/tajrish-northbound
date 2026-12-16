@@ -36,6 +36,8 @@ $env:TAJRISH_ENGINE = 'C:\Program Files\Epic Games\UE_5.9'
 & "$env:TAJRISH_ENGINE\Engine\Binaries\Win64\UnrealEditor.exe" "$PWD\Tajrish.uproject" -game -TJFreeDrive -TJSurvey -TJParkway
 ~~~
 
+For a smaller Windows build, use `.\Tools\Build.ps1 Editor -LowDisk` in place of the build command above. This skips precompiled headers and debug symbols, so the first compile takes longer and debugging is limited. Use a regular build to restore symbols. Both paths still need the engine and C++ SDK.
+
 Leave out `-TJParkway` to start in Tajrish. Leave out `-TJSurvey` for the local district. Launch without the gameplay flags for the story menu. In Free drive, **B** toggles cruise, **C** changes camera, **U** toggles rain, **N** toggles the radio, **F2** starts the U-turn lesson and **R** recovers the car. Stop and press **E** to get out.
 
 ## Character development
